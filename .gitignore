@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.sites-runtime/
+.env.local
+.DS_Store
+*.tsbuildinfo

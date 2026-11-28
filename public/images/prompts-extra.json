@@ -1,0 +1,21 @@
+{
+  "generation_mode": "Built-in image_gen",
+  "assets": [
+    {
+      "name": "watch-silver",
+      "prompt": "Use case: product-mockup. Asset type: real photographic website asset, not UI or a mockup. Square image of one original unbranded product on a seamless very pale cool-gray studio surface. Premium calm studio lighting, soft natural shadows, full object visible with comfortable 12 percent margins, tasteful three-quarter angle, realistic tactile materials and clean silhouette. No text, lettering, brand logos, watermark, decorative props, people, hands, extra products or interface elements. A single minimalist analog wristwatch with a brushed silver round case and stainless-steel link bracelet. The dial is deep charcoal with very fine silver hour indices and narrow silver hands, no lettering or numbers. Upright product presentation, full watch and bracelet visible, coherent scale, precise construction, subtle metallic highlights. Clearly silver and distinct from a matte-black watch."
+    },
+    {
+      "name": "earbuds-white",
+      "prompt": "Use case: product-mockup. Asset type: real photographic website asset, not UI or a mockup. Square image of one original unbranded product on a seamless very pale cool-gray studio surface. Premium calm studio lighting, soft natural shadows, full object visible with comfortable 12 percent margins, tasteful three-quarter angle, realistic tactile materials and clean silhouette. No text, lettering, brand logos, watermark, decorative props, people, hands, extra products or interface elements. A pair of premium white wireless in-ear earbuds seated in an open rounded white charging case. Simple unbranded modern design, fine seams, very subtle light-gray ear tips, case open with both buds visible and lid upright. Full case visible at an attractive three-quarter angle, soft matte white plastic, clean understated contemporary object."
+    },
+    {
+      "name": "lamp-sage",
+      "prompt": "Use case: product-mockup. Asset type: real photographic website asset, not UI or a mockup. Square image of one original unbranded product on a seamless very pale cool-gray studio surface. Premium calm studio lighting, soft natural shadows, full object visible with comfortable 12 percent margins, tasteful three-quarter angle, realistic tactile materials and clean silhouette. No text, lettering, brand logos, watermark, decorative props, people, hands, extra products or interface elements. A single sculptural sage-green dome desk lamp with a smooth broad semicircular metal shade, slim central stem and round flat base, subtle warm light under the shade. Full object visible, realistic muted sage painted metal, precise construction and a discreet short cord near its base. Entire lamp green, refined mid-century inspired form with modern simplicity."
+    },
+    {
+      "name": "backpack-sand",
+      "prompt": "Use case: product-mockup. Asset type: real photographic website asset, not UI or a mockup. Square image of one original unbranded product on a seamless very pale cool-gray studio surface. Premium calm studio lighting, soft natural shadows, full object visible with comfortable 12 percent margins, tasteful three-quarter angle, realistic tactile materials and clean silhouette. No text, lettering, brand logos, watermark, decorative props, people, hands, extra products or interface elements. A single minimalist compact travel backpack in very light stone-gray fabric with a slight sand tone, rounded rectangular body, clean top handle, discreet front zipper pocket, dark-gray zip details and one side pocket. Premium finely woven fabric texture, no logos or decorative straps. Upright full object at a three-quarter angle, distinct from slate-blue backpack."
+    }
+  ]
+}
