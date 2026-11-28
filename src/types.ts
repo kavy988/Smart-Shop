@@ -1,4 +1,4 @@
-export const categories = ['All products', 'Watches', 'Audio', 'Home', 'Accessories'] as const;
+export const categories = ['All products', 'Watches', 'Audio', 'Home', 'Tech', 'Accessories'] as const;
 export type Category = typeof categories[number];
 export type Product = {
   id: string;

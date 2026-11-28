@@ -30,3 +30,5 @@ dialog{border:0;border-radius:5px;color:var(--ink);padding:0;box-shadow:0 22px 9
 /* Keep primary controls and descriptive copy comfortably readable. */
 .category-nav button,.nav-link,.button,.text-button,.select-wrap select,.filter-toggle,.hero-hint,.hero-hint button,.query-suggestions,.quick-search-examples>button,.site-footer>nav{font-size:max(.875rem,1em)}
 .ranking-description,.ranking-empty p,.connection-body p,.product-dialog-copy>p,.discovery-band p,.about-grid p,.about-callout p{font-size:1rem}
+
+.load-more{display:flex;align-items:center;flex-direction:column;gap:15px;padding-top:40px}.load-more p{font-size:.875rem;color:var(--muted)}

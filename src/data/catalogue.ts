@@ -1,6 +1,7 @@
 import type { Product } from '../types';
+import expandedCatalogue from './expanded-catalogue.json';
 
-export const products: Product[] = [
+export const featuredProducts: Product[] = [
   {
     id: 'watch-noir', name: 'The Everyday Watch', category: 'Watches', image: '/images/watch-black.jpg',
     description: 'A minimal black analog watch with a clean round dial and a woven metal strap. An understated everyday timepiece for work and weekends.',
@@ -51,4 +52,5 @@ export const products: Product[] = [
   },
 ];
 
+export const products: Product[] = [...featuredProducts, ...expandedCatalogue as Product[]];
 export const exampleQueries = ['minimal black watch', 'wireless headphones', 'desk lamp', 'everyday backpack'];

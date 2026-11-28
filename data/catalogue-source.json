@@ -1,0 +1,1008 @@
+{
+  "provider": "DummyJSON",
+  "source_url": "https://dummyjson.com/products?limit=0&select=title,description,category,thumbnail,brand,tags",
+  "documentation_url": "https://dummyjson.com/docs/products",
+  "data_kind": "Synthetic public prototype catalogue, not ESCI training data or trained-model output",
+  "attribution": "Product titles, descriptions, brands and thumbnail images provided by DummyJSON.",
+  "imported_at": "2026-11-28T13:48:56.894808+00:00",
+  "requested_fields": [
+    "id",
+    "title",
+    "description",
+    "category",
+    "thumbnail",
+    "brand",
+    "tags"
+  ],
+  "source_response_sha256": "02b97f6d5b18ba846c738ea2c42d4f85806e1c6a03a51aa5bcb86280e0d1d124",
+  "source_product_count": 194,
+  "selected_product_count": 119,
+  "imported_product_count": 119,
+  "category_counts": {
+    "Accessories": 30,
+    "Audio": 4,
+    "Home": 40,
+    "Tech": 34,
+    "Watches": 11
+  },
+  "max_products": 130,
+  "selection": "Round-robin across mapped categories, sorted by source ID after selection.",
+  "category_mapping": {
+    "mens-watches": "Watches",
+    "womens-watches": "Watches",
+    "furniture": "Home",
+    "home-decoration": "Home",
+    "kitchen-accessories": "Home",
+    "laptops": "Tech",
+    "smartphones": "Tech",
+    "tablets": "Tech",
+    "mobile-accessories": "Tech",
+    "womens-bags": "Accessories",
+    "sunglasses": "Accessories",
+    "womens-jewellery": "Accessories",
+    "sports-accessories": "Accessories"
+  },
+  "mobile_accessories_audio_rule": "Title/description explicitly mentions headphones, earbuds, earphones or speakers.",
+  "attribute_policy": "Color/material populated only from a literal matching term in the source title or description; otherwise Not specified.",
+  "excluded_fields": [
+    "prices",
+    "ratings",
+    "reviews",
+    "customer data"
+  ],
+  "products": [
+    {
+      "id": "demo-11",
+      "source_id": 11,
+      "source_category": "furniture",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-bed/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-11.webp",
+      "sha256": "175d5bb8a34b139939f2a0ddef3dd1278e6fe9050c520b1f088c46b4d0702bdd"
+    },
+    {
+      "id": "demo-12",
+      "source_id": 12,
+      "source_category": "furniture",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-12.webp",
+      "sha256": "9f8aec1788eac3488e345d952804b9ab62135261781366d97a5d889f4ed36c8e"
+    },
+    {
+      "id": "demo-13",
+      "source_id": 13,
+      "source_category": "furniture",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/furniture/bedside-table-african-cherry/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-13.webp",
+      "sha256": "ff268dc53b3dfbc9963e99589076b4f00c8dddebb9a58bcec510b804150b4ba0"
+    },
+    {
+      "id": "demo-14",
+      "source_id": 14,
+      "source_category": "furniture",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-14.webp",
+      "sha256": "01dace766a17bbd31f15090e0cd39d6bd0650eab38bb7fc967413040b5912151"
+    },
+    {
+      "id": "demo-15",
+      "source_id": 15,
+      "source_category": "furniture",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/furniture/wooden-bathroom-sink-with-mirror/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-15.webp",
+      "sha256": "4989481c2b79b52fbbabfba26deb9b5b307b70e89f135468e2767982df389632"
+    },
+    {
+      "id": "demo-43",
+      "source_id": 43,
+      "source_category": "home-decoration",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/home-decoration/decoration-swing/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-43.webp",
+      "sha256": "305e9881b5eead84ff3d481a9373d5580b5159dac9bebc6f89d9523ed3648c12"
+    },
+    {
+      "id": "demo-44",
+      "source_id": 44,
+      "source_category": "home-decoration",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/home-decoration/family-tree-photo-frame/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-44.webp",
+      "sha256": "e3f0ad47e974f33009ef8cd40db110eaacbaf8ed6f723ce6b70c4489e4999619"
+    },
+    {
+      "id": "demo-45",
+      "source_id": 45,
+      "source_category": "home-decoration",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/home-decoration/house-showpiece-plant/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-45.webp",
+      "sha256": "96af930e76cdccc796b15bdb2c9a15680fa0a0f48b336e0d8baac6f7b096bce5"
+    },
+    {
+      "id": "demo-46",
+      "source_id": 46,
+      "source_category": "home-decoration",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/home-decoration/plant-pot/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-46.webp",
+      "sha256": "215f61ff54018d49bed93d26a915e174f9c2fcc808d9d5e23712def7c9791a58"
+    },
+    {
+      "id": "demo-47",
+      "source_id": 47,
+      "source_category": "home-decoration",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/home-decoration/table-lamp/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-47.webp",
+      "sha256": "218bcebf9ea3037731e404493db73e72978176258ee1020e0b7b285c3c3f8ddd"
+    },
+    {
+      "id": "demo-48",
+      "source_id": 48,
+      "source_category": "kitchen-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/bamboo-spatula/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-48.webp",
+      "sha256": "ff3d338311c55e3265454d545b5c860e18d8c2a0a35881f93a4298b1542659af"
+    },
+    {
+      "id": "demo-49",
+      "source_id": 49,
+      "source_category": "kitchen-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-aluminium-cup/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-49.webp",
+      "sha256": "0884e6db920f5c55c333f4f34ee3b8445c48b4218f836a9243c0d0dde4d9d486"
+    },
+    {
+      "id": "demo-50",
+      "source_id": 50,
+      "source_category": "kitchen-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-whisk/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-50.webp",
+      "sha256": "43bac1d993d19f7ccd176c6fa5accaa32d3c94d8687d8bd5a0b322b0d2283573"
+    },
+    {
+      "id": "demo-51",
+      "source_id": 51,
+      "source_category": "kitchen-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/boxed-blender/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-51.webp",
+      "sha256": "2dc15b7d4af3bb736756e174ed9adeb434beee06c4a0c79d8a33ae7cee23d376"
+    },
+    {
+      "id": "demo-52",
+      "source_id": 52,
+      "source_category": "kitchen-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/carbon-steel-wok/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-52.webp",
+      "sha256": "eec9ee37d19d53abbb949d0afc98b110285d5e5521c6ae9b06227b50ab8b0dd8"
+    },
+    {
+      "id": "demo-53",
+      "source_id": 53,
+      "source_category": "kitchen-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/chopping-board/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-53.webp",
+      "sha256": "d03d1c4a02317f241fcf8cba89054853e19505bc619784e61283fa1f9dbb361c"
+    },
+    {
+      "id": "demo-54",
+      "source_id": 54,
+      "source_category": "kitchen-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/citrus-squeezer-yellow/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-54.webp",
+      "sha256": "78cb02ec95d4396d518960de5b7b941cc6c3df904c865cf5e5deb6034659e7eb"
+    },
+    {
+      "id": "demo-55",
+      "source_id": 55,
+      "source_category": "kitchen-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/egg-slicer/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-55.webp",
+      "sha256": "1a5113f6ff25a6435225f5ce33fa2c1f3fef4c3c58a7d54af262bfbe0f490291"
+    },
+    {
+      "id": "demo-56",
+      "source_id": 56,
+      "source_category": "kitchen-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/electric-stove/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-56.webp",
+      "sha256": "7ce01c639feb8f7a123841be2363498ebc68a008d49964038b42518945f5ec72"
+    },
+    {
+      "id": "demo-57",
+      "source_id": 57,
+      "source_category": "kitchen-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/fine-mesh-strainer/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-57.webp",
+      "sha256": "b8a59420943931fe79b000f422fc41a104ff80e7c99072b9b9223a2099276bd0"
+    },
+    {
+      "id": "demo-58",
+      "source_id": 58,
+      "source_category": "kitchen-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/fork/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-58.webp",
+      "sha256": "8da0f5e60ae3238665599826a49cc374d7775332043102a2fb84376cb47220ee"
+    },
+    {
+      "id": "demo-59",
+      "source_id": 59,
+      "source_category": "kitchen-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/glass/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-59.webp",
+      "sha256": "63cd6af1f0973af9a44d54ecbb4200c55dfe1c4129a009cc880cd90fe5d3b029"
+    },
+    {
+      "id": "demo-60",
+      "source_id": 60,
+      "source_category": "kitchen-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/grater-black/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-60.webp",
+      "sha256": "c2efd779e05c34df3f4720fb25b8f4e8f4f6ff11237217e3bc067020fd5e76b7"
+    },
+    {
+      "id": "demo-61",
+      "source_id": 61,
+      "source_category": "kitchen-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/hand-blender/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-61.webp",
+      "sha256": "60dbced3481b5216bf5821fb3f4aa0c3364495cacdf03a4828ef0d79b634b467"
+    },
+    {
+      "id": "demo-62",
+      "source_id": 62,
+      "source_category": "kitchen-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/ice-cube-tray/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-62.webp",
+      "sha256": "438ac4572b14436de9cbb168ef7abdfc2dfe1d1c471e26f54c235f8650cbd87d"
+    },
+    {
+      "id": "demo-63",
+      "source_id": 63,
+      "source_category": "kitchen-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/kitchen-sieve/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-63.webp",
+      "sha256": "1f48350a60ae11b830fe1d3f85d1ded3e5aa1d418946016ca5c77002c862d0fb"
+    },
+    {
+      "id": "demo-64",
+      "source_id": 64,
+      "source_category": "kitchen-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/knife/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-64.webp",
+      "sha256": "86d2f57c5fa8cfeb763b87746311df5323b3468b33c63c93e2dbd4cd3791852b"
+    },
+    {
+      "id": "demo-65",
+      "source_id": 65,
+      "source_category": "kitchen-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/lunch-box/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-65.webp",
+      "sha256": "1d9beb16eb97f13593cb79ca5ecf046c1890d9485f7771ef93a724b54cb376c2"
+    },
+    {
+      "id": "demo-66",
+      "source_id": 66,
+      "source_category": "kitchen-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/microwave-oven/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-66.webp",
+      "sha256": "228ad6218f3263e308b4f61ad9acbfbf2413060fd0a125d05a9fb0c13ed036e0"
+    },
+    {
+      "id": "demo-67",
+      "source_id": 67,
+      "source_category": "kitchen-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/mug-tree-stand/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-67.webp",
+      "sha256": "603e1d40541caaced1e9671d5bff3116ec149d52209aede63b23f4a60cd5cb35"
+    },
+    {
+      "id": "demo-68",
+      "source_id": 68,
+      "source_category": "kitchen-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/pan/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-68.webp",
+      "sha256": "67dd1d66650cc60c6d292a555a433f22aaa0275a57bfd60e718ec845ba508485"
+    },
+    {
+      "id": "demo-69",
+      "source_id": 69,
+      "source_category": "kitchen-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/plate/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-69.webp",
+      "sha256": "43dc3f27c1d7bca42180753233f167741a84e07b2894f901f6432049ba468e08"
+    },
+    {
+      "id": "demo-70",
+      "source_id": 70,
+      "source_category": "kitchen-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/red-tongs/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-70.webp",
+      "sha256": "0c01487abdad2c2e1eaed655885f751dc027b26b1d4952e002d9c122e6d26e2b"
+    },
+    {
+      "id": "demo-71",
+      "source_id": 71,
+      "source_category": "kitchen-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/silver-pot-with-glass-cap/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-71.webp",
+      "sha256": "5ca0eaae61f3d9a5d9975621b8f24a66f0e5fe8070685bdf8b14ced68d29110e"
+    },
+    {
+      "id": "demo-72",
+      "source_id": 72,
+      "source_category": "kitchen-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/slotted-turner/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-72.webp",
+      "sha256": "f320eb93cba7f1c2a1919ea44b391331428980d28b8da3c1067602a8df529cc6"
+    },
+    {
+      "id": "demo-73",
+      "source_id": 73,
+      "source_category": "kitchen-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/spice-rack/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-73.webp",
+      "sha256": "3f2672d9e6ae6f16ec7c19fca53f5932cf3aff5a803562ed3793c7afefe1b03c"
+    },
+    {
+      "id": "demo-74",
+      "source_id": 74,
+      "source_category": "kitchen-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/spoon/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-74.webp",
+      "sha256": "8758a5cbe6624806ceb7739487a164ec9c35ad6906de500b90bdf2b7962cca3a"
+    },
+    {
+      "id": "demo-75",
+      "source_id": 75,
+      "source_category": "kitchen-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/tray/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-75.webp",
+      "sha256": "a46cf9136376bb553c05e48d608c2f85fed28e75b8e2bc2a2cdf312ad98d02be"
+    },
+    {
+      "id": "demo-76",
+      "source_id": 76,
+      "source_category": "kitchen-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/wooden-rolling-pin/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-76.webp",
+      "sha256": "e33bf4544905403896114bd6b605d5aa9642f8e5162da7b533d21a3ea0e7b2ae"
+    },
+    {
+      "id": "demo-77",
+      "source_id": 77,
+      "source_category": "kitchen-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/yellow-peeler/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-77.webp",
+      "sha256": "8f0c0cb61b02bceb8f43da327d57925563373518727d595dc6ff7feacd617195"
+    },
+    {
+      "id": "demo-78",
+      "source_id": 78,
+      "source_category": "laptops",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-78.webp",
+      "sha256": "6ff0f9c45641b29cff89a5bac1071546b9ba34731990a6e1ab3dbc799b680c48"
+    },
+    {
+      "id": "demo-79",
+      "source_id": 79,
+      "source_category": "laptops",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/laptops/asus-zenbook-pro-dual-screen-laptop/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-79.webp",
+      "sha256": "31743e0e89497a1f08c419739581e0b230519398ffe18bc4c88fd9b71f143b95"
+    },
+    {
+      "id": "demo-80",
+      "source_id": 80,
+      "source_category": "laptops",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/laptops/huawei-matebook-x-pro/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-80.webp",
+      "sha256": "418300c5902c32078a8dbdc7a975781990a57f6e1080226dc2834db57a6be4b2"
+    },
+    {
+      "id": "demo-81",
+      "source_id": 81,
+      "source_category": "laptops",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/laptops/lenovo-yoga-920/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-81.webp",
+      "sha256": "4791e4602765cc7449c4f781006b74ca46bd94d9469493531efaa27990ed818e"
+    },
+    {
+      "id": "demo-82",
+      "source_id": 82,
+      "source_category": "laptops",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/laptops/new-dell-xps-13-9300-laptop/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-82.webp",
+      "sha256": "45ae83fc2404153b561a3b52210c6161ba67b2e344b1f8e8bc1c092cb9fb632b"
+    },
+    {
+      "id": "demo-93",
+      "source_id": 93,
+      "source_category": "mens-watches",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-93.webp",
+      "sha256": "87bfe13018bccc1505c322c130cb063bb7662524c7af1d0c2279d6cd26884a79"
+    },
+    {
+      "id": "demo-94",
+      "source_id": 94,
+      "source_category": "mens-watches",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/mens-watches/longines-master-collection/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-94.webp",
+      "sha256": "a105e882d52d383e6fdc0f3c30eb2233932250f25b7e941ec756e7214883be46"
+    },
+    {
+      "id": "demo-95",
+      "source_id": 95,
+      "source_category": "mens-watches",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-date-black-dial/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-95.webp",
+      "sha256": "bf31c6428033663a9358ae3c7b72ead995d4f9b92562cb6d9a860e27a38004e8"
+    },
+    {
+      "id": "demo-96",
+      "source_id": 96,
+      "source_category": "mens-watches",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-moonphase/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-96.webp",
+      "sha256": "c88a5b0ef3f08bcb6cfbc086cb3824bc0c1764de80e2465b5f53ffbfed21eecb"
+    },
+    {
+      "id": "demo-97",
+      "source_id": 97,
+      "source_category": "mens-watches",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-datejust/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-97.webp",
+      "sha256": "b63b752ac5b891581e00737e03bceb9213693c611ce6ffe0aba6b0da0331fafe"
+    },
+    {
+      "id": "demo-98",
+      "source_id": 98,
+      "source_category": "mens-watches",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-submariner-watch/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-98.webp",
+      "sha256": "6579df2e37539a9a5725b09048c10807933f4c55a4a35aba08ab574a16ca887a"
+    },
+    {
+      "id": "demo-99",
+      "source_id": 99,
+      "source_category": "mobile-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/mobile-accessories/amazon-echo-plus/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-99.webp",
+      "sha256": "54a9ee8df1d35d6985af2fc5b8ea6561ec5450aae534c32815a2e8bd3dd7d7f8"
+    },
+    {
+      "id": "demo-100",
+      "source_id": 100,
+      "source_category": "mobile-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-100.webp",
+      "sha256": "8360ac0c6a1985ccdbf331cffde70756227c91d8ea026024338f5f290dbdab87"
+    },
+    {
+      "id": "demo-101",
+      "source_id": 101,
+      "source_category": "mobile-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods-max-silver/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-101.webp",
+      "sha256": "bba633c5ddb0c0697d45246b2dbf097f022cf93ab16461052c68643ca9bcaf02"
+    },
+    {
+      "id": "demo-102",
+      "source_id": 102,
+      "source_category": "mobile-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpower-wireless-charger/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-102.webp",
+      "sha256": "4a18c90866f0ba09b174a8d3806cc7ca679799029f5b888b022b0e4426a04c97"
+    },
+    {
+      "id": "demo-103",
+      "source_id": 103,
+      "source_category": "mobile-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-homepod-mini-cosmic-grey/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-103.webp",
+      "sha256": "cf7c732c6344ca05f1c371189d776a0f71ebd3553f73f0b4fba5d2fec7af2231"
+    },
+    {
+      "id": "demo-104",
+      "source_id": 104,
+      "source_category": "mobile-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-iphone-charger/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-104.webp",
+      "sha256": "54f5fe2167dfa8803cdba416565bf0a5d05cb5af0557870b78f282df778fc831"
+    },
+    {
+      "id": "demo-105",
+      "source_id": 105,
+      "source_category": "mobile-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-magsafe-battery-pack/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-105.webp",
+      "sha256": "81697a51e99f2fdf44e1df058eb1c878fd6755fa69c772f5c2ba0e0335ba13e3"
+    },
+    {
+      "id": "demo-106",
+      "source_id": 106,
+      "source_category": "mobile-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-watch-series-4-gold/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-106.webp",
+      "sha256": "fb2eb2e7ed9629910307669fe371dcfee052b843a531fbcdeefb28f5d2955d25"
+    },
+    {
+      "id": "demo-107",
+      "source_id": 107,
+      "source_category": "mobile-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/mobile-accessories/beats-flex-wireless-earphones/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-107.webp",
+      "sha256": "6b4f962a60dfba030908c3fc7b6e818730506be6ca03f00b0477cc0d5bc82ccd"
+    },
+    {
+      "id": "demo-108",
+      "source_id": 108,
+      "source_category": "mobile-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/mobile-accessories/iphone-12-silicone-case-with-magsafe-plum/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-108.webp",
+      "sha256": "795296ce7f21273fc1b222d6e33638022f3cdba40443397fdb15c6da21c6f08a"
+    },
+    {
+      "id": "demo-109",
+      "source_id": 109,
+      "source_category": "mobile-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/mobile-accessories/monopod/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-109.webp",
+      "sha256": "662bde535d9307d229f5c4b145d92d87ae5d91a048bb75e3d938fdd9fa98de70"
+    },
+    {
+      "id": "demo-110",
+      "source_id": 110,
+      "source_category": "mobile-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-lamp-with-iphone/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-110.webp",
+      "sha256": "35ec1dfde84aa48e7327f808151a342691055eb763521f4af0dfc772640589e4"
+    },
+    {
+      "id": "demo-111",
+      "source_id": 111,
+      "source_category": "mobile-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-stick-monopod/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-111.webp",
+      "sha256": "3f30c4a3982209be08a4f269f8f9f8dd2a6bda0114f9a488862f457de98292fd"
+    },
+    {
+      "id": "demo-112",
+      "source_id": 112,
+      "source_category": "mobile-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/mobile-accessories/tv-studio-camera-pedestal/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-112.webp",
+      "sha256": "8bf1e26d4ebd07d24e3676926c84d759719254a9b9de4926ddbf088e524fb972"
+    },
+    {
+      "id": "demo-121",
+      "source_id": 121,
+      "source_category": "smartphones",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-121.webp",
+      "sha256": "3b49f4fd7c49d5dfbb845173106ada8e917fb76a88a1bbbfbfe56fb65862ac7b"
+    },
+    {
+      "id": "demo-122",
+      "source_id": 122,
+      "source_category": "smartphones",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/smartphones/iphone-6/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-122.webp",
+      "sha256": "59084b200e126120514048d414e3817f5ab7c2cb33549c7df4a8215b849ab857"
+    },
+    {
+      "id": "demo-123",
+      "source_id": 123,
+      "source_category": "smartphones",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-123.webp",
+      "sha256": "e22bb762b52564758d59dfa2e8f03d7dde475c696a05d66d249cd05f6fe69e06"
+    },
+    {
+      "id": "demo-124",
+      "source_id": 124,
+      "source_category": "smartphones",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/smartphones/iphone-x/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-124.webp",
+      "sha256": "dada6b09c82afb364998d686a5954888bf659b72a4428cf2af7da3bde7d0587c"
+    },
+    {
+      "id": "demo-125",
+      "source_id": 125,
+      "source_category": "smartphones",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-125.webp",
+      "sha256": "371131e04ae5de8f27ca50612152f7952b102385ce692fa9c97a4a9cbc4ebd63"
+    },
+    {
+      "id": "demo-126",
+      "source_id": 126,
+      "source_category": "smartphones",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/smartphones/oppo-f19-pro-plus/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-126.webp",
+      "sha256": "f3f8351e5eb6731b4dbed3fe5e7660ca0541bf8b080aa5708f5cf73e1c173d09"
+    },
+    {
+      "id": "demo-127",
+      "source_id": 127,
+      "source_category": "smartphones",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/smartphones/oppo-k1/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-127.webp",
+      "sha256": "3be3316a080a053ad0c55b115f343f5d5f9e144ac005adb487bd58fc9daf3f43"
+    },
+    {
+      "id": "demo-128",
+      "source_id": 128,
+      "source_category": "smartphones",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-128.webp",
+      "sha256": "f567c8b878019267ff57f6f56c7c7d8a7bde28b517c821b0f77a93c40d8f413d"
+    },
+    {
+      "id": "demo-129",
+      "source_id": 129,
+      "source_category": "smartphones",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/smartphones/realme-x/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-129.webp",
+      "sha256": "b23d35c09834e11e2a55a4d47898a57060be3ce74a2b14957021c7b406da2b8f"
+    },
+    {
+      "id": "demo-130",
+      "source_id": 130,
+      "source_category": "smartphones",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/smartphones/realme-xt/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-130.webp",
+      "sha256": "017fb8e61e91d3dca5571d9d566188f71e44c462255270bcf03c680c3d8cf4a3"
+    },
+    {
+      "id": "demo-131",
+      "source_id": 131,
+      "source_category": "smartphones",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s7/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-131.webp",
+      "sha256": "2426ee17cfbbf6069a9d985fe8e5a45b36c7ad79ab78da242e96994166cc2fba"
+    },
+    {
+      "id": "demo-132",
+      "source_id": 132,
+      "source_category": "smartphones",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s8/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-132.webp",
+      "sha256": "b66e079630b6caf8eb1071fb1892c61997a305c54b4a92cb78c6e24ccce70cd9"
+    },
+    {
+      "id": "demo-133",
+      "source_id": 133,
+      "source_category": "smartphones",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s10/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-133.webp",
+      "sha256": "d8ab1c806e974ecd495b22f1338377b49b6ed546d80ca74a9a77ad1ce8161334"
+    },
+    {
+      "id": "demo-134",
+      "source_id": 134,
+      "source_category": "smartphones",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/smartphones/vivo-s1/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-134.webp",
+      "sha256": "eb66b4ec09407095cd193c5b698c692555f80388d2cc792b4a46094db7be7b66"
+    },
+    {
+      "id": "demo-135",
+      "source_id": 135,
+      "source_category": "smartphones",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/smartphones/vivo-v9/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-135.webp",
+      "sha256": "789abfb58c6d2292e9680100ca564e57ce7776bdf8cdebed794dda8d6264331a"
+    },
+    {
+      "id": "demo-136",
+      "source_id": 136,
+      "source_category": "smartphones",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/smartphones/vivo-x21/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-136.webp",
+      "sha256": "c31ee39d03d92de2e1b70d29f172bd121b9ccf3aabd35179d603b901f975c51d"
+    },
+    {
+      "id": "demo-137",
+      "source_id": 137,
+      "source_category": "sports-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/sports-accessories/american-football/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-137.webp",
+      "sha256": "d4007050a59ded9aba29f81af0b34ec88fb4a7857496b29b33d87c971bcb118a"
+    },
+    {
+      "id": "demo-138",
+      "source_id": 138,
+      "source_category": "sports-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/sports-accessories/baseball-ball/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-138.webp",
+      "sha256": "0bebbb1b469afc9ee46985fb1909a6b6d61f137a7e24f13e9a63b9661b67112e"
+    },
+    {
+      "id": "demo-139",
+      "source_id": 139,
+      "source_category": "sports-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/sports-accessories/baseball-glove/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-139.webp",
+      "sha256": "68e4c232502f1b502fa6cc27171a2ab530e7478d78215ef6aa01a458d86808cb"
+    },
+    {
+      "id": "demo-140",
+      "source_id": 140,
+      "source_category": "sports-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/sports-accessories/basketball/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-140.webp",
+      "sha256": "0194fb8cbe1783ba32d903622a42413092fba4cd0390d673c5db697b93c8e8a3"
+    },
+    {
+      "id": "demo-141",
+      "source_id": 141,
+      "source_category": "sports-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/sports-accessories/basketball-rim/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-141.webp",
+      "sha256": "ab5e817a1ab061e196c271a638df2f682225016f445ee47cb55acafa0e03c656"
+    },
+    {
+      "id": "demo-142",
+      "source_id": 142,
+      "source_category": "sports-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-ball/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-142.webp",
+      "sha256": "f8298fbfbf22d8a11fc1867f97d0a46323326694be9f1d1e9568f2fda40e9423"
+    },
+    {
+      "id": "demo-143",
+      "source_id": 143,
+      "source_category": "sports-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-bat/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-143.webp",
+      "sha256": "cc9ed00edc701643abba37df7163e8a2b19f8f0cc9b0df4c69ab3a74ee3a1b19"
+    },
+    {
+      "id": "demo-144",
+      "source_id": 144,
+      "source_category": "sports-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-helmet/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-144.webp",
+      "sha256": "be36e364758007c0e73e911f39717f089f73d0056632ccabd1a6f41782e7e722"
+    },
+    {
+      "id": "demo-145",
+      "source_id": 145,
+      "source_category": "sports-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-wicket/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-145.webp",
+      "sha256": "65dfd5772b25bff7cc4d21dab146c574c2e9e09b93af9d53b682a512eec2b982"
+    },
+    {
+      "id": "demo-146",
+      "source_id": 146,
+      "source_category": "sports-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/sports-accessories/feather-shuttlecock/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-146.webp",
+      "sha256": "51f9b80c6a58fdfda99941c605551d24dfb26c30f4307b8a04642dd9a5d7cfbc"
+    },
+    {
+      "id": "demo-147",
+      "source_id": 147,
+      "source_category": "sports-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/sports-accessories/football/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-147.webp",
+      "sha256": "859243a22d368d1cbea50c2e9afda156321e4bdb950ea2e9483113a4acaffe88"
+    },
+    {
+      "id": "demo-148",
+      "source_id": 148,
+      "source_category": "sports-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/sports-accessories/golf-ball/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-148.webp",
+      "sha256": "792416901d13aeb0833ae17226a30232ab873911ffcd6c0e8a0538a453195729"
+    },
+    {
+      "id": "demo-149",
+      "source_id": 149,
+      "source_category": "sports-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/sports-accessories/iron-golf/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-149.webp",
+      "sha256": "ebc06f44cd8d3a7640bb9ae1e6fcad9681c9f99e02f43b90623b259afcf1c492"
+    },
+    {
+      "id": "demo-150",
+      "source_id": 150,
+      "source_category": "sports-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/sports-accessories/metal-baseball-bat/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-150.webp",
+      "sha256": "079ba79665b67054dc28aae859f1a197e94dab97def1e196501c1a75f6c7b7ff"
+    },
+    {
+      "id": "demo-151",
+      "source_id": 151,
+      "source_category": "sports-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/sports-accessories/tennis-ball/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-151.webp",
+      "sha256": "af7f1cdf0f64e4d97fa8a4b48959bdd7c934fcf52d130bb9eb8fe3fb6740fa6c"
+    },
+    {
+      "id": "demo-152",
+      "source_id": 152,
+      "source_category": "sports-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/sports-accessories/tennis-racket/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-152.webp",
+      "sha256": "0d0b4bce74887d706b914ba3a29ca30c96305c92574861fde4479a32ff0d93cb"
+    },
+    {
+      "id": "demo-153",
+      "source_id": 153,
+      "source_category": "sports-accessories",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/sports-accessories/volleyball/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-153.webp",
+      "sha256": "3fbaa53cb2aa7acdf931c1fec6c3074cb98ef9c4a84f738f1a6acb17395696e4"
+    },
+    {
+      "id": "demo-154",
+      "source_id": 154,
+      "source_category": "sunglasses",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-154.webp",
+      "sha256": "d2a6d4ac3ad81953246a82971e822c7c96b2d69a4e7fc055eaa71b0b7e8a2b00"
+    },
+    {
+      "id": "demo-155",
+      "source_id": 155,
+      "source_category": "sunglasses",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/sunglasses/classic-sun-glasses/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-155.webp",
+      "sha256": "0c6612c61834bc2fa507fd4144a87fa816ce9137bba36576a7fc0ec715e6b0cb"
+    },
+    {
+      "id": "demo-156",
+      "source_id": 156,
+      "source_category": "sunglasses",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/sunglasses/green-and-black-glasses/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-156.webp",
+      "sha256": "dc756a225769d6af5f4eebaa4a867d354e43d2c59337c8562f57a4deeb1e30cb"
+    },
+    {
+      "id": "demo-157",
+      "source_id": 157,
+      "source_category": "sunglasses",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/sunglasses/party-glasses/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-157.webp",
+      "sha256": "cd714b8fd871c9fd396a5505e2ecb239baeed571b7e4b19af7d3e823f67305fa"
+    },
+    {
+      "id": "demo-158",
+      "source_id": 158,
+      "source_category": "sunglasses",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/sunglasses/sunglasses/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-158.webp",
+      "sha256": "1162fbf911b3d38d20b6e56b09023c36f2f8a6d273b0cfff7e1d612c1598fc70"
+    },
+    {
+      "id": "demo-159",
+      "source_id": 159,
+      "source_category": "tablets",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-159.webp",
+      "sha256": "fdcedb1ab1593070fbd57693df3b98e6af19f61642ca95f52a8143c2e0466f44"
+    },
+    {
+      "id": "demo-160",
+      "source_id": 160,
+      "source_category": "tablets",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-s8-plus-grey/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-160.webp",
+      "sha256": "9ad87ce555fd39d217d623489747afc34cdbbbf889207a3f3c536a76e2b4fd17"
+    },
+    {
+      "id": "demo-161",
+      "source_id": 161,
+      "source_category": "tablets",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-white/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-161.webp",
+      "sha256": "34164f32de7eea394bae19db57e28e19e7800261986eb5b9e23603d83dddda36"
+    },
+    {
+      "id": "demo-172",
+      "source_id": 172,
+      "source_category": "womens-bags",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/womens-bags/blue-women's-handbag/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-172.webp",
+      "sha256": "3af925bbd65951b9ab688abfb49727035356853d0344f0820f0abeca69fd6704"
+    },
+    {
+      "id": "demo-173",
+      "source_id": 173,
+      "source_category": "womens-bags",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/womens-bags/heshe-women's-leather-bag/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-173.webp",
+      "sha256": "fa66aeda5ee5a0d38d4cb8cdcb11afefff7c4d1ccbb9204f366055028797e25b"
+    },
+    {
+      "id": "demo-174",
+      "source_id": 174,
+      "source_category": "womens-bags",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/womens-bags/prada-women-bag/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-174.webp",
+      "sha256": "34bcfa72ff9beced4dc99a690cb1524e1da4ebdd1b11de3d09980942c8354ea1"
+    },
+    {
+      "id": "demo-175",
+      "source_id": 175,
+      "source_category": "womens-bags",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-175.webp",
+      "sha256": "a8d3cb25f3c81843bac1cda5f459d998b990443edf77af1dedf393bb51f7cd6f"
+    },
+    {
+      "id": "demo-176",
+      "source_id": 176,
+      "source_category": "womens-bags",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/womens-bags/women-handbag-black/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-176.webp",
+      "sha256": "070c3491e109b0aca11ad4543f63d74e5f3e8ab5e4e5fea092193db24bc80616"
+    },
+    {
+      "id": "demo-182",
+      "source_id": 182,
+      "source_category": "womens-jewellery",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/womens-jewellery/green-crystal-earring/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-182.webp",
+      "sha256": "3d4b797e3329a3120c1813ce4084bf7b38bdf44b5116e41171a0b0d646159df5"
+    },
+    {
+      "id": "demo-183",
+      "source_id": 183,
+      "source_category": "womens-jewellery",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/womens-jewellery/green-oval-earring/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-183.webp",
+      "sha256": "5d76f6a1cee6f8620a72a036a1c18672c1e0bf8758053cd7c788784303879dc8"
+    },
+    {
+      "id": "demo-184",
+      "source_id": 184,
+      "source_category": "womens-jewellery",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/womens-jewellery/tropical-earring/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-184.webp",
+      "sha256": "57e27642ec2c3d03b8626a0def4b85bbebea4fd32a5bd58a32d031c26ce1b049"
+    },
+    {
+      "id": "demo-190",
+      "source_id": 190,
+      "source_category": "womens-watches",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/womens-watches/iwc-ingenieur-automatic-steel/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-190.webp",
+      "sha256": "cda4f040e870a7d853b336a64e3cd27fcf3d8fe4fbfea1fe1d602e7b97e08ef6"
+    },
+    {
+      "id": "demo-191",
+      "source_id": 191,
+      "source_category": "womens-watches",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/womens-watches/rolex-cellini-moonphase/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-191.webp",
+      "sha256": "c88a5b0ef3f08bcb6cfbc086cb3824bc0c1764de80e2465b5f53ffbfed21eecb"
+    },
+    {
+      "id": "demo-192",
+      "source_id": 192,
+      "source_category": "womens-watches",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/womens-watches/rolex-datejust-women/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-192.webp",
+      "sha256": "b63b752ac5b891581e00737e03bceb9213693c611ce6ffe0aba6b0da0331fafe"
+    },
+    {
+      "id": "demo-193",
+      "source_id": 193,
+      "source_category": "womens-watches",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/womens-watches/watch-gold-for-women/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-193.webp",
+      "sha256": "a7b5644ca0d485c8e795824c963093aeda90bf8d2051e5d6e83dad647f19455b"
+    },
+    {
+      "id": "demo-194",
+      "source_id": 194,
+      "source_category": "womens-watches",
+      "thumbnail_url": "https://cdn.dummyjson.com/product-images/womens-watches/women's-wrist-watch/thumbnail.webp",
+      "local_image": "/images/catalogue/demo-194.webp",
+      "sha256": "6bcb6d95f5a58c7d43a819426ac70f07a347adf420a66019c2871cc44172db48"
+    }
+  ],
+  "failed_downloads": []
+}

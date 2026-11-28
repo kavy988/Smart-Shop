@@ -43,4 +43,4 @@ Endpoint preferences and saved products stay in browser localStorage. They are d
 - `src/styles.css`: responsive design.
 - `public/images/`: generated photography and exact image-generation prompts.
 
-Replace the sample catalogue with your project data when ready. These eight demo items are not ESCI dataset records; use held-out labelled queries separately for a valid ranking benchmark. The research dataset is available at https://github.com/amazon-science/esci-data.
+The original eight visual fixtures are supplemented by a larger public prototype catalogue from DummyJSON (https://dummyjson.com/docs/products), with local product photographs. Results load 24 products at a time. None of these demo items are ESCI evaluation records; use held-out labelled queries separately for a valid ranking benchmark. Replace the sample catalogue with your project data when ready. The research dataset is available at https://github.com/amazon-science/esci-data.

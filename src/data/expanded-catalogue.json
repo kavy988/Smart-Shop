@@ -1,0 +1,1613 @@
+[
+  {
+    "id": "demo-11",
+    "name": "Annibale Colombo Bed",
+    "category": "Home",
+    "image": "/images/catalogue/demo-11.webp",
+    "description": "The Annibale Colombo Bed is a luxurious and elegant bed frame, crafted with high-quality materials for a comfortable and stylish bedroom.",
+    "subtitle": "Annibale Colombo · Furniture",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Annibale Colombo",
+      "Source category: Furniture"
+    ]
+  },
+  {
+    "id": "demo-12",
+    "name": "Annibale Colombo Sofa",
+    "category": "Home",
+    "image": "/images/catalogue/demo-12.webp",
+    "description": "The Annibale Colombo Sofa is a sophisticated and comfortable seating option, featuring exquisite design and premium upholstery for your living room.",
+    "subtitle": "Annibale Colombo · Furniture",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Annibale Colombo",
+      "Source category: Furniture"
+    ]
+  },
+  {
+    "id": "demo-13",
+    "name": "Bedside Table African Cherry",
+    "category": "Home",
+    "image": "/images/catalogue/demo-13.webp",
+    "description": "The Bedside Table in African Cherry is a stylish and functional addition to your bedroom, providing convenient storage space and a touch of elegance.",
+    "subtitle": "Furniture Co. · Furniture",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Furniture Co.",
+      "Source category: Furniture"
+    ]
+  },
+  {
+    "id": "demo-14",
+    "name": "Knoll Saarinen Executive Conference Chair",
+    "category": "Home",
+    "image": "/images/catalogue/demo-14.webp",
+    "description": "The Knoll Saarinen Executive Conference Chair is a modern and ergonomic chair, perfect for your office or conference room with its timeless design.",
+    "subtitle": "Knoll · Furniture",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Knoll",
+      "Source category: Furniture"
+    ]
+  },
+  {
+    "id": "demo-15",
+    "name": "Wooden Bathroom Sink With Mirror",
+    "category": "Home",
+    "image": "/images/catalogue/demo-15.webp",
+    "description": "The Wooden Bathroom Sink with Mirror is a unique and stylish addition to your bathroom, featuring a wooden sink countertop and a matching mirror.",
+    "subtitle": "Bath Trends · Furniture",
+    "color": "Not specified",
+    "material": "Wooden",
+    "details": [
+      "Brand: Bath Trends",
+      "Source category: Furniture"
+    ]
+  },
+  {
+    "id": "demo-43",
+    "name": "Decoration Swing",
+    "category": "Home",
+    "image": "/images/catalogue/demo-43.webp",
+    "description": "The Decoration Swing is a charming addition to your home decor. Crafted with intricate details, it adds a touch of elegance and whimsy to any room.",
+    "subtitle": "Home Decoration",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Home Decoration"
+    ]
+  },
+  {
+    "id": "demo-44",
+    "name": "Family Tree Photo Frame",
+    "category": "Home",
+    "image": "/images/catalogue/demo-44.webp",
+    "description": "The Family Tree Photo Frame is a sentimental and stylish way to display your cherished family memories. With multiple photo slots, it tells the story of your loved ones.",
+    "subtitle": "Home Decoration",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Home Decoration"
+    ]
+  },
+  {
+    "id": "demo-45",
+    "name": "House Showpiece Plant",
+    "category": "Home",
+    "image": "/images/catalogue/demo-45.webp",
+    "description": "The House Showpiece Plant is an artificial plant that brings a touch of nature to your home without the need for maintenance. It adds greenery and style to any space.",
+    "subtitle": "Home Decoration",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Home Decoration"
+    ]
+  },
+  {
+    "id": "demo-46",
+    "name": "Plant Pot",
+    "category": "Home",
+    "image": "/images/catalogue/demo-46.webp",
+    "description": "The Plant Pot is a stylish container for your favorite plants. With a sleek design, it complements your indoor or outdoor garden, adding a modern touch to your plant display.",
+    "subtitle": "Home Decoration",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Home Decoration"
+    ]
+  },
+  {
+    "id": "demo-47",
+    "name": "Table Lamp",
+    "category": "Home",
+    "image": "/images/catalogue/demo-47.webp",
+    "description": "The Table Lamp is a functional and decorative lighting solution for your living space. With a modern design, it provides both ambient and task lighting, enhancing the atmosphere.",
+    "subtitle": "Home Decoration",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Home Decoration"
+    ]
+  },
+  {
+    "id": "demo-48",
+    "name": "Bamboo Spatula",
+    "category": "Home",
+    "image": "/images/catalogue/demo-48.webp",
+    "description": "The Bamboo Spatula is a versatile kitchen tool made from eco-friendly bamboo. Ideal for flipping, stirring, and serving various dishes.",
+    "subtitle": "Kitchen Accessories",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Kitchen Accessories"
+    ]
+  },
+  {
+    "id": "demo-49",
+    "name": "Black Aluminium Cup",
+    "category": "Home",
+    "image": "/images/catalogue/demo-49.webp",
+    "description": "The Black Aluminium Cup is a stylish and durable cup suitable for both hot and cold beverages. Its sleek black design adds a modern touch to your drinkware collection.",
+    "subtitle": "Kitchen Accessories",
+    "color": "Black",
+    "material": "Aluminium",
+    "details": [
+      "Source category: Kitchen Accessories"
+    ]
+  },
+  {
+    "id": "demo-50",
+    "name": "Black Whisk",
+    "category": "Home",
+    "image": "/images/catalogue/demo-50.webp",
+    "description": "The Black Whisk is a kitchen essential for whisking and beating ingredients. Its ergonomic handle and sleek design make it a practical and stylish tool.",
+    "subtitle": "Kitchen Accessories",
+    "color": "Black",
+    "material": "Not specified",
+    "details": [
+      "Source category: Kitchen Accessories"
+    ]
+  },
+  {
+    "id": "demo-51",
+    "name": "Boxed Blender",
+    "category": "Home",
+    "image": "/images/catalogue/demo-51.webp",
+    "description": "The Boxed Blender is a powerful and compact blender perfect for smoothies, shakes, and more. Its convenient design and multiple functions make it a versatile kitchen appliance.",
+    "subtitle": "Kitchen Accessories",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Kitchen Accessories"
+    ]
+  },
+  {
+    "id": "demo-52",
+    "name": "Carbon Steel Wok",
+    "category": "Home",
+    "image": "/images/catalogue/demo-52.webp",
+    "description": "The Carbon Steel Wok is a versatile cooking pan suitable for stir-frying, sautéing, and deep frying. Its sturdy construction ensures even heat distribution for delicious meals.",
+    "subtitle": "Kitchen Accessories",
+    "color": "Not specified",
+    "material": "Steel",
+    "details": [
+      "Source category: Kitchen Accessories"
+    ]
+  },
+  {
+    "id": "demo-53",
+    "name": "Chopping Board",
+    "category": "Home",
+    "image": "/images/catalogue/demo-53.webp",
+    "description": "The Chopping Board is an essential kitchen accessory for food preparation. Made from durable material, it provides a safe and hygienic surface for cutting and chopping.",
+    "subtitle": "Kitchen Accessories",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Kitchen Accessories"
+    ]
+  },
+  {
+    "id": "demo-54",
+    "name": "Citrus Squeezer Yellow",
+    "category": "Home",
+    "image": "/images/catalogue/demo-54.webp",
+    "description": "The Citrus Squeezer in Yellow is a handy tool for extracting juice from citrus fruits. Its vibrant color adds a cheerful touch to your kitchen gadgets.",
+    "subtitle": "Kitchen Accessories",
+    "color": "Yellow",
+    "material": "Not specified",
+    "details": [
+      "Source category: Kitchen Accessories"
+    ]
+  },
+  {
+    "id": "demo-55",
+    "name": "Egg Slicer",
+    "category": "Home",
+    "image": "/images/catalogue/demo-55.webp",
+    "description": "The Egg Slicer is a convenient tool for slicing boiled eggs evenly. It's perfect for salads, sandwiches, and other dishes where sliced eggs are desired.",
+    "subtitle": "Kitchen Accessories",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Kitchen Accessories"
+    ]
+  },
+  {
+    "id": "demo-56",
+    "name": "Electric Stove",
+    "category": "Home",
+    "image": "/images/catalogue/demo-56.webp",
+    "description": "The Electric Stove provides a portable and efficient cooking solution. Ideal for small kitchens or as an additional cooking surface for various culinary needs.",
+    "subtitle": "Kitchen Accessories",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Kitchen Accessories"
+    ]
+  },
+  {
+    "id": "demo-57",
+    "name": "Fine Mesh Strainer",
+    "category": "Home",
+    "image": "/images/catalogue/demo-57.webp",
+    "description": "The Fine Mesh Strainer is a versatile tool for straining liquids and sifting dry ingredients. Its fine mesh ensures efficient filtering for smooth cooking and baking.",
+    "subtitle": "Kitchen Accessories",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Kitchen Accessories"
+    ]
+  },
+  {
+    "id": "demo-58",
+    "name": "Fork",
+    "category": "Home",
+    "image": "/images/catalogue/demo-58.webp",
+    "description": "The Fork is a classic utensil for various dining and serving purposes. Its durable and ergonomic design makes it a reliable choice for everyday use.",
+    "subtitle": "Kitchen Accessories",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Kitchen Accessories"
+    ]
+  },
+  {
+    "id": "demo-59",
+    "name": "Glass",
+    "category": "Home",
+    "image": "/images/catalogue/demo-59.webp",
+    "description": "The Glass is a versatile and elegant drinking vessel suitable for a variety of beverages. Its clear design allows you to enjoy the colors and textures of your drinks.",
+    "subtitle": "Kitchen Accessories",
+    "color": "Not specified",
+    "material": "Glass",
+    "details": [
+      "Source category: Kitchen Accessories"
+    ]
+  },
+  {
+    "id": "demo-60",
+    "name": "Grater Black",
+    "category": "Home",
+    "image": "/images/catalogue/demo-60.webp",
+    "description": "The Grater in Black is a handy kitchen tool for grating cheese, vegetables, and more. Its sleek design and sharp blades make food preparation efficient and easy.",
+    "subtitle": "Kitchen Accessories",
+    "color": "Black",
+    "material": "Not specified",
+    "details": [
+      "Source category: Kitchen Accessories"
+    ]
+  },
+  {
+    "id": "demo-61",
+    "name": "Hand Blender",
+    "category": "Home",
+    "image": "/images/catalogue/demo-61.webp",
+    "description": "The Hand Blender is a versatile kitchen appliance for blending, pureeing, and mixing. Its compact design and powerful motor make it a convenient tool for various recipes.",
+    "subtitle": "Kitchen Accessories",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Kitchen Accessories"
+    ]
+  },
+  {
+    "id": "demo-62",
+    "name": "Ice Cube Tray",
+    "category": "Home",
+    "image": "/images/catalogue/demo-62.webp",
+    "description": "The Ice Cube Tray is a practical accessory for making ice cubes in various shapes. Perfect for keeping your drinks cool and adding a fun element to your beverages.",
+    "subtitle": "Kitchen Accessories",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Kitchen Accessories"
+    ]
+  },
+  {
+    "id": "demo-63",
+    "name": "Kitchen Sieve",
+    "category": "Home",
+    "image": "/images/catalogue/demo-63.webp",
+    "description": "The Kitchen Sieve is a versatile tool for sifting and straining dry and wet ingredients. Its fine mesh design ensures smooth results in your cooking and baking.",
+    "subtitle": "Kitchen Accessories",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Kitchen Accessories"
+    ]
+  },
+  {
+    "id": "demo-64",
+    "name": "Knife",
+    "category": "Home",
+    "image": "/images/catalogue/demo-64.webp",
+    "description": "The Knife is an essential kitchen tool for chopping, slicing, and dicing. Its sharp blade and ergonomic handle make it a reliable choice for food preparation.",
+    "subtitle": "Kitchen Accessories",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Kitchen Accessories"
+    ]
+  },
+  {
+    "id": "demo-65",
+    "name": "Lunch Box",
+    "category": "Home",
+    "image": "/images/catalogue/demo-65.webp",
+    "description": "The Lunch Box is a convenient and portable container for packing and carrying your meals. With compartments for different foods, it's perfect for on-the-go dining.",
+    "subtitle": "Kitchen Accessories",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Kitchen Accessories"
+    ]
+  },
+  {
+    "id": "demo-66",
+    "name": "Microwave Oven",
+    "category": "Home",
+    "image": "/images/catalogue/demo-66.webp",
+    "description": "The Microwave Oven is a versatile kitchen appliance for quick and efficient cooking, reheating, and defrosting. Its compact size makes it suitable for various kitchen setups.",
+    "subtitle": "Kitchen Accessories",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Kitchen Accessories"
+    ]
+  },
+  {
+    "id": "demo-67",
+    "name": "Mug Tree Stand",
+    "category": "Home",
+    "image": "/images/catalogue/demo-67.webp",
+    "description": "The Mug Tree Stand is a stylish and space-saving solution for organizing your mugs. Keep your favorite mugs easily accessible and neatly displayed in your kitchen.",
+    "subtitle": "Kitchen Accessories",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Kitchen Accessories"
+    ]
+  },
+  {
+    "id": "demo-68",
+    "name": "Pan",
+    "category": "Home",
+    "image": "/images/catalogue/demo-68.webp",
+    "description": "The Pan is a versatile and essential cookware item for frying, sautéing, and cooking various dishes. Its non-stick coating ensures easy food release and cleanup.",
+    "subtitle": "Kitchen Accessories",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Kitchen Accessories"
+    ]
+  },
+  {
+    "id": "demo-69",
+    "name": "Plate",
+    "category": "Home",
+    "image": "/images/catalogue/demo-69.webp",
+    "description": "The Plate is a classic and essential dishware item for serving meals. Its durable and stylish design makes it suitable for everyday use or special occasions.",
+    "subtitle": "Kitchen Accessories",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Kitchen Accessories"
+    ]
+  },
+  {
+    "id": "demo-70",
+    "name": "Red Tongs",
+    "category": "Home",
+    "image": "/images/catalogue/demo-70.webp",
+    "description": "The Red Tongs are versatile kitchen tongs suitable for various cooking and serving tasks. Their vibrant color adds a pop of excitement to your kitchen utensils.",
+    "subtitle": "Kitchen Accessories",
+    "color": "Red",
+    "material": "Not specified",
+    "details": [
+      "Source category: Kitchen Accessories"
+    ]
+  },
+  {
+    "id": "demo-71",
+    "name": "Silver Pot With Glass Cap",
+    "category": "Home",
+    "image": "/images/catalogue/demo-71.webp",
+    "description": "The Silver Pot with Glass Cap is a stylish and functional cookware item for boiling, simmering, and preparing delicious meals. Its glass cap allows you to monitor cooking progress.",
+    "subtitle": "Kitchen Accessories",
+    "color": "Silver",
+    "material": "Glass",
+    "details": [
+      "Source category: Kitchen Accessories"
+    ]
+  },
+  {
+    "id": "demo-72",
+    "name": "Slotted Turner",
+    "category": "Home",
+    "image": "/images/catalogue/demo-72.webp",
+    "description": "The Slotted Turner is a kitchen utensil designed for flipping and turning food items. Its slotted design allows excess liquid to drain, making it ideal for frying and sautéing.",
+    "subtitle": "Kitchen Accessories",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Kitchen Accessories"
+    ]
+  },
+  {
+    "id": "demo-73",
+    "name": "Spice Rack",
+    "category": "Home",
+    "image": "/images/catalogue/demo-73.webp",
+    "description": "The Spice Rack is a convenient organizer for your spices and seasonings. Keep your kitchen essentials within reach and neatly arranged with this stylish spice rack.",
+    "subtitle": "Kitchen Accessories",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Kitchen Accessories"
+    ]
+  },
+  {
+    "id": "demo-74",
+    "name": "Spoon",
+    "category": "Home",
+    "image": "/images/catalogue/demo-74.webp",
+    "description": "The Spoon is a versatile kitchen utensil for stirring, serving, and tasting. Its ergonomic design and durable construction make it an essential tool for every kitchen.",
+    "subtitle": "Kitchen Accessories",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Kitchen Accessories"
+    ]
+  },
+  {
+    "id": "demo-75",
+    "name": "Tray",
+    "category": "Home",
+    "image": "/images/catalogue/demo-75.webp",
+    "description": "The Tray is a functional and decorative item for serving snacks, appetizers, or drinks. Its stylish design makes it a versatile accessory for entertaining guests.",
+    "subtitle": "Kitchen Accessories",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Kitchen Accessories"
+    ]
+  },
+  {
+    "id": "demo-76",
+    "name": "Wooden Rolling Pin",
+    "category": "Home",
+    "image": "/images/catalogue/demo-76.webp",
+    "description": "The Wooden Rolling Pin is a classic kitchen tool for rolling out dough for baking. Its smooth surface and sturdy handles make it easy to achieve uniform thickness.",
+    "subtitle": "Kitchen Accessories",
+    "color": "Not specified",
+    "material": "Wooden",
+    "details": [
+      "Source category: Kitchen Accessories"
+    ]
+  },
+  {
+    "id": "demo-77",
+    "name": "Yellow Peeler",
+    "category": "Home",
+    "image": "/images/catalogue/demo-77.webp",
+    "description": "The Yellow Peeler is a handy tool for peeling fruits and vegetables with ease. Its bright yellow color adds a cheerful touch to your kitchen gadgets.",
+    "subtitle": "Kitchen Accessories",
+    "color": "Yellow",
+    "material": "Not specified",
+    "details": [
+      "Source category: Kitchen Accessories"
+    ]
+  },
+  {
+    "id": "demo-78",
+    "name": "Apple MacBook Pro 14 Inch Space Grey",
+    "category": "Tech",
+    "image": "/images/catalogue/demo-78.webp",
+    "description": "The MacBook Pro 14 Inch in Space Grey is a powerful and sleek laptop, featuring Apple's M1 Pro chip for exceptional performance and a stunning Retina display.",
+    "subtitle": "Apple · Laptops",
+    "color": "Space Grey",
+    "material": "Not specified",
+    "details": [
+      "Brand: Apple",
+      "Source category: Laptops"
+    ]
+  },
+  {
+    "id": "demo-79",
+    "name": "Asus Zenbook Pro Dual Screen Laptop",
+    "category": "Tech",
+    "image": "/images/catalogue/demo-79.webp",
+    "description": "The Asus Zenbook Pro Dual Screen Laptop is a high-performance device with dual screens, providing productivity and versatility for creative professionals.",
+    "subtitle": "Asus · Laptops",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Asus",
+      "Source category: Laptops"
+    ]
+  },
+  {
+    "id": "demo-80",
+    "name": "Huawei Matebook X Pro",
+    "category": "Tech",
+    "image": "/images/catalogue/demo-80.webp",
+    "description": "The Huawei Matebook X Pro is a slim and stylish laptop with a high-resolution touchscreen display, offering a premium experience for users on the go.",
+    "subtitle": "Huawei · Laptops",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Huawei",
+      "Source category: Laptops"
+    ]
+  },
+  {
+    "id": "demo-81",
+    "name": "Lenovo Yoga 920",
+    "category": "Tech",
+    "image": "/images/catalogue/demo-81.webp",
+    "description": "The Lenovo Yoga 920 is a 2-in-1 convertible laptop with a flexible hinge, allowing you to use it as a laptop or tablet, offering versatility and portability.",
+    "subtitle": "Lenovo · Laptops",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Lenovo",
+      "Source category: Laptops"
+    ]
+  },
+  {
+    "id": "demo-82",
+    "name": "New DELL XPS 13 9300 Laptop",
+    "category": "Tech",
+    "image": "/images/catalogue/demo-82.webp",
+    "description": "The New DELL XPS 13 9300 Laptop is a compact and powerful device, featuring a virtually borderless InfinityEdge display and high-end performance for various tasks.",
+    "subtitle": "Dell · Laptops",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Dell",
+      "Source category: Laptops"
+    ]
+  },
+  {
+    "id": "demo-93",
+    "name": "Brown Leather Belt Watch",
+    "category": "Watches",
+    "image": "/images/catalogue/demo-93.webp",
+    "description": "The Brown Leather Belt Watch is a stylish timepiece with a classic design. Featuring a genuine leather strap and a sleek dial, it adds a touch of sophistication to your look.",
+    "subtitle": "Fashion Timepieces · Mens Watches",
+    "color": "Brown",
+    "material": "Genuine Leather",
+    "details": [
+      "Brand: Fashion Timepieces",
+      "Source category: Mens Watches"
+    ]
+  },
+  {
+    "id": "demo-94",
+    "name": "Longines Master Collection",
+    "category": "Watches",
+    "image": "/images/catalogue/demo-94.webp",
+    "description": "The Longines Master Collection is an elegant and refined watch known for its precision and craftsmanship. With a timeless design, it's a symbol of luxury and sophistication.",
+    "subtitle": "Longines · Mens Watches",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Longines",
+      "Source category: Mens Watches"
+    ]
+  },
+  {
+    "id": "demo-95",
+    "name": "Rolex Cellini Date Black Dial",
+    "category": "Watches",
+    "image": "/images/catalogue/demo-95.webp",
+    "description": "The Rolex Cellini Date with Black Dial is a classic and prestigious watch. With a black dial and date complication, it exudes sophistication and is a symbol of Rolex's heritage.",
+    "subtitle": "Rolex · Mens Watches",
+    "color": "Black",
+    "material": "Not specified",
+    "details": [
+      "Brand: Rolex",
+      "Source category: Mens Watches"
+    ]
+  },
+  {
+    "id": "demo-96",
+    "name": "Rolex Cellini Moonphase",
+    "category": "Watches",
+    "image": "/images/catalogue/demo-96.webp",
+    "description": "The Rolex Cellini Moonphase is a masterpiece of horology, featuring a moon phase complication and exquisite design. It reflects Rolex's commitment to precision and elegance.",
+    "subtitle": "Rolex · Mens Watches",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Rolex",
+      "Source category: Mens Watches"
+    ]
+  },
+  {
+    "id": "demo-97",
+    "name": "Rolex Datejust",
+    "category": "Watches",
+    "image": "/images/catalogue/demo-97.webp",
+    "description": "The Rolex Datejust is an iconic and versatile timepiece with a date window. Known for its timeless design and reliability, it's a symbol of Rolex's watchmaking excellence.",
+    "subtitle": "Rolex · Mens Watches",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Rolex",
+      "Source category: Mens Watches"
+    ]
+  },
+  {
+    "id": "demo-98",
+    "name": "Rolex Submariner Watch",
+    "category": "Watches",
+    "image": "/images/catalogue/demo-98.webp",
+    "description": "The Rolex Submariner is a legendary dive watch with a rich history. Known for its durability and water resistance, it's a symbol of adventure and exploration.",
+    "subtitle": "Rolex · Mens Watches",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Rolex",
+      "Source category: Mens Watches"
+    ]
+  },
+  {
+    "id": "demo-99",
+    "name": "Amazon Echo Plus",
+    "category": "Audio",
+    "image": "/images/catalogue/demo-99.webp",
+    "description": "The Amazon Echo Plus is a smart speaker with built-in Alexa voice control. It features premium sound quality and serves as a hub for controlling smart home devices.",
+    "subtitle": "Amazon · Mobile Accessories",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Amazon",
+      "Source category: Mobile Accessories"
+    ]
+  },
+  {
+    "id": "demo-100",
+    "name": "Apple Airpods",
+    "category": "Tech",
+    "image": "/images/catalogue/demo-100.webp",
+    "description": "The Apple Airpods offer a seamless wireless audio experience. With easy pairing, high-quality sound, and Siri integration, they are perfect for on-the-go listening.",
+    "subtitle": "Apple · Mobile Accessories",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Apple",
+      "Source category: Mobile Accessories"
+    ]
+  },
+  {
+    "id": "demo-101",
+    "name": "Apple AirPods Max Silver",
+    "category": "Audio",
+    "image": "/images/catalogue/demo-101.webp",
+    "description": "The Apple AirPods Max in Silver are premium over-ear headphones with high-fidelity audio, adaptive EQ, and active noise cancellation. Experience immersive sound in style.",
+    "subtitle": "Apple · Mobile Accessories",
+    "color": "Silver",
+    "material": "Silver",
+    "details": [
+      "Brand: Apple",
+      "Source category: Mobile Accessories"
+    ]
+  },
+  {
+    "id": "demo-102",
+    "name": "Apple Airpower Wireless Charger",
+    "category": "Tech",
+    "image": "/images/catalogue/demo-102.webp",
+    "description": "The Apple AirPower Wireless Charger provides a convenient way to charge your compatible Apple devices wirelessly. Simply place your devices on the charging mat for effortless charging.",
+    "subtitle": "Apple · Mobile Accessories",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Apple",
+      "Source category: Mobile Accessories"
+    ]
+  },
+  {
+    "id": "demo-103",
+    "name": "Apple HomePod Mini Cosmic Grey",
+    "category": "Audio",
+    "image": "/images/catalogue/demo-103.webp",
+    "description": "The Apple HomePod Mini in Cosmic Grey is a compact smart speaker that delivers impressive audio and integrates seamlessly with the Apple ecosystem for a smart home experience.",
+    "subtitle": "Apple · Mobile Accessories",
+    "color": "Grey",
+    "material": "Not specified",
+    "details": [
+      "Brand: Apple",
+      "Source category: Mobile Accessories"
+    ]
+  },
+  {
+    "id": "demo-104",
+    "name": "Apple iPhone Charger",
+    "category": "Tech",
+    "image": "/images/catalogue/demo-104.webp",
+    "description": "The Apple iPhone Charger is a high-quality charger designed for fast and efficient charging of your iPhone. Ensure your device stays powered up and ready to go.",
+    "subtitle": "Apple · Mobile Accessories",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Apple",
+      "Source category: Mobile Accessories"
+    ]
+  },
+  {
+    "id": "demo-105",
+    "name": "Apple MagSafe Battery Pack",
+    "category": "Tech",
+    "image": "/images/catalogue/demo-105.webp",
+    "description": "The Apple MagSafe Battery Pack is a portable and convenient way to add extra battery life to your MagSafe-compatible iPhone. Attach it magnetically for a secure connection.",
+    "subtitle": "Apple · Mobile Accessories",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Apple",
+      "Source category: Mobile Accessories"
+    ]
+  },
+  {
+    "id": "demo-106",
+    "name": "Apple Watch Series 4 Gold",
+    "category": "Tech",
+    "image": "/images/catalogue/demo-106.webp",
+    "description": "The Apple Watch Series 4 in Gold is a stylish and advanced smartwatch with features like heart rate monitoring, fitness tracking, and a beautiful Retina display.",
+    "subtitle": "Apple · Mobile Accessories",
+    "color": "Gold",
+    "material": "Gold",
+    "details": [
+      "Brand: Apple",
+      "Source category: Mobile Accessories"
+    ]
+  },
+  {
+    "id": "demo-107",
+    "name": "Beats Flex Wireless Earphones",
+    "category": "Audio",
+    "image": "/images/catalogue/demo-107.webp",
+    "description": "The Beats Flex Wireless Earphones offer a comfortable and versatile audio experience. With magnetic earbuds and up to 12 hours of battery life, they are ideal for everyday use.",
+    "subtitle": "Beats · Mobile Accessories",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Beats",
+      "Source category: Mobile Accessories"
+    ]
+  },
+  {
+    "id": "demo-108",
+    "name": "iPhone 12 Silicone Case with MagSafe Plum",
+    "category": "Tech",
+    "image": "/images/catalogue/demo-108.webp",
+    "description": "The iPhone 12 Silicone Case with MagSafe in Plum is a stylish and protective case designed for the iPhone 12. It features MagSafe technology for easy attachment of accessories.",
+    "subtitle": "Apple · Mobile Accessories",
+    "color": "Not specified",
+    "material": "Silicone",
+    "details": [
+      "Brand: Apple",
+      "Source category: Mobile Accessories"
+    ]
+  },
+  {
+    "id": "demo-109",
+    "name": "Monopod",
+    "category": "Tech",
+    "image": "/images/catalogue/demo-109.webp",
+    "description": "The Monopod is a versatile camera accessory for stable and adjustable shooting. Perfect for capturing selfies, group photos, and videos with ease.",
+    "subtitle": "TechGear · Mobile Accessories",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: TechGear",
+      "Source category: Mobile Accessories"
+    ]
+  },
+  {
+    "id": "demo-110",
+    "name": "Selfie Lamp with iPhone",
+    "category": "Tech",
+    "image": "/images/catalogue/demo-110.webp",
+    "description": "The Selfie Lamp with iPhone is a portable and adjustable LED light designed to enhance your selfies and video calls. Attach it to your iPhone for well-lit photos.",
+    "subtitle": "GadgetMaster · Mobile Accessories",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: GadgetMaster",
+      "Source category: Mobile Accessories"
+    ]
+  },
+  {
+    "id": "demo-111",
+    "name": "Selfie Stick Monopod",
+    "category": "Tech",
+    "image": "/images/catalogue/demo-111.webp",
+    "description": "The Selfie Stick Monopod is a extendable and foldable device for capturing the perfect selfie or group photo. Compatible with smartphones and cameras.",
+    "subtitle": "SnapTech · Mobile Accessories",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: SnapTech",
+      "Source category: Mobile Accessories"
+    ]
+  },
+  {
+    "id": "demo-112",
+    "name": "TV Studio Camera Pedestal",
+    "category": "Tech",
+    "image": "/images/catalogue/demo-112.webp",
+    "description": "The TV Studio Camera Pedestal is a professional-grade camera support system for smooth and precise camera movements in a studio setting. Ideal for broadcast and production.",
+    "subtitle": "ProVision · Mobile Accessories",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: ProVision",
+      "Source category: Mobile Accessories"
+    ]
+  },
+  {
+    "id": "demo-121",
+    "name": "iPhone 5s",
+    "category": "Tech",
+    "image": "/images/catalogue/demo-121.webp",
+    "description": "The iPhone 5s is a classic smartphone known for its compact design and advanced features during its release. While it's an older model, it still provides a reliable user experience.",
+    "subtitle": "Apple · Smartphones",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Apple",
+      "Source category: Smartphones"
+    ]
+  },
+  {
+    "id": "demo-122",
+    "name": "iPhone 6",
+    "category": "Tech",
+    "image": "/images/catalogue/demo-122.webp",
+    "description": "The iPhone 6 is a stylish and capable smartphone with a larger display and improved performance. It introduced new features and design elements, making it a popular choice in its time.",
+    "subtitle": "Apple · Smartphones",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Apple",
+      "Source category: Smartphones"
+    ]
+  },
+  {
+    "id": "demo-123",
+    "name": "iPhone 13 Pro",
+    "category": "Tech",
+    "image": "/images/catalogue/demo-123.webp",
+    "description": "The iPhone 13 Pro is a cutting-edge smartphone with a powerful camera system, high-performance chip, and stunning display. It offers advanced features for users who demand top-notch technology.",
+    "subtitle": "Apple · Smartphones",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Apple",
+      "Source category: Smartphones"
+    ]
+  },
+  {
+    "id": "demo-124",
+    "name": "iPhone X",
+    "category": "Tech",
+    "image": "/images/catalogue/demo-124.webp",
+    "description": "The iPhone X is a flagship smartphone featuring a bezel-less OLED display, facial recognition technology (Face ID), and impressive performance. It represents a milestone in iPhone design and innovation.",
+    "subtitle": "Apple · Smartphones",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Apple",
+      "Source category: Smartphones"
+    ]
+  },
+  {
+    "id": "demo-125",
+    "name": "Oppo A57",
+    "category": "Tech",
+    "image": "/images/catalogue/demo-125.webp",
+    "description": "The Oppo A57 is a mid-range smartphone known for its sleek design and capable features. It offers a balance of performance and affordability, making it a popular choice.",
+    "subtitle": "Oppo · Smartphones",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Oppo",
+      "Source category: Smartphones"
+    ]
+  },
+  {
+    "id": "demo-126",
+    "name": "Oppo F19 Pro Plus",
+    "category": "Tech",
+    "image": "/images/catalogue/demo-126.webp",
+    "description": "The Oppo F19 Pro Plus is a feature-rich smartphone with a focus on camera capabilities. It boasts advanced photography features and a powerful performance for a premium user experience.",
+    "subtitle": "Oppo · Smartphones",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Oppo",
+      "Source category: Smartphones"
+    ]
+  },
+  {
+    "id": "demo-127",
+    "name": "Oppo K1",
+    "category": "Tech",
+    "image": "/images/catalogue/demo-127.webp",
+    "description": "The Oppo K1 series offers a range of smartphones with various features and specifications. Known for their stylish design and reliable performance, the Oppo K1 series caters to diverse user preferences.",
+    "subtitle": "Oppo · Smartphones",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Oppo",
+      "Source category: Smartphones"
+    ]
+  },
+  {
+    "id": "demo-128",
+    "name": "Realme C35",
+    "category": "Tech",
+    "image": "/images/catalogue/demo-128.webp",
+    "description": "The Realme C35 is a budget-friendly smartphone with a focus on providing essential features for everyday use. It offers a reliable performance and user-friendly experience.",
+    "subtitle": "Realme · Smartphones",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Realme",
+      "Source category: Smartphones"
+    ]
+  },
+  {
+    "id": "demo-129",
+    "name": "Realme X",
+    "category": "Tech",
+    "image": "/images/catalogue/demo-129.webp",
+    "description": "The Realme X is a mid-range smartphone known for its sleek design and impressive display. It offers a good balance of performance and camera capabilities for users seeking a quality device.",
+    "subtitle": "Realme · Smartphones",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Realme",
+      "Source category: Smartphones"
+    ]
+  },
+  {
+    "id": "demo-130",
+    "name": "Realme XT",
+    "category": "Tech",
+    "image": "/images/catalogue/demo-130.webp",
+    "description": "The Realme XT is a feature-rich smartphone with a focus on camera technology. It comes equipped with advanced camera sensors, delivering high-quality photos and videos for photography enthusiasts.",
+    "subtitle": "Realme · Smartphones",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Realme",
+      "Source category: Smartphones"
+    ]
+  },
+  {
+    "id": "demo-131",
+    "name": "Samsung Galaxy S7",
+    "category": "Tech",
+    "image": "/images/catalogue/demo-131.webp",
+    "description": "The Samsung Galaxy S7 is a flagship smartphone known for its sleek design and advanced features. It features a high-resolution display, powerful camera, and robust performance.",
+    "subtitle": "Samsung · Smartphones",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Samsung",
+      "Source category: Smartphones"
+    ]
+  },
+  {
+    "id": "demo-132",
+    "name": "Samsung Galaxy S8",
+    "category": "Tech",
+    "image": "/images/catalogue/demo-132.webp",
+    "description": "The Samsung Galaxy S8 is a premium smartphone with an Infinity Display, offering a stunning visual experience. It boasts advanced camera capabilities and cutting-edge technology.",
+    "subtitle": "Samsung · Smartphones",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Samsung",
+      "Source category: Smartphones"
+    ]
+  },
+  {
+    "id": "demo-133",
+    "name": "Samsung Galaxy S10",
+    "category": "Tech",
+    "image": "/images/catalogue/demo-133.webp",
+    "description": "The Samsung Galaxy S10 is a flagship device featuring a dynamic AMOLED display, versatile camera system, and powerful performance. It represents innovation and excellence in smartphone technology.",
+    "subtitle": "Samsung · Smartphones",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Samsung",
+      "Source category: Smartphones"
+    ]
+  },
+  {
+    "id": "demo-134",
+    "name": "Vivo S1",
+    "category": "Tech",
+    "image": "/images/catalogue/demo-134.webp",
+    "description": "The Vivo S1 is a stylish and mid-range smartphone offering a blend of design and performance. It features a vibrant display, capable camera system, and reliable functionality.",
+    "subtitle": "Vivo · Smartphones",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Vivo",
+      "Source category: Smartphones"
+    ]
+  },
+  {
+    "id": "demo-135",
+    "name": "Vivo V9",
+    "category": "Tech",
+    "image": "/images/catalogue/demo-135.webp",
+    "description": "The Vivo V9 is a smartphone known for its sleek design and emphasis on capturing high-quality selfies. It features a notch display, dual-camera setup, and a modern design.",
+    "subtitle": "Vivo · Smartphones",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Vivo",
+      "Source category: Smartphones"
+    ]
+  },
+  {
+    "id": "demo-136",
+    "name": "Vivo X21",
+    "category": "Tech",
+    "image": "/images/catalogue/demo-136.webp",
+    "description": "The Vivo X21 is a premium smartphone with a focus on cutting-edge technology. It features an in-display fingerprint sensor, a high-resolution display, and advanced camera capabilities.",
+    "subtitle": "Vivo · Smartphones",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Vivo",
+      "Source category: Smartphones"
+    ]
+  },
+  {
+    "id": "demo-137",
+    "name": "American Football",
+    "category": "Accessories",
+    "image": "/images/catalogue/demo-137.webp",
+    "description": "The American Football is a classic ball used in American football games. It is designed for throwing and catching, making it an essential piece of equipment for the sport.",
+    "subtitle": "Sports Accessories",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Sports Accessories"
+    ]
+  },
+  {
+    "id": "demo-138",
+    "name": "Baseball Ball",
+    "category": "Accessories",
+    "image": "/images/catalogue/demo-138.webp",
+    "description": "The Baseball Ball is a standard baseball used in baseball games. It features a durable leather cover and is designed for pitching, hitting, and fielding in the game of baseball.",
+    "subtitle": "Sports Accessories",
+    "color": "Not specified",
+    "material": "Leather",
+    "details": [
+      "Source category: Sports Accessories"
+    ]
+  },
+  {
+    "id": "demo-139",
+    "name": "Baseball Glove",
+    "category": "Accessories",
+    "image": "/images/catalogue/demo-139.webp",
+    "description": "The Baseball Glove is a protective glove worn by baseball players. It is designed to catch and field the baseball, providing players with comfort and control during the game.",
+    "subtitle": "Sports Accessories",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Sports Accessories"
+    ]
+  },
+  {
+    "id": "demo-140",
+    "name": "Basketball",
+    "category": "Accessories",
+    "image": "/images/catalogue/demo-140.webp",
+    "description": "The Basketball is a standard ball used in basketball games. It is designed for dribbling, shooting, and passing in the game of basketball, suitable for both indoor and outdoor play.",
+    "subtitle": "Sports Accessories",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Sports Accessories"
+    ]
+  },
+  {
+    "id": "demo-141",
+    "name": "Basketball Rim",
+    "category": "Accessories",
+    "image": "/images/catalogue/demo-141.webp",
+    "description": "The Basketball Rim is a sturdy hoop and net assembly mounted on a basketball backboard. It provides a target for shooting and scoring in the game of basketball.",
+    "subtitle": "Sports Accessories",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Sports Accessories"
+    ]
+  },
+  {
+    "id": "demo-142",
+    "name": "Cricket Ball",
+    "category": "Accessories",
+    "image": "/images/catalogue/demo-142.webp",
+    "description": "The Cricket Ball is a hard leather ball used in the sport of cricket. It is bowled and batted in the game, and its hardness and seam contribute to the dynamics of cricket play.",
+    "subtitle": "Sports Accessories",
+    "color": "Not specified",
+    "material": "Leather",
+    "details": [
+      "Source category: Sports Accessories"
+    ]
+  },
+  {
+    "id": "demo-143",
+    "name": "Cricket Bat",
+    "category": "Accessories",
+    "image": "/images/catalogue/demo-143.webp",
+    "description": "The Cricket Bat is an essential piece of cricket equipment used by batsmen to hit the cricket ball. It is made of wood and comes in various sizes and designs.",
+    "subtitle": "Sports Accessories",
+    "color": "Not specified",
+    "material": "Wood",
+    "details": [
+      "Source category: Sports Accessories"
+    ]
+  },
+  {
+    "id": "demo-144",
+    "name": "Cricket Helmet",
+    "category": "Accessories",
+    "image": "/images/catalogue/demo-144.webp",
+    "description": "The Cricket Helmet is a protective headgear worn by cricket players, especially batsmen and wicketkeepers. It provides protection against fast bowling and bouncers.",
+    "subtitle": "Sports Accessories",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Sports Accessories"
+    ]
+  },
+  {
+    "id": "demo-145",
+    "name": "Cricket Wicket",
+    "category": "Accessories",
+    "image": "/images/catalogue/demo-145.webp",
+    "description": "The Cricket Wicket is a set of three stumps and two bails, forming a wicket used in the sport of cricket. Batsmen aim to protect the wicket while scoring runs.",
+    "subtitle": "Sports Accessories",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Sports Accessories"
+    ]
+  },
+  {
+    "id": "demo-146",
+    "name": "Feather Shuttlecock",
+    "category": "Accessories",
+    "image": "/images/catalogue/demo-146.webp",
+    "description": "The Feather Shuttlecock is used in the sport of badminton. It features natural feathers and is designed for high-speed play, providing stability and accuracy during matches.",
+    "subtitle": "Sports Accessories",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Sports Accessories"
+    ]
+  },
+  {
+    "id": "demo-147",
+    "name": "Football",
+    "category": "Accessories",
+    "image": "/images/catalogue/demo-147.webp",
+    "description": "The Football, also known as a soccer ball, is the standard ball used in the sport of football (soccer). It is designed for kicking and passing in the game.",
+    "subtitle": "Sports Accessories",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Sports Accessories"
+    ]
+  },
+  {
+    "id": "demo-148",
+    "name": "Golf Ball",
+    "category": "Accessories",
+    "image": "/images/catalogue/demo-148.webp",
+    "description": "The Golf Ball is a small ball used in the sport of golf. It features dimples on its surface, providing aerodynamic lift and distance when struck by a golf club.",
+    "subtitle": "Sports Accessories",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Sports Accessories"
+    ]
+  },
+  {
+    "id": "demo-149",
+    "name": "Iron Golf",
+    "category": "Accessories",
+    "image": "/images/catalogue/demo-149.webp",
+    "description": "The Iron Golf is a type of golf club designed for various golf shots. It features a solid metal head and is used for approach shots, chipping, and other golfing techniques.",
+    "subtitle": "Sports Accessories",
+    "color": "Not specified",
+    "material": "Metal",
+    "details": [
+      "Source category: Sports Accessories"
+    ]
+  },
+  {
+    "id": "demo-150",
+    "name": "Metal Baseball Bat",
+    "category": "Accessories",
+    "image": "/images/catalogue/demo-150.webp",
+    "description": "The Metal Baseball Bat is a durable and lightweight baseball bat made from metal alloys. It is commonly used in baseball games for hitting and batting practice.",
+    "subtitle": "Sports Accessories",
+    "color": "Not specified",
+    "material": "Metal",
+    "details": [
+      "Source category: Sports Accessories"
+    ]
+  },
+  {
+    "id": "demo-151",
+    "name": "Tennis Ball",
+    "category": "Accessories",
+    "image": "/images/catalogue/demo-151.webp",
+    "description": "The Tennis Ball is a standard ball used in the sport of tennis. It is designed for bouncing and hitting with tennis rackets during matches or practice sessions.",
+    "subtitle": "Sports Accessories",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Sports Accessories"
+    ]
+  },
+  {
+    "id": "demo-152",
+    "name": "Tennis Racket",
+    "category": "Accessories",
+    "image": "/images/catalogue/demo-152.webp",
+    "description": "The Tennis Racket is an essential piece of equipment used in the sport of tennis. It features a frame with strings and a grip, allowing players to hit the tennis ball.",
+    "subtitle": "Sports Accessories",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Sports Accessories"
+    ]
+  },
+  {
+    "id": "demo-153",
+    "name": "Volleyball",
+    "category": "Accessories",
+    "image": "/images/catalogue/demo-153.webp",
+    "description": "The Volleyball is a standard ball used in the sport of volleyball. It is designed for passing, setting, and spiking over the net during volleyball matches.",
+    "subtitle": "Sports Accessories",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Sports Accessories"
+    ]
+  },
+  {
+    "id": "demo-154",
+    "name": "Black Sun Glasses",
+    "category": "Accessories",
+    "image": "/images/catalogue/demo-154.webp",
+    "description": "The Black Sun Glasses are a classic and stylish choice, featuring a sleek black frame and tinted lenses. They provide both UV protection and a fashionable look.",
+    "subtitle": "Fashion Shades · Sunglasses",
+    "color": "Black",
+    "material": "Not specified",
+    "details": [
+      "Brand: Fashion Shades",
+      "Source category: Sunglasses"
+    ]
+  },
+  {
+    "id": "demo-155",
+    "name": "Classic Sun Glasses",
+    "category": "Accessories",
+    "image": "/images/catalogue/demo-155.webp",
+    "description": "The Classic Sun Glasses offer a timeless design with a neutral frame and UV-protected lenses. These sunglasses are versatile and suitable for various occasions.",
+    "subtitle": "Fashion Shades · Sunglasses",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Fashion Shades",
+      "Source category: Sunglasses"
+    ]
+  },
+  {
+    "id": "demo-156",
+    "name": "Green and Black Glasses",
+    "category": "Accessories",
+    "image": "/images/catalogue/demo-156.webp",
+    "description": "The Green and Black Glasses feature a bold combination of green and black colors, adding a touch of vibrancy to your eyewear collection. They are both stylish and eye-catching.",
+    "subtitle": "Fashion Shades · Sunglasses",
+    "color": "Black",
+    "material": "Not specified",
+    "details": [
+      "Brand: Fashion Shades",
+      "Source category: Sunglasses"
+    ]
+  },
+  {
+    "id": "demo-157",
+    "name": "Party Glasses",
+    "category": "Accessories",
+    "image": "/images/catalogue/demo-157.webp",
+    "description": "The Party Glasses are designed to add flair to your party outfit. With unique shapes or colorful frames, they're perfect for adding a playful touch to your look during celebrations.",
+    "subtitle": "Fashion Fun · Sunglasses",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Fashion Fun",
+      "Source category: Sunglasses"
+    ]
+  },
+  {
+    "id": "demo-158",
+    "name": "Sunglasses",
+    "category": "Accessories",
+    "image": "/images/catalogue/demo-158.webp",
+    "description": "The Sunglasses offer a classic and simple design with a focus on functionality. These sunglasses provide essential UV protection while maintaining a timeless look.",
+    "subtitle": "Fashion Shades · Sunglasses",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Fashion Shades",
+      "Source category: Sunglasses"
+    ]
+  },
+  {
+    "id": "demo-159",
+    "name": "iPad Mini 2021 Starlight",
+    "category": "Tech",
+    "image": "/images/catalogue/demo-159.webp",
+    "description": "The iPad Mini 2021 in Starlight is a compact and powerful tablet from Apple. Featuring a stunning Retina display, powerful A-series chip, and a sleek design, it offers a premium tablet experience.",
+    "subtitle": "Apple · Tablets",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Apple",
+      "Source category: Tablets"
+    ]
+  },
+  {
+    "id": "demo-160",
+    "name": "Samsung Galaxy Tab S8 Plus Grey",
+    "category": "Tech",
+    "image": "/images/catalogue/demo-160.webp",
+    "description": "The Samsung Galaxy Tab S8 Plus in Grey is a high-performance Android tablet by Samsung. With a large AMOLED display, powerful processor, and S Pen support, it's ideal for productivity and entertainment.",
+    "subtitle": "Samsung · Tablets",
+    "color": "Grey",
+    "material": "Not specified",
+    "details": [
+      "Brand: Samsung",
+      "Source category: Tablets"
+    ]
+  },
+  {
+    "id": "demo-161",
+    "name": "Samsung Galaxy Tab White",
+    "category": "Tech",
+    "image": "/images/catalogue/demo-161.webp",
+    "description": "The Samsung Galaxy Tab in White is a sleek and versatile Android tablet. With a vibrant display, long-lasting battery, and a range of features, it offers a great user experience for various tasks.",
+    "subtitle": "Samsung · Tablets",
+    "color": "White",
+    "material": "Not specified",
+    "details": [
+      "Brand: Samsung",
+      "Source category: Tablets"
+    ]
+  },
+  {
+    "id": "demo-172",
+    "name": "Blue Women's Handbag",
+    "category": "Accessories",
+    "image": "/images/catalogue/demo-172.webp",
+    "description": "The Blue Women's Handbag is a stylish and spacious accessory for everyday use. With a vibrant blue color and multiple compartments, it combines fashion and functionality.",
+    "subtitle": "Fashionista · Womens Bags",
+    "color": "Blue",
+    "material": "Not specified",
+    "details": [
+      "Brand: Fashionista",
+      "Source category: Womens Bags"
+    ]
+  },
+  {
+    "id": "demo-173",
+    "name": "Heshe Women's Leather Bag",
+    "category": "Accessories",
+    "image": "/images/catalogue/demo-173.webp",
+    "description": "The Heshe Women's Leather Bag is a luxurious and high-quality leather bag for the sophisticated woman. With a timeless design and durable craftsmanship, it's a versatile accessory.",
+    "subtitle": "Heshe · Womens Bags",
+    "color": "Not specified",
+    "material": "Leather",
+    "details": [
+      "Brand: Heshe",
+      "Source category: Womens Bags"
+    ]
+  },
+  {
+    "id": "demo-174",
+    "name": "Prada Women Bag",
+    "category": "Accessories",
+    "image": "/images/catalogue/demo-174.webp",
+    "description": "The Prada Women Bag is an iconic designer bag that exudes elegance and luxury. Crafted with precision and featuring the Prada logo, it's a statement piece for fashion enthusiasts.",
+    "subtitle": "Prada · Womens Bags",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Prada",
+      "Source category: Womens Bags"
+    ]
+  },
+  {
+    "id": "demo-175",
+    "name": "White Faux Leather Backpack",
+    "category": "Accessories",
+    "image": "/images/catalogue/demo-175.webp",
+    "description": "The White Faux Leather Backpack is a trendy and practical backpack for the modern woman. With a sleek white design and ample storage space, it's perfect for both casual and on-the-go styles.",
+    "subtitle": "Urban Chic · Womens Bags",
+    "color": "White",
+    "material": "Faux Leather",
+    "details": [
+      "Brand: Urban Chic",
+      "Source category: Womens Bags"
+    ]
+  },
+  {
+    "id": "demo-176",
+    "name": "Women Handbag Black",
+    "category": "Accessories",
+    "image": "/images/catalogue/demo-176.webp",
+    "description": "The Women Handbag in Black is a classic and versatile accessory that complements various outfits. With a timeless black color and functional design, it's a must-have in every woman's wardrobe.",
+    "subtitle": "Elegance Collection · Womens Bags",
+    "color": "Black",
+    "material": "Not specified",
+    "details": [
+      "Brand: Elegance Collection",
+      "Source category: Womens Bags"
+    ]
+  },
+  {
+    "id": "demo-182",
+    "name": "Green Crystal Earring",
+    "category": "Accessories",
+    "image": "/images/catalogue/demo-182.webp",
+    "description": "The Green Crystal Earring is a dazzling accessory that features a vibrant green crystal. With a classic design, it adds a touch of elegance to your ensemble, perfect for formal or special occasions.",
+    "subtitle": "Womens Jewellery",
+    "color": "Green",
+    "material": "Not specified",
+    "details": [
+      "Source category: Womens Jewellery"
+    ]
+  },
+  {
+    "id": "demo-183",
+    "name": "Green Oval Earring",
+    "category": "Accessories",
+    "image": "/images/catalogue/demo-183.webp",
+    "description": "The Green Oval Earring is a stylish and versatile accessory with a unique oval shape. Whether for casual or dressy occasions, its green hue and contemporary design make it a standout piece.",
+    "subtitle": "Womens Jewellery",
+    "color": "Green",
+    "material": "Not specified",
+    "details": [
+      "Source category: Womens Jewellery"
+    ]
+  },
+  {
+    "id": "demo-184",
+    "name": "Tropical Earring",
+    "category": "Accessories",
+    "image": "/images/catalogue/demo-184.webp",
+    "description": "The Tropical Earring is a fun and playful accessory inspired by tropical elements. Featuring vibrant colors and a lively design, it's perfect for adding a touch of summer to your look.",
+    "subtitle": "Womens Jewellery",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Womens Jewellery"
+    ]
+  },
+  {
+    "id": "demo-190",
+    "name": "IWC Ingenieur Automatic Steel",
+    "category": "Watches",
+    "image": "/images/catalogue/demo-190.webp",
+    "description": "The IWC Ingenieur Automatic Steel watch is a durable and sophisticated timepiece. With a stainless steel case and automatic movement, it combines precision and style for watch enthusiasts.",
+    "subtitle": "IWC · Womens Watches",
+    "color": "Not specified",
+    "material": "Stainless Steel",
+    "details": [
+      "Brand: IWC",
+      "Source category: Womens Watches"
+    ]
+  },
+  {
+    "id": "demo-191",
+    "name": "Rolex Cellini Moonphase",
+    "category": "Watches",
+    "image": "/images/catalogue/demo-191.webp",
+    "description": "The Rolex Cellini Moonphase watch is a masterpiece of horology. Featuring a moon phase complication, it showcases the craftsmanship and elegance that Rolex is renowned for.",
+    "subtitle": "Rolex · Womens Watches",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Rolex",
+      "Source category: Womens Watches"
+    ]
+  },
+  {
+    "id": "demo-192",
+    "name": "Rolex Datejust Women",
+    "category": "Watches",
+    "image": "/images/catalogue/demo-192.webp",
+    "description": "The Rolex Datejust Women's watch is an iconic timepiece designed for women. With a timeless design and a date complication, it offers both elegance and functionality.",
+    "subtitle": "Rolex · Womens Watches",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Rolex",
+      "Source category: Womens Watches"
+    ]
+  },
+  {
+    "id": "demo-193",
+    "name": "Watch Gold for Women",
+    "category": "Watches",
+    "image": "/images/catalogue/demo-193.webp",
+    "description": "The Gold Women's Watch is a stunning accessory that combines luxury and style. Featuring a gold-plated case and a chic design, it adds a touch of glamour to any outfit.",
+    "subtitle": "Fashion Gold · Womens Watches",
+    "color": "Gold",
+    "material": "Gold-Plated",
+    "details": [
+      "Brand: Fashion Gold",
+      "Source category: Womens Watches"
+    ]
+  },
+  {
+    "id": "demo-194",
+    "name": "Women's Wrist Watch",
+    "category": "Watches",
+    "image": "/images/catalogue/demo-194.webp",
+    "description": "The Women's Wrist Watch is a versatile and fashionable timepiece for everyday wear. With a comfortable strap and a simple yet elegant design, it complements various styles.",
+    "subtitle": "Fashion Co. · Womens Watches",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Fashion Co.",
+      "Source category: Womens Watches"
+    ]
+  }
+]

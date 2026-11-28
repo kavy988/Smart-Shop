@@ -47,4 +47,4 @@ Use the website's **Compare → Your model connection** panel to set the complet
 
 ## Catalogue versus evaluation
 
-The eight frontend products and original generated photographs are demonstration fixtures. They are not a substitute for held-out ESCI evaluation data. Train and evaluate the model in Python using proper query-level splits. Import evaluation artefacts only after they have been measured; the website currently displays no invented nDCG or accuracy values.
+The frontend combines original design fixtures with imported DummyJSON prototype products and their photographs. These demo records are not a substitute for held-out ESCI evaluation data. Train and evaluate the model in Python using proper query-level splits. Import evaluation artefacts only after they have been measured; the website currently displays no invented nDCG or accuracy values.

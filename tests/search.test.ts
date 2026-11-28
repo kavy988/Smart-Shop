@@ -1,10 +1,12 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { products } from '../src/data/catalogue';
-import { keywordSearch, validateRanking, validateEndpoint } from '../src/lib/search';
+import { existsSync } from 'node:fs';
+import path from 'node:path';
+import { products, featuredProducts } from '../src/data/catalogue';
+import { keywordSearch, neuralSearch, validateRanking, validateEndpoint } from '../src/lib/search';
 
 test('a specific watch query ranks the matching watch first', () => {
-  assert.equal(keywordSearch('minimal black watch', products)[0].product.id, 'watch-noir');
+  assert.equal(keywordSearch('minimal black watch', featuredProducts)[0].product.id, 'watch-noir');
 });
 test('unmatched queries return no results and blank queries retain catalogue order', () => {
   assert.deepEqual(keywordSearch('interstellar pineapple', products), []);
@@ -24,4 +26,29 @@ test('endpoint validation rejects unsafe schemes and embedded credentials', () =
   assert.equal(validateEndpoint('http://localhost:8000/rank'), 'http://localhost:8000/rank');
   assert.throws(() => validateEndpoint('javascript:alert(1)'));
   assert.throws(() => validateEndpoint('https://user:password@example.com/rank'));
+});
+
+test('the expanded demo has unique product IDs and real local photographs', () => {
+  assert.ok(products.length >= 80, 'The catalogue should offer meaningful variety beyond the initial design fixtures.');
+  assert.equal(new Set(products.map(product => product.id)).size, products.length);
+  for (const product of products) {
+    assert.ok(product.name.trim() && product.description.trim());
+    assert.ok(existsSync(path.join(process.cwd(), 'public', product.image)), `Missing image for ${product.id}`);
+  }
+});
+
+test('the API adapter sends the full catalogue and displays only returned product IDs', async () => {
+  const originalFetch = globalThis.fetch;
+  let sent: Record<string, unknown> | undefined;
+  globalThis.fetch = async (_input, options) => {
+    assert.equal(options?.credentials, 'omit');
+    sent = JSON.parse(String(options?.body));
+    return new Response(JSON.stringify({ results: [{ id: products[1].id, score: 0.42 }] }), { status: 200, headers: { 'Content-Type': 'application/json' } });
+  };
+  try {
+    const ranked = await neuralSearch('wireless headphones', products, 'http://localhost:8000/rank');
+    assert.equal(sent?.query, 'wireless headphones');
+    assert.equal((sent?.candidates as unknown[]).length, products.length);
+    assert.deepEqual(ranked.map(result => result.product.id), [products[1].id]);
+  } finally { globalThis.fetch = originalFetch; }
 });
