@@ -6,12 +6,22 @@ A React + TypeScript product-discovery website with the approved pale-blue, navy
 
 Use Node 22.12+ (Node 24 recommended) and pnpm 11.25.0.
 
+Open the `product-search` folder in VS Code. In **Terminal → New Terminal**, run:
+
 ```sh
 pnpm install
 pnpm dev
 ```
 
-Open the Local URL printed by Vite, normally http://127.0.0.1:5173.
+Open the Local URL printed by Vite, normally http://127.0.0.1:5173. Keep the terminal running while using the website. This is the recommended way to work on the app; source changes appear automatically.
+
+### Using VS Code's Go Live button
+
+Go Live uses Live Server, which cannot compile the React/TypeScript source in `src/`. Serving the source `index.html` directly produces a blank page.
+
+This folder includes `.vscode/settings.json` to make Live Server serve the compiled `dist/` folder. Run `pnpm build`, stop any existing Live Server by clicking **Port: 5500**, then click **Go Live** again. Open http://127.0.0.1:5500. Rebuild after source changes to update this preview. Keep `dist/` if you use Go Live.
+
+Alternatively, use Vite's built-in preview after building:
 
 ```sh
 pnpm test
