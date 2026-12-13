@@ -56,3 +56,28 @@ test('the API adapter sends the full catalogue and displays only returned produc
     assert.deepEqual(ranked.map(result => result.product.id), [products[1].id]);
   } finally { globalThis.fetch = originalFetch; }
 });
+
+import { shortlist, cachedRanking } from '../../app/src/lib/search';
+
+test('fast ranking bounds the pool and keeps semantic fallback', () => {
+  const hits = keywordSearch('everyday backpack', products);
+  assert.deepEqual(shortlist(hits, products), hits.slice(0, 64).map(hit => hit.product));
+  assert.equal(shortlist(hits, products).length, 64);
+  assert.equal(shortlist([], products), products);
+});
+
+test('cache isolates endpoints and candidates and retries failed calls', async t => {
+  let calls = 0;
+  t.mock.method(globalThis, 'fetch', async () => {
+    if (++calls === 1) return new Response(null, {status: 503});
+    return Response.json({results: [{id: products[0].id, score: 1}]});
+  });
+  const run = (size = 1, path = 'rank') => cachedRanking('watch', products.slice(0, size), 'https://example.org/' + path, new AbortController().signal);
+  await assert.rejects(run(), /503/);
+  await run();
+  await run();
+  assert.equal(calls, 2);
+  await run(2);
+  await run(2, 'other');
+  assert.equal(calls, 4);
+});

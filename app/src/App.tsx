@@ -5,7 +5,7 @@ import { exampleQueries, products, catalogueHighlights } from './data/catalogue'
 import { Icon } from './components/Icon';
 import { SearchForm } from './components/SearchForm';
 import { ProductCard } from './components/ProductCard';
-import { keywordSearch, neuralSearch, validateEndpoint } from './lib/search';
+import { keywordSearch, cachedRanking, shortlist, validateEndpoint } from './lib/search';
 import { readStored, writeStored } from './lib/storage';
 import { resolveModelEndpoint } from './lib/endpoint';
 
@@ -103,27 +103,35 @@ export default function App() {
   useEffect(() => { writeStored('product-search:endpoint:v2', endpoint); }, [endpoint]);
   useEffect(() => { setVisibleLimit(24); }, [route, color, material, sort, mode]);
   useEffect(() => { if (!toast) return; const timer = setTimeout(() => setToast(''), 2800); return () => clearTimeout(timer); }, [toast]);
+  const baseline = useMemo(() => keywordSearch(route.query, products), [route.query]);
+  const [exhaustive, setExhaustive] = useState(false);
+  const pool = useMemo(() => products.filter(product => (route.category === 'All products' || product.category === route.category) && (color === 'All colours' || product.color === color) && (material === 'All materials' || product.material === material)), [route.category, color, material]);
+  const poolSet = useMemo(() => new Set(pool), [pool]);
+  const candidates = useMemo(() => {
+    if (route.page === 'compare') return exhaustive ? products : shortlist(baseline, products);
+    return shortlist(baseline.filter(({ product }) => poolSet.has(product)), pool);
+  }, [route.page, exhaustive, baseline, pool, poolSet]);
+
   useEffect(() => {
     setNeural([]); setApiError(''); setBusy(false);
     if (!route.query || !endpoint || !(route.page === 'compare' || route.page === 'search' && mode === 'neural')) return;
     const controller = new AbortController();
     setBusy(true);
-    neuralSearch(route.query, products, endpoint, controller.signal)
+    cachedRanking(route.query, candidates, endpoint, controller.signal)
       .then(results => { if (!controller.signal.aborted) setNeural(results); })
       .catch(error => { if (!controller.signal.aborted) setApiError(error instanceof Error ? error.message : 'The model request failed.'); })
       .finally(() => { if (!controller.signal.aborted) setBusy(false); });
     return () => controller.abort();
-  }, [route.page, route.query, endpoint, mode, retry]);
+  }, [route.page, route.query, endpoint, mode, retry, candidates]);
 
-  const baseline = useMemo(() => keywordSearch(route.query, products), [route.query]);
   const activeFilters = Number(color !== 'All colours') + Number(material !== 'All materials');
   const visible = useMemo(() => {
     let results = route.page === 'saved' ? products.filter(product => saved.has(product.id)).map(product => ({ product, score: 0 })) : mode === 'neural' && route.query ? neural : baseline;
-    results = results.filter(({ product }) => (route.category === 'All products' || product.category === route.category) && (color === 'All colours' || product.color === color) && (material === 'All materials' || product.material === material));
+    results = results.filter(({ product }) => poolSet.has(product));
     if (sort === 'name-asc') results = [...results].sort((a, b) => a.product.name.localeCompare(b.product.name));
     if (sort === 'name-desc') results = [...results].sort((a, b) => b.product.name.localeCompare(a.product.name));
     return results;
-  }, [route, saved, mode, neural, baseline, color, material, sort]);
+  }, [route, saved, mode, neural, baseline, poolSet, sort]);
 
   const toggleSave = (id: string) => { setSavedIds(previous => previous.includes(id) ? previous.filter(value => value !== id) : [...previous, id]); setToast(saved.has(id) ? 'Removed from your collection' : 'Saved to your collection'); };
   const search = (query: string) => go(route.page === 'home' || route.page === 'compare' ? 'compare' : 'search', query);
@@ -167,16 +175,17 @@ export default function App() {
           : visible.length ? <div className={`product-grid results-grid ${listView ? 'is-list' : ''}`}>{visible.slice(0, visibleLimit).map(({ product }) => card(product))}</div>
           : <div className="empty-state"><Icon name={route.page === 'saved' ? 'bookmark' : 'search'} size={32}/><h2>{route.page === 'saved' ? 'Make it your collection.' : 'No finds this time.'}</h2><p>{route.page === 'saved' ? 'Tap the bookmark on any product to save it here.' : 'Try fewer words, a different category, or clear your filters. This search uses the products in our demo catalogue.'}</p><button className="button button--navy" onClick={() => { setMode('keyword'); setColor('All colours'); setMaterial('All materials'); category('All products'); }}>Explore all products</button></div>}
         {visible.length > visibleLimit && !(mode === 'neural' && (busy || apiError)) && <div className="load-more"><p>Showing {Math.min(visibleLimit, visible.length)} of {visible.length} products</p><button className="button button--outline" onClick={() => setVisibleLimit(limit => limit + 24)}>Show more products</button></div>}
-        <p className="catalogue-footnote">Illustrative catalogue · {route.page === 'saved' ? 'Saved on this device' : mode === 'keyword' ? 'Keyword ranking uses a lexical BM25 baseline' : endpoint ? 'Ranked by your connected service' : 'Neural model not connected'}</p>
+        <p className="catalogue-footnote">Illustrative catalogue · {route.page === 'saved' ? 'Saved on this device' : mode === 'keyword' ? 'Keyword ranking uses a lexical BM25 baseline' : endpoint ? (candidates.length < pool.length ? 'AI ranks the top keyword matches' : 'Ranked by your connected service') : 'Neural model not connected'}</p>
       </section>}
 
       {route.page === 'compare' && <section className="compare-page page-gutter">
         <div className="workspace-heading"><div><h1>Compare search results</h1><p>One query. Keyword and AI results side by side.</p></div></div>
         <SearchForm initial={route.query} onSearch={search} submitLabel="Compare results"/>
         <div className="query-suggestions"><span>Try a search</span>{exampleQueries.map(query => <button key={query} onClick={() => go('compare', query)}>{query}</button>)}</div>
+        <label><input type="checkbox" checked={exhaustive} onChange={event => setExhaustive(event.target.checked)}/> Rank all {products.length.toLocaleString()} products with AI (slower)</label>
         <div className="comparison-grid">
           <section className="ranking-column"><div className="ranking-heading"><div><h2>Keyword search</h2></div><span className="method-tag">BM25</span></div><p className="ranking-description">Matches the words in your search.</p>{!route.query ? <div className="ranking-empty"><Icon name="search" size={29}/><p>Start with a query to see the keyword ranking.</p></div> : baseline.length ? <div className="ranking-list">{baseline.slice(0, 10).map(({ product, score }, index) => card(product, true, index + 1, score))}</div> : <div className="ranking-empty"><p>No keyword matches for this query.</p></div>}</section>
-          <section className="ranking-column ranking-column--neural"><div className="ranking-heading"><div><h2>AI search</h2></div><Icon name="spark" size={23}/></div><p className="ranking-description">Uses your trained model to rank product relevance.</p>{!endpoint ? <div className="ranking-empty"><div className="neural-placeholder-icon"><Icon name="spark" size={28}/></div><h3>Ready when your model is.</h3><p>Connect your ranking endpoint below. Actual model results will appear here.</p><span className="quiet-label">No simulated neural results</span></div> : !route.query ? <div className="ranking-empty"><Icon name="search" size={29}/><p>Enter a query to call your configured model.</p></div> : busy ? <div className="ranking-empty" role="status"><span className="spinner"/><p>Your model is ranking the catalogue…</p></div> : apiError ? <div className="ranking-empty" role="alert"><h3>The endpoint didn’t respond as expected.</h3><p>{apiError}</p><button className="button button--outline" onClick={() => setRetry(value => value + 1)}>Retry request</button></div> : neural.length ? <div className="ranking-list">{neural.slice(0, 10).map(({ product, score }, index) => card(product, true, index + 1, score))}</div> : <div className="ranking-empty"><p>Your model returned no products for this query.</p></div>}</section>
+          <section className="ranking-column ranking-column--neural"><div className="ranking-heading"><div><h2>AI search</h2></div><Icon name="spark" size={23}/></div><p className="ranking-description">{candidates.length === products.length ? 'Your model ranks the full catalogue.' : `Your model ranks the top ${candidates.length} keyword matches.`}</p>{!endpoint ? <div className="ranking-empty"><div className="neural-placeholder-icon"><Icon name="spark" size={28}/></div><h3>Ready when your model is.</h3><p>Connect your ranking endpoint below. Actual model results will appear here.</p><span className="quiet-label">No simulated neural results</span></div> : !route.query ? <div className="ranking-empty"><Icon name="search" size={29}/><p>Enter a query to call your configured model.</p></div> : busy ? <div className="ranking-empty" role="status"><span className="spinner"/><p>Ranking {candidates.length.toLocaleString()} products…</p></div> : apiError ? <div className="ranking-empty" role="alert"><h3>The endpoint didn’t respond as expected.</h3><p>{apiError}</p><button className="button button--outline" onClick={() => setRetry(value => value + 1)}>Retry request</button></div> : neural.length ? <div className="ranking-list">{neural.slice(0, 10).map(({ product, score }, index) => card(product, true, index + 1, score))}</div> : <div className="ranking-empty"><p>Your model returned no products for this query.</p></div>}</section>
         </div>
         <p className="comparison-note">Showing up to ten products per ranking method. Scores belong to their own ranking methods and are not directly comparable. <a href="/evaluation.json" target="_blank" rel="noreferrer">View measured ESCI sample results</a>.</p>
         <ConnectionPanel endpoint={endpoint} onConnect={value => { setEndpoint(value); setRetry(current => current + 1); setToast('Endpoint configured'); }} onDisconnect={() => { setEndpoint(''); setMode('keyword'); setToast('Model endpoint disconnected'); }} busy={busy}/>

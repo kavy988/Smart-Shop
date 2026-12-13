@@ -84,3 +84,27 @@ export async function neuralSearch(query: string, catalogue: Product[], endpoint
     signal?.removeEventListener('abort', abort);
   }
 }
+
+export function shortlist(matches: RankedProduct[], pool: Product[]): Product[] {
+  if (!matches.length || pool.length <= 64) return pool;
+  return matches.slice(0, 64).map(match => match.product);
+}
+
+// Catalogue records are immutable for the lifetime of this page.
+const rankings = new Map<string, { expires: number; results: RankedProduct[] }>();
+
+export async function cachedRanking(query: string, candidates: Product[], endpoint: string, signal: AbortSignal) {
+  signal.throwIfAborted();
+  if (!candidates.length) return [];
+  const key = JSON.stringify([endpoint, query, candidates.map(item => item.id)]);
+  const hit = rankings.get(key);
+  if (hit && hit.expires > Date.now()) return hit.results;
+  const results = await neuralSearch(query, candidates, endpoint, signal);
+  signal.throwIfAborted();
+  if (results.length) {
+    rankings.delete(key);
+    if (rankings.size >= 20) rankings.delete(rankings.keys().next().value!);
+    rankings.set(key, { results, expires: Date.now() + 300_000 });
+  }
+  return results;
+}

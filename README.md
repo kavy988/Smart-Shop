@@ -125,10 +125,12 @@ load lazily on product cards. `app/catalogue/additional-products.json` stores
 1,808 curated source records; `source.json` records each photograph’s source,
 size, and hash. Refreshing the importer preserves these additions.
 
-The API accepts up to 2,000 candidates per request. Both BM25 and the original
-Transformer receive the complete catalogue; the model scores and returned order
-are preserved. There are no product-type rules or score cutoffs. Only the first
-24 browsing cards are rendered initially, and photos load as needed.
+The API accepts up to 2,000 candidates per request. By default the website
+uses BM25 to shortlist up to 64 matches and MiniLM to rank them. This can miss
+semantic matches outside the shortlist. For an independent comparison select
+**Rank all**. Searches with no keyword hits or at most 64 eligible products
+score the entire eligible pool. The page caches up to 20 successful rankings
+for five minutes, keyed by endpoint, query and candidate IDs.
 
 ## Catalogue storage and loading
 
