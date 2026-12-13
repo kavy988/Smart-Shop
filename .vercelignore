@@ -2,7 +2,7 @@
 .openai
 .venv
 node_modules
-dist
+app/dist
 .env.local
 .DS_Store
 **/__pycache__
@@ -12,3 +12,7 @@ Model/results
 Model/*.ipynb
 tests
 design-assets
+
+environment/.venv
+environment/node_modules
+SmartShop.code-workspace

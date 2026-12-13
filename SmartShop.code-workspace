@@ -1,0 +1,61 @@
+{
+  "folders": [
+    {
+      "name": "App — website",
+      "path": "app"
+    },
+    {
+      "name": "Backend — ranking API",
+      "path": "backend"
+    },
+    {
+      "name": "Model — notebook and weights",
+      "path": "Model"
+    },
+    {
+      "name": "Deployment — hosting and Docker",
+      "path": "deployment"
+    },
+    {
+      "name": "Environment — dependencies and settings",
+      "path": "environment"
+    },
+    {
+      "name": "Tests",
+      "path": "tests"
+    },
+    {
+      "name": "Project settings",
+      "path": "."
+    }
+  ],
+  "settings": {
+    "files.exclude": {
+      "**/node_modules": true,
+      "**/.venv": true,
+      "**/__pycache__": true,
+      "**/.pytest_cache": true,
+      "**/.ipynb_checkpoints": true,
+      "**/*.tsbuildinfo": true,
+      "**/.DS_Store": true,
+      ".openai": true,
+      "**/dist": true,
+      "app": true,
+      "backend": true,
+      "Model": true,
+      "deployment": true,
+      "environment": true,
+      "tests": true,
+      ".vscode": true
+    },
+    "explorer.fileNesting.enabled": true,
+    "explorer.fileNesting.expand": false,
+    "explorer.fileNesting.patterns": {
+      "package.json": "pnpm-lock.yaml, pnpm-workspace.yaml",
+      "vercel.json": ".vercelignore, .python-version, requirements.txt"
+    },
+    "python.defaultInterpreterPath": "${workspaceFolder:Project settings}/.venv/bin/python",
+    "liveServer.settings.multiRootWorkspaceName": "App — website",
+    "liveServer.settings.root": "/dist"
+  }
+}

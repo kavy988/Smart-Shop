@@ -5,9 +5,9 @@ import math
 from fastapi.testclient import TestClient
 import pytest
 
-from Model.api import app
-from Model import ranker as ranker_module
-from Model.thermal import ThermalLimitError
+from backend.api import app
+from backend import ranker as ranker_module
+from backend.thermal import ThermalLimitError
 
 
 @pytest.fixture(scope='module')

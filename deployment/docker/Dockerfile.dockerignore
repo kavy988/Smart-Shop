@@ -1,7 +1,7 @@
 .git
 .venv
 node_modules
-dist
+app/dist
 .env.local
 .DS_Store
 .pytest_cache
@@ -11,3 +11,12 @@ Model/results
 Model/*.ipynb
 Model/saved_models/minilm_esci
 Model/saved_models/minilm_escii
+
+environment/.venv
+environment/node_modules
+SmartShop.code-workspace
+
+**/.venv
+**/node_modules
+**/.env
+**/.env.*

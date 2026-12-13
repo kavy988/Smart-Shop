@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { resolveModelEndpoint } from '../src/lib/endpoint';
+import { resolveModelEndpoint } from '../../app/src/lib/endpoint';
 
 test('Live Server, Vite and local previews connect to the Python API', () => {
   for (const origin of ['http://127.0.0.1:5500', 'http://localhost:5173', 'http://127.0.0.1:4173', 'http://127.0.0.1:8000']) {

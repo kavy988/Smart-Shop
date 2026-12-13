@@ -48,7 +48,7 @@ results out of hyperparameter selection and preserve complete query groups.
 From `product-search/`:
 
 ```sh
-.venv/bin/python -m uvicorn Model.api:app --host 127.0.0.1 --port 8000
+.venv/bin/python -m uvicorn backend.api:app --host 127.0.0.1 --port 8000
 ```
 
 `GET /api/rank` (or `/health`) reports readiness. `POST /api/rank` (or `/rank`) accepts a query and candidate
@@ -69,4 +69,7 @@ The five serving files (weights, model config, tokenizer, tokenizer config,
 and training metadata) are versioned on GitHub so deployment needs no training
 or authenticated model download. Raw datasets and generated results are kept
 locally and excluded from Git and Vercel uploads. The executed notebook and
-`public/evaluation.json` preserve the original measured results.
+`app/public/evaluation.json` preserve the original measured results.
+
+The ranking server lives in `backend/`. Environment setup is explained in
+`environment/README.md`, and hosting instructions are in `deployment/`.

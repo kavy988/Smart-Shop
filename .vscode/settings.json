@@ -1,5 +1,5 @@
 {
-  "liveServer.settings.root": "/dist",
+  "liveServer.settings.root": "/app/dist",
   "files.exclude": {
     "**/node_modules": true,
     "**/.venv": true,
@@ -8,7 +8,7 @@
     "**/.ipynb_checkpoints": true,
     "**/*.tsbuildinfo": true,
     "**/.DS_Store": true,
-    "dist": true,
-    ".openai": true
+    ".openai": true,
+    "**/dist": true
   }
 }

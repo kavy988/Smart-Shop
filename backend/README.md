@@ -1,14 +1,14 @@
 # Python model integration
 
-The project now includes `Model/api.py`, which loads the selected checkpoint.
-Run `.venv/bin/python -m uvicorn Model.api:app --host 127.0.0.1 --port 8000`
+The project now includes `backend/api.py`, which loads the selected checkpoint.
+Run `.venv/bin/python -m uvicorn backend.api:app --host 127.0.0.1 --port 8000`
 from `product-search/`. The built website and model are served together at that
 URL. `/health` or `GET /api/rank` reports readiness. Local inference defaults to CPU with two
 threads; serious macOS thermal pressure returns HTTP 503.
 
 The API accepts at most 500 candidates and returns up to `top_k` known IDs.
 It never replaces a model failure with keyword results. See the notebook and
-`public/evaluation.json` for the measured, sampled ESCI results.
+`app/public/evaluation.json` for the measured, sampled ESCI results.
 
 ## Request
 
@@ -58,4 +58,4 @@ Use the website's **Compare → Your model connection** panel to set the complet
 The frontend combines original design fixtures with imported DummyJSON prototype products and their photographs. These demo records are not a substitute for held-out ESCI evaluation data. Train and evaluate the model in Python using proper query-level splits. Import evaluation artefacts only after they have been measured; the website currently displays no invented nDCG or accuracy values.
 
 Vercel serves `api/rank.py` at `/api/rank`. The `/rank` alias remains available.
-See [Vercel setup](vercel.md) for the model bundle settings.
+See [Vercel setup](../deployment/vercel/README.md) for the model bundle settings.

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Import a bounded, reproducible synthetic demo catalogue and its real thumbnails.
 
-Run from any directory: python3 scripts/import-catalogue.py
+Run from any directory: python3 app/catalogue/import_catalogue.py
 Only public DummyJSON product fields are requested. Prices, reviews and customer
 data are deliberately excluded. The downloaded products are prototype data, not
 the ESCI training dataset or output from a trained model.
@@ -168,7 +168,7 @@ def main():
     print(f"Source products: {data.get('total', len(products))}; selected: {len(selected)}", flush=True)
     (ROOT / 'public' / 'images' / 'catalogue').mkdir(parents=True, exist_ok=True)
     (ROOT / 'src' / 'data').mkdir(parents=True, exist_ok=True)
-    (ROOT / 'data').mkdir(parents=True, exist_ok=True)
+    (ROOT / 'catalogue').mkdir(parents=True, exist_ok=True)
     imported, provenance, failed = [], [], []
     with ThreadPoolExecutor(max_workers=8) as pool:
         jobs = {pool.submit(normalize_and_download, product): product for product in selected}
@@ -208,7 +208,7 @@ def main():
         'products': provenance,
         'failed_downloads': failed,
     }
-    (ROOT / 'data' / 'catalogue-source.json').write_text(json.dumps(metadata, indent=2, ensure_ascii=False) + '\n')
+    (ROOT / 'catalogue' / 'source.json').write_text(json.dumps(metadata, indent=2, ensure_ascii=False) + '\n')
     print(json.dumps({'imported': len(imported), 'categories': metadata['category_counts'], 'failed': len(failed)}), flush=True)
     if not imported:
         raise SystemExit('No products imported')

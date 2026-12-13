@@ -2,8 +2,8 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync } from 'node:fs';
 import path from 'node:path';
-import { products, featuredProducts } from '../src/data/catalogue';
-import { keywordSearch, neuralSearch, validateRanking, validateEndpoint } from '../src/lib/search';
+import { products, featuredProducts } from '../../app/src/data/catalogue';
+import { keywordSearch, neuralSearch, validateRanking, validateEndpoint } from '../../app/src/lib/search';
 
 test('a specific watch query ranks the matching watch first', () => {
   assert.equal(keywordSearch('minimal black watch', featuredProducts)[0].product.id, 'watch-noir');
@@ -33,7 +33,7 @@ test('the expanded demo has unique product IDs and real local photographs', () =
   assert.equal(new Set(products.map(product => product.id)).size, products.length);
   for (const product of products) {
     assert.ok(product.name.trim() && product.description.trim());
-    assert.ok(existsSync(path.join(process.cwd(), 'public', product.image)), `Missing image for ${product.id}`);
+    assert.ok(existsSync(path.join(process.cwd(), 'app', 'public', product.image)), `Missing image for ${product.id}`);
   }
 });
 

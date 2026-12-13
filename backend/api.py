@@ -102,5 +102,5 @@ def rank(payload: RankRequest, request: Request):
 
 # Production uses one server: API routes above, Vite build below.
 if not os.environ.get('VERCEL'):
-    app.mount('/', StaticFiles(directory=PROJECT_DIR / 'dist', html=True, check_dir=False), name='website')
+    app.mount('/', StaticFiles(directory=PROJECT_DIR / 'app' / 'dist', html=True, check_dir=False), name='website')
 

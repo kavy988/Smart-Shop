@@ -5,10 +5,10 @@
   "type": "module",
   "packageManager": "pnpm@11.25.0",
   "scripts": {
-    "dev": "vite --host 127.0.0.1",
-    "build": "tsc -b && vite build --configLoader native",
-    "preview": "vite preview --host 127.0.0.1",
-    "test": "node --import tsx --test tests/*.test.ts"
+    "dev": "vite --config app/vite.config.ts --host 127.0.0.1",
+    "build": "tsc -b app/tsconfig.json && vite build --config app/vite.config.ts --configLoader native",
+    "preview": "vite preview --config app/vite.config.ts --host 127.0.0.1",
+    "test": "node --import tsx --test tests/web/*.test.ts"
   },
   "dependencies": {
     "react": "^19.2.0",

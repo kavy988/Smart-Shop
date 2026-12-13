@@ -15,9 +15,9 @@ needed.
    opts an existing eligible project in.
 3. Leave `VITE_MODEL_ENDPOINT` unset. The website calls its own `/api/rank`.
    Remove an old override if it points to localhost or a static website.
-4. Deploy. `vercel.json` pins the pnpm install/build commands, `dist` output,
+4. Deploy. `vercel.json` pins the pnpm install/build commands, `app/dist` output,
    model include files, and 60-second API duration. `.python-version` selects
-   Python 3.12; the single `requirements.txt` uses a verified Linux CPU-only
+   Python 3.12; `environment/requirements.txt`, reached through the root requirements entrypoint, uses a verified Linux CPU-only
    PyTorch wheel.
 5. Open `https://YOUR-DEPLOYMENT/api/rank`. Expect `model_loaded: true` and
    `selected_epoch: 2`. Then test **Compare** on the website. The first model
@@ -28,7 +28,7 @@ never substitutes keyword results under the neural label. The selected model
 loads locally from the function bundle and is reused within a warm instance.
 
 Raw ESCI files, notebook outputs, rejected experiments, `node_modules`, and the
-local `.venv` are excluded from the function/source upload. Dependencies are
+local `environment/.venv` are excluded from the function/source upload. Dependencies are
 installed on Vercel. Never delete the retained `minilm_esci_light` checkpoint.
 
 The setup has local build, real-model API, cold-start-without-lifespan, CORS,
