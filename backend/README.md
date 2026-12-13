@@ -6,7 +6,7 @@ from `product-search/`. The built website and model are served together at that
 URL. `/health` or `GET /api/rank` reports readiness. Local inference defaults to CPU with two
 threads; serious macOS thermal pressure returns HTTP 503.
 
-The API accepts at most 500 candidates and returns up to `top_k` known IDs.
+The API accepts at most 2,000 candidates and returns up to `top_k` known IDs.
 It never replaces a model failure with keyword results. See the notebook and
 `app/public/evaluation.json` for the measured, sampled ESCI results.
 

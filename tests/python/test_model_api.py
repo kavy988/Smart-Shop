@@ -57,6 +57,9 @@ def test_duplicate_and_invalid_requests(client):
     body = payload()
     body['top_k'] = 0
     assert client.post('/rank', json=body).status_code == 422
+    body = payload()
+    body['candidates'] = [{'id': str(i), 'title': 'Example product'} for i in range(2001)]
+    assert client.post('/rank', json=body).status_code == 422
 
 
 @pytest.mark.parametrize('origin', ['http://127.0.0.1:5173', 'http://127.0.0.1:5500', 'http://localhost:5500'])

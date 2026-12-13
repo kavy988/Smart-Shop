@@ -7,6 +7,7 @@ from threading import Lock
 
 from fastapi import FastAPI, HTTPException, Request
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.middleware.gzip import GZipMiddleware
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field, FiniteFloat, field_validator
 
@@ -30,8 +31,8 @@ class Candidate(BaseModel):
 
 class RankRequest(BaseModel):
     query: str = Field(min_length=1, max_length=1000)
-    top_k: int = Field(default=8, ge=1, le=500)
-    candidates: list[Candidate] = Field(max_length=500)
+    top_k: int = Field(default=8, ge=1, le=2000)
+    candidates: list[Candidate] = Field(max_length=2000)
 
     @field_validator('query')
     @classmethod
@@ -68,6 +69,7 @@ async def lifespan(app: FastAPI):
     yield
 
 app = FastAPI(title='Product Search ranking service', lifespan=lifespan)
+app.add_middleware(GZipMiddleware, minimum_size=1000, compresslevel=6)
 origins = os.environ.get(
     'ALLOWED_ORIGINS',
     'http://127.0.0.1:5173,http://localhost:5173,http://127.0.0.1:4173,http://localhost:4173,http://127.0.0.1:5500,http://localhost:5500',

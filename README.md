@@ -2,8 +2,8 @@
 
 A React product-search website with a BM25 keyword baseline, a fine-tuned
 MiniLM Transformer, and a FastAPI ranking service. The demo catalogue contains
-192 products across watches, audio, home, tech, accessories, fashion, beauty,
-sports, and groceries.
+2,000 products across 14 categories: watches, audio, home, tech, accessories,
+fashion, beauty, sports, groceries, appliances, music, toys, pets, and outdoor.
 
 ## Measured results
 
@@ -103,8 +103,10 @@ The container uses CPU inference and supports the hosting platform's `PORT`.
 
 [Amazon ESCI](https://github.com/amazon-science/esci-data),
 [MiniLM ranking checkpoint](https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2),
-and [DummyJSON prototype catalogue](https://dummyjson.com/docs/products).
-Original illustrative products and local photographs remain in the website.
+[DummyJSON prototype catalogue](https://dummyjson.com/docs/products),
+and the [Best Buy Open Data Set](https://github.com/BestBuyAPIs/open-data-set) (CC0-1.0).
+The additional historical product records are a search demonstration, not a live
+retail inventory. Original illustrative products remain in the website.
 This is a search demonstration, with no checkout or invented benchmark scores.
 
 [Model notes](Model/README.md) record why the original checkpoint was selected.
@@ -115,3 +117,26 @@ query directly to both ranking methods. Category tabs browse the catalogue.
 The importer can refresh the product records and local photographs with
 `python3 app/catalogue/import_catalogue.py`. Source attribution is stored in
 `app/catalogue/source.json`.
+
+All product photos are WebP thumbnails at most 400 × 400 pixels and 45 KB.
+The decorative hero photo is a separate, compressed 1280-pixel banner. Images
+load lazily on product cards. `app/catalogue/additional-products.json` stores
+1,808 curated source records; `source.json` records each photograph’s source,
+size, and hash. Refreshing the importer preserves these additions.
+
+The API accepts up to 2,000 candidates per request. Both BM25 and the original
+Transformer receive the complete catalogue; the model scores and returned order
+are preserved. There are no product-type rules or score cutoffs. Only the first
+24 browsing cards are rendered initially, and photos load as needed.
+
+## Catalogue storage and loading
+
+The catalogue has 2,000 products across 14 categories, including 83 watches.
+All 2,000 product photos plus the banner use 16,513,692 bytes (16.5 MB).
+Photos are local files grouped by category, not remote image embeds.
+
+A local Chrome cold-load check at 1440px transferred 431,963 bytes (about
+432 KB) for the homepage, including code, fonts, and visible images, and
+requested nine photos. Other photos load while browsing. A warm single-thread
+local API ranked all 2,000 candidates in about 5.9 seconds. These are local
+measurements; hosted network and model timings can differ.

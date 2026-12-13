@@ -34,11 +34,12 @@ export function validateRanking(payload: unknown, catalogue: Product[]): RankedP
     throw new Error('The model response needs a results array. Check the API contract.');
   }
   const seen = new Set<string>();
+  const byId = new Map(catalogue.map(product => [product.id, product]));
   return payload.results.map((item: unknown) => {
     if (!item || typeof item !== 'object' || !('id' in item) || typeof item.id !== 'string' || !('score' in item) || typeof item.score !== 'number' || !Number.isFinite(item.score)) {
       throw new Error('Each model result needs a product id and a finite numeric score.');
     }
-    const product = catalogue.find(candidate => candidate.id === item.id);
+    const product = byId.get(item.id);
     if (!product || seen.has(item.id)) throw new Error('The model returned an unknown or duplicate product id.');
     seen.add(item.id);
     return { product, score: item.score, relevance: 'relevance' in item && typeof item.relevance === 'string' ? item.relevance : undefined };

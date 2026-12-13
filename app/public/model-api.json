@@ -25,6 +25,7 @@
     ]
   },
   "rules": [
+    "The bundled service accepts up to 2,000 candidates and top_k up to 2,000.",
     "Return results in ranked order; the frontend preserves that order.",
     "Every result id must belong to the candidates sent in this request.",
     "Do not return duplicate ids; scores must be finite numbers.",

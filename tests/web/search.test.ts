@@ -9,7 +9,7 @@ test('a specific watch query ranks the matching watch first', () => {
   assert.equal(keywordSearch('minimal black watch', featuredProducts)[0].product.id, 'watch-noir');
 });
 test('unmatched queries return no results and blank queries retain catalogue order', () => {
-  assert.deepEqual(keywordSearch('interstellar pineapple', products), []);
+  assert.deepEqual(keywordSearch('qzxvnonexistent', products), []);
   assert.deepEqual(keywordSearch('', products).map(result => result.product.id), products.map(product => product.id));
 });
 test('model ranking preserves the service ordering rather than inventing or sorting scores', () => {
@@ -29,8 +29,12 @@ test('endpoint validation rejects unsafe schemes and embedded credentials', () =
 });
 
 test('the expanded demo has unique product IDs and real local photographs', () => {
-  assert.ok(products.length >= 80, 'The catalogue should offer meaningful variety beyond the initial design fixtures.');
+  assert.ok(products.length === 2000, 'The catalogue should offer meaningful variety beyond the initial design fixtures.');
   assert.equal(new Set(products.map(product => product.id)).size, products.length);
+  assert.ok(products.filter(product => product.category === 'Watches').length >= 30, 'Offer at least 30 real watch choices.');
+  for (const category of ['Appliances', 'Music', 'Toys', 'Pets', 'Outdoor']) {
+    assert.ok(products.some(product => product.category === category), `Missing product variety: ${category}`);
+  }
   for (const product of products) {
     assert.ok(product.name.trim() && product.description.trim());
     assert.ok(existsSync(path.join(process.cwd(), 'app', 'public', product.image)), `Missing image for ${product.id}`);
