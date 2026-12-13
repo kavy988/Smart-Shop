@@ -62,8 +62,9 @@ Each main folder has a short README explaining its files. Installed libraries
 and generated builds are hidden in VS Code. `.venv` and `node_modules` keep
 their existing project-root locations for the current development tools.
 
-The root `requirements.txt` contains the Python dependency list directly for
-Vercel. `environment/requirements.txt` points to it for local installations. `package.json` and the pnpm files
+The root `requirements.txt` lists production API libraries directly for Vercel.
+`environment/requirements.txt` includes that list and adds notebook, catalogue,
+and test tools for local work. `package.json` and the pnpm files
 configure the JavaScript environment. `vercel.json`, `.vercelignore`, and
 `.python-version` configure Vercel. `.gitignore` tells Git which generated or
 local files to omit from commits.
