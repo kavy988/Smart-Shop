@@ -1,22 +1,36 @@
 {
   "description": "Product Search ranking integration. This is an interface contract, not a trained model.",
   "method": "POST",
-  "endpoint_example": "http://localhost:8000/rank",
+  "endpoint_example": "http://127.0.0.1:8000/api/rank",
   "request_example": {
     "query": "minimal black watch",
     "top_k": 8,
     "candidates": [
-      {"id":"watch-noir","title":"The Everyday Watch","description":"A minimal black analog watch with a clean round dial and a woven metal strap.","category":"Watches","color":"Black","material":"Stainless steel"}
+      {
+        "id": "watch-noir",
+        "title": "The Everyday Watch",
+        "description": "A minimal black analog watch with a clean round dial and a woven metal strap.",
+        "category": "Watches",
+        "color": "Black",
+        "material": "Stainless steel"
+      }
     ]
   },
-  "response_example": {"results":[{"id":"watch-noir","score":0.92}]},
+  "response_example": {
+    "results": [
+      {
+        "id": "watch-noir",
+        "score": 0.92
+      }
+    ]
+  },
   "rules": [
     "Return results in ranked order; the frontend preserves that order.",
     "Every result id must belong to the candidates sent in this request.",
     "Do not return duplicate ids; scores must be finite numbers.",
     "An empty results array is valid.",
     "Optional relevance is a string label; no probability semantics are assumed for scores.",
-    "The browser times out requests after 20 seconds.",
+    "The browser times out requests after 90 seconds.",
     "The service must support CORS for the website origin and application/json POST requests.",
     "Use an HTTPS endpoint from the hosted HTTPS website. A local HTTP frontend can call a local HTTP model service.",
     "No credentials or authentication secrets are included by this demo frontend."

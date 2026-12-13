@@ -51,7 +51,22 @@ From `product-search/`:
 .venv/bin/python -m uvicorn Model.api:app --host 127.0.0.1 --port 8000
 ```
 
-`GET /health` reports readiness. `POST /rank` accepts a query and candidate
+`GET /api/rank` (or `/health`) reports readiness. `POST /api/rank` (or `/rank`) accepts a query and candidate
 products and returns their IDs with finite scores in descending order. The
 checkpoint loads once, locally, with no new weight download. Scores are raw
 ranking values, not calibrated confidence percentages.
+
+## Retained model and experiment history
+
+Only `saved_models/minilm_esci_light/` is retained. Later pairwise fine-tuning
+and a tree-based ranker did not improve held-out results, so their model files
+and notebook code were removed from the final project. The baseline's sampled
+test score remains 0.7439; on an additional 100-query sample it scored 0.7241,
+compared with 0.7235 for the rejected tree candidate. Scores across different
+query samples are not directly comparable.
+
+The five serving files (weights, model config, tokenizer, tokenizer config,
+and training metadata) are versioned on GitHub so deployment needs no training
+or authenticated model download. Raw datasets and generated results are kept
+locally and excluded from Git and Vercel uploads. The executed notebook and
+`public/evaluation.json` preserve the original measured results.

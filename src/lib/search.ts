@@ -61,18 +61,19 @@ export async function neuralSearch(query: string, catalogue: Product[], endpoint
   const abort = () => controller.abort();
   signal?.addEventListener('abort', abort, { once: true });
   if (signal?.aborted) controller.abort();
-  const timeout = setTimeout(abort, 20000);
+  const timeout = setTimeout(abort, 90000);
   try {
     const response = await fetch(url, {
       method: 'POST', credentials: 'omit', signal: controller.signal,
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ query, top_k: catalogue.length, candidates: catalogue.map(product => ({ id: product.id, title: product.name, description: product.description, category: product.category, color: product.color, material: product.material })) }),
     });
+    if (response.status === 405) throw new Error('The ranking URL points to a static website. Connect the model API at /api/rank, or http://127.0.0.1:8000/api/rank locally.');
     if (!response.ok) throw new Error(`Model request failed (${response.status}). Check your service and CORS settings.`);
     return validateRanking(await response.json(), catalogue);
   } catch (error) {
     if (signal?.aborted) throw error;
-    if (error instanceof DOMException && error.name === 'AbortError') throw new Error('The model took longer than 20 seconds to respond. Please try again.');
+    if (error instanceof DOMException && error.name === 'AbortError') throw new Error('The model took longer than 90 seconds to respond. Please try again.');
     if (error instanceof TypeError) throw new Error('Could not reach the model. Check the endpoint, network connection and CORS settings.');
     throw error;
   } finally {

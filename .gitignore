@@ -6,10 +6,22 @@ dist/
 *.tsbuildinfo
 .venv/
 /Model/data/
-/Model/saved_models/
+/Model/saved_models/*
+!/Model/saved_models/minilm_esci_light/
+/Model/saved_models/minilm_esci_light/*
+!/Model/saved_models/minilm_esci_light/model.safetensors
+!/Model/saved_models/minilm_esci_light/config.json
+!/Model/saved_models/minilm_esci_light/tokenizer.json
+!/Model/saved_models/minilm_esci_light/tokenizer_config.json
+!/Model/saved_models/minilm_esci_light/training_metadata.json
 /Model/results/
 /Model/.ipynb_checkpoints/
 
 __pycache__/
 *.pyc
 .pytest_cache/
+
+.vercel/
+.env
+.env.*
+!.env.example

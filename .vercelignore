@@ -1,0 +1,14 @@
+.git
+.openai
+.venv
+node_modules
+dist
+.env.local
+.DS_Store
+**/__pycache__
+.pytest_cache
+Model/data
+Model/results
+Model/*.ipynb
+tests
+design-assets

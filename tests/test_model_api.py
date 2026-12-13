@@ -5,9 +5,9 @@ import math
 from fastapi.testclient import TestClient
 import pytest
 
-from .api import app
-from . import ranker as ranker_module
-from .thermal import ThermalLimitError
+from Model.api import app
+from Model import ranker as ranker_module
+from Model.thermal import ThermalLimitError
 
 
 @pytest.fixture(scope='module')
@@ -27,8 +27,9 @@ def payload():
     }
 
 
-def test_real_ranking_contract(client):
-    response = client.post('/rank', json=payload())
+@pytest.mark.parametrize('path', ['/rank', '/api/rank'])
+def test_real_ranking_contract(client, path):
+    response = client.post(path, json=payload())
     assert response.status_code == 200
     results = response.json()['results']
     assert len(results) == 2
@@ -58,14 +59,15 @@ def test_duplicate_and_invalid_requests(client):
     assert client.post('/rank', json=body).status_code == 422
 
 
-def test_browser_preflight(client):
+@pytest.mark.parametrize('origin', ['http://127.0.0.1:5173', 'http://127.0.0.1:5500', 'http://localhost:5500'])
+def test_browser_preflight(client, origin):
     response = client.options('/rank', headers={
-        'Origin': 'http://127.0.0.1:5173',
+        'Origin': origin,
         'Access-Control-Request-Method': 'POST',
         'Access-Control-Request-Headers': 'content-type',
     })
     assert response.status_code == 200
-    assert response.headers['access-control-allow-origin'] == 'http://127.0.0.1:5173'
+    assert response.headers['access-control-allow-origin'] == origin
 
 
 def test_heat_stops_inference(client, monkeypatch):
@@ -74,3 +76,22 @@ def test_heat_stops_inference(client, monkeypatch):
     monkeypatch.setattr(ranker_module, 'check_laptop_heat', hot)
     assert client.post('/rank', json=payload()).status_code == 503
 
+
+def test_serverless_entrypoint_loads_model_without_lifespan():
+    from api.rank import app as serverless_app
+    previous = getattr(serverless_app.state, 'ranker', None)
+    if previous is not None:
+        del serverless_app.state.ranker
+    browser = TestClient(serverless_app)  # No context manager / lifespan startup.
+    try:
+        health = browser.get('/api/rank')
+        assert health.status_code == 200
+        assert health.json()['model_loaded'] is True
+        assert health.json()['selected_epoch'] == 2
+        response = browser.post('/api/rank', json=payload())
+        assert response.status_code == 200
+        assert response.json()['results'][0]['id'] == 'mouse'
+    finally:
+        browser.close()
+        if previous is not None:
+            serverless_app.state.ranker = previous

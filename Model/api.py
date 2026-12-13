@@ -3,6 +3,7 @@
 from contextlib import asynccontextmanager
 import os
 from pathlib import Path
+from threading import Lock
 
 from fastapi import FastAPI, HTTPException, Request
 from fastapi.middleware.cors import CORSMiddleware
@@ -15,6 +16,7 @@ from .thermal import ThermalLimitError
 
 PROJECT_DIR = Path(__file__).resolve().parent.parent
 DEFAULT_MODEL_DIR = PROJECT_DIR / 'Model' / 'saved_models' / 'minilm_esci_light'
+_model_load_lock = Lock()
 
 
 class Candidate(BaseModel):
@@ -48,21 +50,27 @@ class RankResponse(BaseModel):
     results: list[RankedItem]
 
 
+def load_ranker(app):
+    # Also works on serverless adapters that do not run ASGI lifespan hooks.
+    with _model_load_lock:
+        if not hasattr(app.state, 'ranker'):
+            app.state.ranker = ProductRanker(
+                Path(os.environ.get('MODEL_DIR', str(DEFAULT_MODEL_DIR))),
+                device=os.environ.get('MODEL_DEVICE', 'cpu'),
+                cpu_threads=int(os.environ.get('MODEL_CPU_THREADS', '2')),
+            )
+    return app.state.ranker
+
+
 @asynccontextmanager
 async def lifespan(app: FastAPI):
-    # CPU inference with two threads keeps the local demo's load modest.
-    app.state.ranker = ProductRanker(
-        Path(os.environ.get('MODEL_DIR', str(DEFAULT_MODEL_DIR))),
-        device=os.environ.get('MODEL_DEVICE', 'cpu'),
-        cpu_threads=int(os.environ.get('MODEL_CPU_THREADS', '2')),
-    )
+    load_ranker(app)
     yield
-
 
 app = FastAPI(title='Product Search ranking service', lifespan=lifespan)
 origins = os.environ.get(
     'ALLOWED_ORIGINS',
-    'http://127.0.0.1:5173,http://localhost:5173,http://127.0.0.1:4173,http://localhost:4173',
+    'http://127.0.0.1:5173,http://localhost:5173,http://127.0.0.1:4173,http://localhost:4173,http://127.0.0.1:5500,http://localhost:5500',
 )
 app.add_middleware(
     CORSMiddleware,
@@ -74,22 +82,25 @@ app.add_middleware(
 
 
 @app.get('/health')
+@app.get('/api/rank')
 def health(request: Request):
-    return {'status': 'ok', 'model_loaded': True, 'selected_epoch': request.app.state.ranker.metadata['best_epoch']}
+    return {'status': 'ok', 'model_loaded': True, 'selected_epoch': load_ranker(request.app).metadata['best_epoch']}
 
 
 @app.post('/rank', response_model=RankResponse)
+@app.post('/api/rank', response_model=RankResponse)
 def rank(payload: RankRequest, request: Request):
     candidates = [item.model_dump() for item in payload.candidates]
     if len({item['id'] for item in candidates}) != len(candidates):
         raise HTTPException(status_code=422, detail='Candidate IDs must be unique.')
     try:
-        results = request.app.state.ranker.rank(payload.query, candidates, payload.top_k)
+        results = load_ranker(request.app).rank(payload.query, candidates, payload.top_k)
     except ThermalLimitError as error:
         raise HTTPException(status_code=503, detail=str(error)) from error
     return {'results': results}
 
 
 # Production uses one server: API routes above, Vite build below.
-app.mount('/', StaticFiles(directory=PROJECT_DIR / 'dist', html=True, check_dir=False), name='website')
+if not os.environ.get('VERCEL'):
+    app.mount('/', StaticFiles(directory=PROJECT_DIR / 'dist', html=True, check_dir=False), name='website')
 

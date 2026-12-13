@@ -1,0 +1,19 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "fluid": true,
+  "installCommand": "npx --yes pnpm@11.25.0 install --frozen-lockfile",
+  "buildCommand": "npx --yes pnpm@11.25.0 build",
+  "outputDirectory": "dist",
+  "functions": {
+    "api/rank.py": {
+      "maxDuration": 60,
+      "includeFiles": "Model/saved_models/minilm_esci_light/{model.safetensors,config.json,tokenizer.json,tokenizer_config.json,training_metadata.json}",
+      "excludeFiles": "{.venv/**,node_modules/**,dist/**,Model/data/**,Model/results/**,Model/*.ipynb,tests/**,design-assets/**}"
+    }
+  },
+  "rewrites": [
+    { "source": "/rank", "destination": "/api/rank" },
+    { "source": "/health", "destination": "/api/rank" }
+  ]
+}

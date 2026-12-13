@@ -1,3 +1,14 @@
 {
-  "liveServer.settings.root": "/dist"
+  "liveServer.settings.root": "/dist",
+  "files.exclude": {
+    "**/node_modules": true,
+    "**/.venv": true,
+    "**/__pycache__": true,
+    "**/.pytest_cache": true,
+    "**/.ipynb_checkpoints": true,
+    "**/*.tsbuildinfo": true,
+    "**/.DS_Store": true,
+    "dist": true,
+    ".openai": true
+  }
 }

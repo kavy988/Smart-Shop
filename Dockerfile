@@ -11,9 +11,9 @@ RUN pnpm build
 FROM python:3.12-slim
 WORKDIR /app
 ENV PYTHONUNBUFFERED=1 MODEL_DEVICE=cpu MODEL_CPU_THREADS=2
-COPY Model/requirements-api.txt ./Model/requirements-api.txt
+COPY requirements.txt ./requirements.txt
 RUN pip install --no-cache-dir torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu \
-    && pip install --no-cache-dir -r Model/requirements-api.txt
+    && pip install --no-cache-dir -r requirements.txt
 COPY Model/__init__.py Model/api.py Model/ranker.py Model/thermal.py ./Model/
 COPY Model/saved_models/minilm_esci_light ./Model/saved_models/minilm_esci_light
 COPY --from=frontend /app/dist ./dist

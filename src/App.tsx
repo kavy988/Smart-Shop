@@ -7,16 +7,17 @@ import { SearchForm } from './components/SearchForm';
 import { ProductCard } from './components/ProductCard';
 import { keywordSearch, neuralSearch, validateEndpoint } from './lib/search';
 import { readStored, writeStored } from './lib/storage';
+import { resolveModelEndpoint } from './lib/endpoint';
 
 type Page = 'home' | 'search' | 'saved' | 'compare' | 'about';
 type Route = { page: Page; query: string; category: Category };
 function initialModelEndpoint(): string {
-  const stored = readStored<unknown>('product-search:endpoint:v2', null);
-  if (typeof stored === 'string') return stored;
-  const previous = readStored<unknown>('product-search:endpoint', null);
-  if (typeof previous === 'string' && previous.trim()) return previous;
-  return import.meta.env.VITE_MODEL_ENDPOINT?.trim()
-    || (import.meta.env.DEV ? 'http://127.0.0.1:8000/rank' : new URL('/rank', window.location.origin).toString());
+  return resolveModelEndpoint({
+    origin: window.location.origin,
+    configuredEndpoint: import.meta.env.VITE_MODEL_ENDPOINT,
+    storedEndpoint: readStored<unknown>('product-search:endpoint:v2', null),
+    legacyEndpoint: readStored<unknown>('product-search:endpoint', null),
+  });
 }
 function getRoute(): Route {
   const [path, search = ''] = window.location.hash.slice(1).split('?');
@@ -63,7 +64,7 @@ function ConnectionPanel({ endpoint, onConnect, onDisconnect, busy }: { endpoint
       <div><h3>Bring your own ranking model.</h3><p>Connect a Python service when it is ready. Queries and demo product descriptions are sent to the endpoint you enter.</p></div>
       <form onSubmit={event => { event.preventDefault(); try { const value = validateEndpoint(draft); setError(''); onConnect(value); } catch (issue) { setError((issue as Error).message); } }}>
         <label htmlFor="model-endpoint">Ranking endpoint</label>
-        <div className="connection-field"><input id="model-endpoint" type="url" placeholder="http://localhost:8000/rank" value={draft} onChange={event => setDraft(event.target.value)} required/><button type="submit" className="button button--navy" disabled={busy}>Connect & run</button></div>
+        <div className="connection-field"><input id="model-endpoint" type="url" placeholder="http://127.0.0.1:8000/api/rank" value={draft} onChange={event => setDraft(event.target.value)} required/><button type="submit" className="button button--navy" disabled={busy}>Connect & run</button></div>
         {error && <p className="field-error" role="alert">{error}</p>}
         {endpoint && <button className="text-button disconnect-button" type="button" onClick={() => { onDisconnect(); setDraft(''); }}>Disconnect endpoint</button>}
         <p className="fine-print">Endpoint preference is saved in this browser. No API keys are required by this interface.</p>

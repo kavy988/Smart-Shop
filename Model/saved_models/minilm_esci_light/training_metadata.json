@@ -1,0 +1,21 @@
+{
+  "source_model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+  "best_epoch": 2,
+  "validation_ndcg": 0.7013464704235273,
+  "top_k": 10,
+  "max_length": 128,
+  "batch_size": 8,
+  "epochs": 2,
+  "learning_rate": 2e-05,
+  "weight_decay": 0.01,
+  "label_gains": {
+    "E": 1.0,
+    "S": 0.1,
+    "C": 0.01,
+    "I": 0.0
+  },
+  "seed": 42,
+  "development_query_limit": 600,
+  "test_query_limit": 100,
+  "batch_pause_seconds": 0.05
+}
