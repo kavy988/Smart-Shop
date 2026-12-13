@@ -9,8 +9,8 @@ RUN pnpm build
 FROM python:3.12-slim
 WORKDIR /app
 ENV PYTHONUNBUFFERED=1 MODEL_DEVICE=cpu MODEL_CPU_THREADS=2
-COPY environment/requirements.txt ./environment/requirements.txt
-RUN pip install --no-cache-dir -r environment/requirements.txt
+COPY requirements.txt ./requirements.txt
+RUN pip install --no-cache-dir -r requirements.txt
 COPY backend ./backend
 COPY Model/saved_models/minilm_esci_light ./Model/saved_models/minilm_esci_light
 COPY --from=frontend /app/app/dist ./app/dist

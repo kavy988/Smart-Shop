@@ -17,8 +17,9 @@ needed.
    Remove an old override if it points to localhost or a static website.
 4. Deploy. `vercel.json` pins the pnpm install/build commands, `app/dist` output,
    model include files, and 60-second API duration. `.python-version` selects
-   Python 3.12; `environment/requirements.txt`, reached through the root requirements entrypoint, uses a verified Linux CPU-only
-   PyTorch wheel.
+   Python 3.12; `requirements.txt` at the repository root lists dependencies directly and uses
+   a verified Linux CPU-only PyTorch wheel. Keep this file self-contained: the
+   deployed builder failed while following the previous nested include.
 5. Open `https://YOUR-DEPLOYMENT/api/rank`. Expect `model_loaded: true` and
    `selected_epoch: 2`. Then test **Compare** on the website. The first model
    request can take longer while a new function instance loads the checkpoint.

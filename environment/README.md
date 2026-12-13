@@ -4,7 +4,7 @@ The environment supplies the libraries the code needs to run.
 
 | Item | Purpose |
 |---|---|
-| `requirements.txt` | The single list of Python dependencies for the API and notebook |
+| `requirements.txt` | Local shortcut to the dependency list at the project root |
 | `.env.example` | A template for optional environment variable settings |
 | `.env.local` | Your optional local settings, excluded from Git |
 | Project-root `.venv/` | Installed Python libraries, hidden in VS Code |
@@ -19,8 +19,8 @@ dependency lists and settings are explained here.
 pnpm install --frozen-lockfile
 ```
 
-Python's root `requirements.txt` is a two-line entrypoint that directs Vercel
-to the list here. Node's `package.json` and pnpm lockfile remain at the project
+Python's root `requirements.txt` contains the single canonical dependency list.
+Vercel reads it directly. The file here includes that root list for local use. Node's `package.json` and pnpm lockfile remain at the project
 root for package-manager discovery. `package.json` lists JavaScript libraries
 and commands. `pnpm-lock.yaml` records resolved library versions.
 
