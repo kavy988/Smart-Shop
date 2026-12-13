@@ -6,3 +6,10 @@ dist/
 *.tsbuildinfo
 .venv/
 /Model/data/
+/Model/saved_models/
+/Model/results/
+/Model/.ipynb_checkpoints/
+
+__pycache__/
+*.pyc
+.pytest_cache/

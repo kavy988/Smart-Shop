@@ -10,6 +10,14 @@ import { readStored, writeStored } from './lib/storage';
 
 type Page = 'home' | 'search' | 'saved' | 'compare' | 'about';
 type Route = { page: Page; query: string; category: Category };
+function initialModelEndpoint(): string {
+  const stored = readStored<unknown>('product-search:endpoint:v2', null);
+  if (typeof stored === 'string') return stored;
+  const previous = readStored<unknown>('product-search:endpoint', null);
+  if (typeof previous === 'string' && previous.trim()) return previous;
+  return import.meta.env.VITE_MODEL_ENDPOINT?.trim()
+    || (import.meta.env.DEV ? 'http://127.0.0.1:8000/rank' : new URL('/rank', window.location.origin).toString());
+}
 function getRoute(): Route {
   const [path, search = ''] = window.location.hash.slice(1).split('?');
   const params = new URLSearchParams(search);
@@ -68,7 +76,7 @@ function ConnectionPanel({ endpoint, onConnect, onDisconnect, busy }: { endpoint
 export default function App() {
   const [route, setRoute] = useState<Route>(getRoute);
   const [savedIds, setSavedIds] = useState<string[]>(() => { const stored = readStored<unknown>('product-search:saved', []); return Array.isArray(stored) ? stored.filter((id): id is string => typeof id === 'string' && products.some(product => product.id === id)) : []; });
-  const [endpoint, setEndpoint] = useState<string>(() => { const value = readStored<unknown>('product-search:endpoint', ''); return typeof value === 'string' ? value : ''; });
+  const [endpoint, setEndpoint] = useState<string>(initialModelEndpoint);
   const [mode, setMode] = useState<SearchMode>('keyword');
   const [sort, setSort] = useState('relevance');
   const [color, setColor] = useState('All colours');
@@ -97,7 +105,7 @@ export default function App() {
   }, []);
   useEffect(() => { document.title = `${route.page === 'home' ? 'Find what fits' : route.page === 'search' ? route.query || route.category : route.page.charAt(0).toUpperCase() + route.page.slice(1)} — Product Search`; }, [route]);
   useEffect(() => { writeStored('product-search:saved', savedIds); }, [savedIds]);
-  useEffect(() => { writeStored('product-search:endpoint', endpoint); }, [endpoint]);
+  useEffect(() => { writeStored('product-search:endpoint:v2', endpoint); }, [endpoint]);
   useEffect(() => { setVisibleLimit(24); }, [route, color, material, sort, mode]);
   useEffect(() => { if (!toast) return; const timer = setTimeout(() => setToast(''), 2800); return () => clearTimeout(timer); }, [toast]);
   useEffect(() => {
@@ -182,11 +190,11 @@ export default function App() {
           <section className="ranking-column"><div className="ranking-heading"><div><span className="eyebrow">THE BASELINE</span><h2>Keyword search</h2></div><span className="method-tag">BM25</span></div><p className="ranking-description">Matches the words in your query to the words in each product.</p>{!route.query ? <div className="ranking-empty"><Icon name="search" size={29}/><p>Start with a query to see the keyword ranking.</p></div> : baseline.length ? <div className="ranking-list">{baseline.slice(0, 10).map(({ product, score }, index) => card(product, true, index + 1, score))}</div> : <div className="ranking-empty"><p>No keyword matches for this query.</p></div>}</section>
           <section className="ranking-column ranking-column--neural"><div className="ranking-heading"><div><span className="eyebrow">YOUR MODEL</span><h2>Neural ranking</h2></div><Icon name="spark" size={23}/></div><p className="ranking-description">A space for the ranking learned by your trained NLP model.</p>{!endpoint ? <div className="ranking-empty"><div className="neural-placeholder-icon"><Icon name="spark" size={28}/></div><h3>Ready when your model is.</h3><p>Connect your ranking endpoint below. Actual model results will appear here.</p><span className="quiet-label">No simulated neural results</span></div> : !route.query ? <div className="ranking-empty"><Icon name="search" size={29}/><p>Enter a query to call your configured model.</p></div> : busy ? <div className="ranking-empty" role="status"><span className="spinner"/><p>Your model is ranking the catalogue…</p></div> : apiError ? <div className="ranking-empty" role="alert"><h3>The endpoint didn’t respond as expected.</h3><p>{apiError}</p><button className="button button--outline" onClick={() => setRetry(value => value + 1)}>Retry request</button></div> : neural.length ? <div className="ranking-list">{neural.slice(0, 10).map(({ product, score }, index) => card(product, true, index + 1, score))}</div> : <div className="ranking-empty"><p>Your model returned no products for this query.</p></div>}</section>
         </div>
-        <p className="comparison-note">Showing up to ten products per ranking method. Scores belong to their own ranking methods and are not directly comparable. This demo does not report benchmark accuracy or nDCG.</p>
+        <p className="comparison-note">Showing up to ten products per ranking method. Scores belong to their own ranking methods and are not directly comparable. <a href="/evaluation.json" target="_blank" rel="noreferrer">View measured ESCI sample results</a>.</p>
         <ConnectionPanel endpoint={endpoint} onConnect={value => { setEndpoint(value); setRetry(current => current + 1); setToast('Endpoint configured'); }} onDisconnect={() => { setEndpoint(''); setMode('keyword'); setToast('Model endpoint disconnected'); }} busy={busy}/>
       </section>}
 
-      {route.page === 'about' && <section className="about-page page-gutter"><span className="eyebrow">A PROJECT IN PRODUCT DISCOVERY</span><h1>Everyday objects.<br/>A more considered search.</h1><p className="about-intro">Product Search is a small, independent demonstration of a bigger idea: finding the right product should begin with the words that come naturally to you.</p><div className="about-grid"><article><span className="about-marker">The experience</span><h2>Simple on the surface.</h2><p>Explore a curated sample catalogue, narrow your search, inspect the details and save the things you like. The pale-blue and coral design keeps the products in focus.</p></article><article><span className="about-marker">The experiment</span><h2>Room for a learned model.</h2><p>The comparison workspace uses the same candidate catalogue for the keyword baseline and your own neural model. Neural results only appear after a real ranking service is connected.</p></article></div><div className="about-callout"><h2>A transparent starting point.</h2><p>This demo combines original sample products with a larger public prototype catalogue from DummyJSON. These are not Amazon ESCI records, and this catalogue is not a labelled ranking benchmark. Model training and held-out evaluation belong in the separate ML project.</p><a className="text-link" href="https://github.com/amazon-science/esci-data" target="_blank" rel="noreferrer">Explore the ESCI research dataset</a></div><button className="button button--navy" onClick={() => go('compare')}>Visit the search workspace</button></section>}
+      {route.page === 'about' && <section className="about-page page-gutter"><span className="eyebrow">A PROJECT IN PRODUCT DISCOVERY</span><h1>Everyday objects.<br/>A more considered search.</h1><p className="about-intro">Product Search is a small, independent demonstration of a bigger idea: finding the right product should begin with the words that come naturally to you.</p><div className="about-grid"><article><span className="about-marker">The experience</span><h2>Simple on the surface.</h2><p>Explore a curated sample catalogue, narrow your search, inspect the details and save the things you like. The pale-blue and coral design keeps the products in focus.</p></article><article><span className="about-marker">The experiment</span><h2>Learning what fits.</h2><p>The comparison workspace uses the same candidate catalogue for the keyword baseline and your own neural model. Neural results only appear after a real ranking service is connected.</p></article></div><div className="about-callout"><h2>A transparent starting point.</h2><p>This demo combines original sample products with a larger public prototype catalogue from DummyJSON. These are not Amazon ESCI records, and this catalogue is not a labelled ranking benchmark. The project notebook contains model training and evaluation on separate ESCI queries.</p><a className="text-link" href="https://github.com/amazon-science/esci-data" target="_blank" rel="noreferrer">Explore the ESCI research dataset</a></div><button className="button button--navy" onClick={() => go('compare')}>Visit the search workspace</button></section>}
     </main>
 
     <footer className="site-footer page-gutter"><div><button className="footer-wordmark" onClick={() => go('home')}>PRODUCT SEARCH<span/></button><p>A little less searching. A little more finding.</p></div><nav aria-label="Footer navigation"><button onClick={() => go('about')}>About the project</button><button onClick={() => go('compare', route.query)}>Search workspace</button><a href="/model-api.json" download>Model API</a></nav><span className="footer-note">An independent ML portfolio project.</span></footer>

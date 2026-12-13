@@ -1,6 +1,14 @@
 # Python model integration
 
-The website is ready to call a ranking service you implement. It does not train or serve a model.
+The project now includes `Model/api.py`, which loads the selected checkpoint.
+Run `.venv/bin/python -m uvicorn Model.api:app --host 127.0.0.1 --port 8000`
+from `product-search/`. The built website and model are served together at that
+URL. `/health` reports readiness. Local inference defaults to CPU with two
+threads; serious macOS thermal pressure returns HTTP 503.
+
+The API accepts at most 500 candidates and returns up to `top_k` known IDs.
+It never replaces a model failure with keyword results. See the notebook and
+`public/evaluation.json` for the measured, sampled ESCI results.
 
 ## Request
 

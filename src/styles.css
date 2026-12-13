@@ -32,3 +32,6 @@ dialog{border:0;border-radius:5px;color:var(--ink);padding:0;box-shadow:0 22px 9
 .ranking-description,.ranking-empty p,.connection-body p,.product-dialog-copy>p,.discovery-band p,.about-grid p,.about-callout p{font-size:1rem}
 
 .load-more{display:flex;align-items:center;flex-direction:column;gap:15px;padding-top:40px}.load-more p{font-size:.875rem;color:var(--muted)}
+
+/* Keep the decorative caption off the tightly cropped mobile photograph. */
+@media(max-width:600px){.hero-caption{display:none}}

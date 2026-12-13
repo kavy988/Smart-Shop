@@ -1,0 +1,13 @@
+.git
+.venv
+node_modules
+dist
+.env.local
+.DS_Store
+.pytest_cache
+**/__pycache__
+Model/data
+Model/results
+Model/*.ipynb
+Model/saved_models/minilm_esci
+Model/saved_models/minilm_escii
