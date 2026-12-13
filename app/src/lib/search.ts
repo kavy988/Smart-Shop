@@ -65,10 +65,12 @@ export async function neuralSearch(query: string, catalogue: Product[], endpoint
   const timeout = setTimeout(abort, 90000);
   try {
     const response = await fetch(url, {
-      method: 'POST', credentials: 'omit', signal: controller.signal,
+      // Keep an existing deployment login for this origin; external APIs receive no cookies.
+      method: 'POST', credentials: 'same-origin', signal: controller.signal,
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ query, top_k: catalogue.length, candidates: catalogue.map(product => ({ id: product.id, title: product.name, description: product.description, category: product.category, color: product.color, material: product.material })) }),
     });
+    if (response.status === 401 || response.status === 403) throw new Error(`Model access was denied (${response.status}). Sign in to this deployment or open the public production website, then retry.`);
     if (response.status === 405) throw new Error('The ranking URL points to a static website. Connect the model API at /api/rank, or http://127.0.0.1:8000/api/rank locally.');
     if (!response.ok) throw new Error(`Model request failed (${response.status}). Check your service and CORS settings.`);
     return validateRanking(await response.json(), catalogue);

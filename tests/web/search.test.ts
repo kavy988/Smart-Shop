@@ -45,7 +45,7 @@ test('the API adapter sends the full catalogue and displays only returned produc
   const originalFetch = globalThis.fetch;
   let sent: Record<string, unknown> | undefined;
   globalThis.fetch = async (_input, options) => {
-    assert.equal(options?.credentials, 'omit');
+    assert.equal(options?.credentials, 'same-origin');
     sent = JSON.parse(String(options?.body));
     return new Response(JSON.stringify({ results: [{ id: products[1].id, score: 0.42 }] }), { status: 200, headers: { 'Content-Type': 'application/json' } });
   };

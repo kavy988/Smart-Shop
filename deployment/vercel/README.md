@@ -25,9 +25,12 @@ needed.
    root list contains only serving dependencies; notebook, data preparation,
    catalogue import, and test libraries are installed locally from
    `environment/requirements.txt`.
-5. Open `https://YOUR-DEPLOYMENT/api/rank`. Expect `model_loaded: true` and
-   `selected_epoch: 2`. Then test **Compare** on the website. The first model
-   request can take longer while a new function instance loads the checkpoint.
+5. Open the public production domain shown under **Domains** (currently
+   `https://smartshopnlpai.vercel.app`), rather than the protected `-git-main-`
+   branch URL. Check `/api/rank` for `model_loaded: true` and `selected_epoch: 2`,
+   then run an actual **Compare** search. A successful health check alone does
+   not verify ranking requests. The first search can take longer while a new
+   function instance loads the checkpoint.
 
 The frontend waits up to 90 seconds and shows an error if the API fails. It
 never substitutes keyword results under the neural label. The selected model
@@ -38,8 +41,8 @@ local `environment/.venv` are excluded from the function/source upload. Dependen
 installed on Vercel. Never delete the retained `minilm_esci_light` checkpoint.
 
 The setup has local build, real-model API, cold-start-without-lifespan, CORS,
-and browser checks. A production Vercel build/deployment still needs to be run
-from the connected Vercel account; it is not claimed as already deployed.
+and browser checks. Verify each deployed revision with an actual **Compare**
+search on the public production domain before marking it ready.
 
 References: [Python Functions](https://vercel.com/docs/functions/runtimes/python),
 [Large Functions beta](https://vercel.com/changelog/vercel-functions-can-now-be-up-to-5-gb-in-package-size),
@@ -60,3 +63,21 @@ created `kavy988/smart_shop_nlp_ai`, which is a separate copy of
 `kavy988/Smart-Shop`. Updates must reach the repository connected to the Vercel
 project. Deleting failed deployments does not change dependency size or
 repository contents.
+
+## If AI search reports 401 or 403
+
+Generated deployment and branch URLs can require Vercel sign-in even when the
+production domain is public. Use the public production domain for visitors.
+The website includes the existing login cookie when calling its own API; it
+does not send cookies to a separately hosted model endpoint. Authenticate to
+a protected deployment before using it. An access error is not a model-training
+or CORS failure.
+
+## Keep the original GitHub repository connected
+
+In this existing project's **Settings → Git**, disconnect the import copy and
+connect `kavy988/Smart-Shop`. If it is absent, choose **Adjust GitHub App
+Permissions**. On GitHub's [Installed GitHub Apps](https://github.com/settings/installations)
+page, choose **Configure** beside Vercel, add `Smart-Shop` under **Repository
+access → Only select repositories**, save, and refresh the Vercel repository list. Keep branch `main` and the current environment
+variables. Future changes should be pushed only to `Smart-Shop`.
