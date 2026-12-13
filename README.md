@@ -1,7 +1,9 @@
 # Product Search
 
 A React product-search website with a BM25 keyword baseline, a fine-tuned
-MiniLM Transformer, and a FastAPI ranking service.
+MiniLM Transformer, and a FastAPI ranking service. The demo catalogue contains
+192 products across watches, audio, home, tech, accessories, fashion, beauty,
+sports, and groceries.
 
 ## Measured results
 
@@ -105,3 +107,10 @@ Original illustrative products and local photographs remain in the website.
 This is a search demonstration, with no checkout or invented benchmark scores.
 
 [Model notes](Model/README.md) record why the original checkpoint was selected.
+
+The home page and comparison page each provide one search field. **Compare
+search** in the header opens the comparison page, and the home search sends a
+query directly to both ranking methods. Category tabs browse the catalogue.
+The importer can refresh the product records and local photographs with
+`python3 scripts/import-catalogue.py`. Source attribution is stored in
+`data/catalogue-source.json`.

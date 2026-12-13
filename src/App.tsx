@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { categories } from './types';
 import type { Category, Product, RankedProduct, SearchMode } from './types';
-import { exampleQueries, products } from './data/catalogue';
+import { exampleQueries, products, catalogueHighlights } from './data/catalogue';
 import { Icon } from './components/Icon';
 import { SearchForm } from './components/SearchForm';
 import { ProductCard } from './components/ProductCard';
@@ -83,7 +83,6 @@ export default function App() {
   const [color, setColor] = useState('All colours');
   const [material, setMaterial] = useState('All materials');
   const [filtersOpen, setFiltersOpen] = useState(false);
-  const [menuOpen, setMenuOpen] = useState(false);
   const [listView, setListView] = useState(false);
   const [visibleLimit, setVisibleLimit] = useState(24);
   const [selected, setSelected] = useState<Product | null>(null);
@@ -92,15 +91,10 @@ export default function App() {
   const [apiError, setApiError] = useState('');
   const [toast, setToast] = useState('');
   const [retry, setRetry] = useState(0);
-  const headerSearch = useRef<HTMLDialogElement>(null);
-  const openQuickSearch = () => {
-    headerSearch.current?.showModal();
-    headerSearch.current?.querySelector<HTMLInputElement>('input[type="search"]')?.focus();
-  };
   const saved = useMemo(() => new Set(savedIds), [savedIds]);
 
   useEffect(() => {
-    const update = () => { setRoute(getRoute()); setMenuOpen(false); setSelected(null); setColor('All colours'); setMaterial('All materials'); window.scrollTo({ top: 0, behavior: 'instant' }); };
+    const update = () => { setRoute(getRoute()); setSelected(null); setColor('All colours'); setMaterial('All materials'); window.scrollTo({ top: 0, behavior: 'instant' }); };
     window.addEventListener('hashchange', update);
     return () => window.removeEventListener('hashchange', update);
   }, []);
@@ -109,13 +103,6 @@ export default function App() {
   useEffect(() => { writeStored('product-search:endpoint:v2', endpoint); }, [endpoint]);
   useEffect(() => { setVisibleLimit(24); }, [route, color, material, sort, mode]);
   useEffect(() => { if (!toast) return; const timer = setTimeout(() => setToast(''), 2800); return () => clearTimeout(timer); }, [toast]);
-  useEffect(() => {
-    const key = (event: KeyboardEvent) => {
-      if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === 'k') { event.preventDefault(); openQuickSearch(); }
-    };
-    window.addEventListener('keydown', key);
-    return () => window.removeEventListener('keydown', key);
-  }, []);
   useEffect(() => {
     setNeural([]); setApiError(''); setBusy(false);
     if (!route.query || !endpoint || !(route.page === 'compare' || route.page === 'search' && mode === 'neural')) return;
@@ -139,7 +126,7 @@ export default function App() {
   }, [route, saved, mode, neural, baseline, color, material, sort]);
 
   const toggleSave = (id: string) => { setSavedIds(previous => previous.includes(id) ? previous.filter(value => value !== id) : [...previous, id]); setToast(saved.has(id) ? 'Removed from your collection' : 'Saved to your collection'); };
-  const search = (query: string) => { headerSearch.current?.close(); go(route.page === 'compare' ? 'compare' : 'search', query); };
+  const search = (query: string) => go(route.page === 'home' || route.page === 'compare' ? 'compare' : 'search', query);
   const category = (value: Category) => { setMode('keyword'); go('search', '', value); };
   const card = (product: Product, compact = false, rank?: number, score?: number) => <ProductCard key={product.id} product={product} saved={saved.has(product.id)} onSave={toggleSave} onOpen={setSelected} compact={compact} rank={rank} score={score}/>;
 
@@ -147,31 +134,31 @@ export default function App() {
     <a className="skip-link" href="#main-content" onClick={event => { event.preventDefault(); document.getElementById('main-content')?.focus(); }}>Skip to content</a>
     <header className="site-header">
       <div className="masthead page-gutter">
-        <div className="masthead-left"><button className="icon-button search-trigger" aria-label="Open product search" onClick={openQuickSearch}><Icon name="search"/></button><button className="nav-link explore-link" onClick={() => category('All products')}>Explore</button><button className="icon-button mobile-menu-button" aria-expanded={menuOpen} aria-controls="mobile-menu" aria-label="Toggle navigation" onClick={() => setMenuOpen(!menuOpen)}><Icon name={menuOpen ? 'close' : 'menu'}/></button></div>
+
         <button className="wordmark" onClick={() => go('home')} aria-label="Product Search home">PRODUCT SEARCH<span className="wordmark-dot"/></button>
-        <div className="masthead-right"><button className={`nav-link compare-link ${route.page === 'compare' ? 'is-current' : ''}`} onClick={() => go('compare', route.query)}>Compare</button><button className={`icon-button saved-trigger ${route.page === 'saved' ? 'is-current' : ''}`} aria-label={`Saved products${savedIds.length ? `, ${savedIds.length} saved` : ''}`} onClick={() => go('saved')}><Icon name="bookmark" filled={route.page === 'saved'}/>{savedIds.length > 0 && <span className="saved-count">{savedIds.length}</span>}</button></div>
+        <div className="masthead-right"><button className={`nav-link compare-link ${route.page === 'compare' ? 'is-current' : ''}`} onClick={() => go('compare', route.query)}>Compare search</button><button className={`icon-button saved-trigger ${route.page === 'saved' ? 'is-current' : ''}`} aria-label={`Saved products${savedIds.length ? `, ${savedIds.length} saved` : ''}`} onClick={() => go('saved')}><Icon name="bookmark" filled={route.page === 'saved'}/>{savedIds.length > 0 && <span className="saved-count">{savedIds.length}</span>}</button></div>
       </div>
       <nav className="category-nav" aria-label="Product categories">{categories.map(value => <button key={value} className={route.page === 'home' ? value === 'All products' ? 'is-active' : '' : route.page === 'search' && route.category === value ? 'is-active' : ''} onClick={() => category(value)}>{value}</button>)}</nav>
-      {menuOpen && <nav className="mobile-menu" id="mobile-menu" aria-label="Main navigation"><button onClick={() => go('search')}>Explore products</button><button onClick={() => go('compare', route.query)}>Compare rankings</button><button onClick={() => go('saved')}>Your saved collection</button><button onClick={() => go('about')}>About the project</button></nav>}
+
     </header>
 
     <main id="main-content" tabIndex={-1}>
       {route.page === 'home' && <>
         <section className="hero">
           <img className="hero-image" src="/images/hero-watch.jpg" alt="A minimalist black watch on a pale-blue architectural surface" fetchPriority="high"/>
-          <div className="hero-content page-gutter"><span className="eyebrow">EVERYDAY OBJECTS. BETTER DISCOVERED.</span><h1>Find what fits.</h1><p>Good things. A few words away.</p><SearchForm variant="hero" onSearch={search}/><div className="hero-hint"><span>Try</span>{exampleQueries.slice(0, 2).map(query => <button key={query} onClick={() => search(query)}>{query}</button>)}</div></div>
+          <div className="hero-content page-gutter"><span className="eyebrow">EVERYDAY OBJECTS. BETTER DISCOVERED.</span><h1>Find what fits.</h1><p>Compare keyword and AI results with one search.</p><SearchForm variant="hero" onSearch={search} submitLabel="Compare results"/></div>
           <span className="hero-caption">A considered collection, an open search.</span>
         </section>
         <section className="catalogue-section page-gutter" aria-labelledby="catalogue-heading">
           <div className="section-heading"><div><span className="eyebrow">THE EVERYDAY EDIT</span><h2 id="catalogue-heading">A few good finds.</h2></div><div className="section-heading-end"><span className="demo-label">Demo catalogue</span><button className="text-button" onClick={() => category('All products')}>View all {products.length} products</button></div></div>
-          <div className="product-grid">{products.slice(0, 4).map(product => card(product))}</div>
+          <div className="product-grid">{catalogueHighlights.map(product => card(product))}</div>
         </section>
-        <section className="discovery-band page-gutter"><div><span className="eyebrow">START WITH WHAT YOU NEED</span><h2>Your words.<br/>Your next good find.</h2><p>Something for your desk, your daily commute,<br className="desktop-break"/> or the moments in between.</p></div><div className="discovery-queries">{exampleQueries.map(query => <button key={query} onClick={() => search(query)}><Icon name="search" size={19}/><span>{query}</span><span className="query-action">Search</span></button>)}</div></section>
+        <section className="discovery-band page-gutter"><div><h2>Compare how search works.</h2><p>Enter a query and see keyword and AI rankings side by side.</p></div><button className="button button--navy compare-cta" onClick={() => go('compare')}><Icon name="spark" size={19}/>Compare search results</button></section>
       </>}
 
       {(route.page === 'search' || route.page === 'saved') && <section className="results-page page-gutter">
         {route.page === 'search' && <div className="results-search"><SearchForm initial={route.query} onSearch={search}/></div>}
-        <div className="results-heading"><span className="eyebrow">{route.page === 'saved' ? 'YOUR PERSONAL EDIT' : route.query ? 'A LITTLE CLOSER TO WHAT YOU MEAN' : 'THE FULL COLLECTION'}</span><h1>{route.page === 'saved' ? 'Your good finds.' : route.query ? `Results for “${route.query}”` : route.category === 'All products' ? 'Find your everyday.' : route.category === 'Home' ? 'Make a little room for good design.' : route.category === 'Audio' ? 'Find your listening companion.' : route.category === 'Watches' ? 'Time, thoughtfully chosen.' : 'Take the everyday with you.'}</h1><p>{route.page === 'saved' ? 'A collection of things you want to come back to.' : 'Explore the demo catalogue.'}</p></div>
+        <div className="results-heading"><span className="eyebrow">{route.page === 'saved' ? 'YOUR PERSONAL EDIT' : route.query ? 'A LITTLE CLOSER TO WHAT YOU MEAN' : 'THE FULL COLLECTION'}</span><h1>{route.page === 'saved' ? 'Your good finds.' : route.query ? `Results for “${route.query}”` : route.category === 'All products' ? 'Find your everyday.' : route.category}</h1><p>{route.page === 'saved' ? 'A collection of things you want to come back to.' : 'Explore the demo catalogue.'}</p></div>
         <div className="results-toolbar"><div className="results-toolbar-left"><span className="result-count" role="status">{visible.length} {visible.length === 1 ? 'product' : 'products'}</span><span className="toolbar-divider"/><button className={`filter-toggle ${filtersOpen ? 'is-active' : ''}`} onClick={() => setFiltersOpen(!filtersOpen)} aria-expanded={filtersOpen} aria-controls="product-filters"><Icon name="filter" size={18}/>Filters{activeFilters > 0 && <span className="filter-count">{activeFilters}</span>}</button></div><div className="results-toolbar-right">{route.page === 'search' && route.query && <label className="select-wrap mode-select"><span className="sr-only">Search method</span><select aria-label="Search method" value={mode} onChange={event => setMode(event.target.value as SearchMode)}><option value="keyword">Keyword search</option><option value="neural">Neural model</option></select><Icon name="chevron" size={15}/></label>}<label className="select-wrap"><span className="sr-only">Sort products</span><select aria-label="Sort products" value={sort} onChange={event => setSort(event.target.value)}><option value="relevance">{route.query ? 'Most relevant' : 'Featured order'}</option><option value="name-asc">Name: A–Z</option><option value="name-desc">Name: Z–A</option></select><Icon name="chevron" size={15}/></label><div className="view-switch"><button className={`icon-button ${!listView ? 'is-active' : ''}`} aria-label="Grid view" aria-pressed={!listView} onClick={() => setListView(false)}><Icon name="grid" size={18}/></button><button className={`icon-button ${listView ? 'is-active' : ''}`} aria-label="List view" aria-pressed={listView} onClick={() => setListView(true)}><Icon name="list" size={20}/></button></div></div></div>
         {filtersOpen && <div className="filter-panel" id="product-filters"><label>Colour<div className="select-wrap"><select aria-label="Filter by colour" value={color} onChange={event => setColor(event.target.value)}>{['All colours', ...new Set(products.map(product => product.color))].map(value => <option key={value}>{value}</option>)}</select><Icon name="chevron" size={16}/></div></label><label>Material<div className="select-wrap"><select aria-label="Filter by material" value={material} onChange={event => setMaterial(event.target.value)}>{['All materials', ...new Set(products.map(product => product.material))].map(value => <option key={value}>{value}</option>)}</select><Icon name="chevron" size={16}/></div></label><button className="text-button" onClick={() => { setColor('All colours'); setMaterial('All materials'); }}>Clear filters</button></div>}
         {route.page === 'search' && mode === 'neural' && route.query && !endpoint ? <div className="empty-state"><Icon name="spark" size={32}/><h2>Your model belongs here.</h2><p>The interface is ready for neural ranking. Connect your model in the comparison workspace when it is trained.</p><div className="empty-actions"><button className="button button--navy" onClick={() => go('compare', route.query)}>Open comparison workspace</button><button className="button button--outline" onClick={() => setMode('keyword')}>Use keyword search</button></div></div>
@@ -184,12 +171,12 @@ export default function App() {
       </section>}
 
       {route.page === 'compare' && <section className="compare-page page-gutter">
-        <div className="workspace-heading"><div><span className="eyebrow">THE SEARCH WORKSPACE</span><h1>See the difference.</h1><p>One query. The same catalogue. Two ways to find a match.</p></div><span className="workspace-tag">{endpoint ? 'Endpoint configured' : 'Model not connected'}</span></div>
-        <SearchForm initial={route.query} onSearch={search}/>
+        <div className="workspace-heading"><div><h1>Compare search results</h1><p>One query. Keyword and AI results side by side.</p></div></div>
+        <SearchForm initial={route.query} onSearch={search} submitLabel="Compare results"/>
         <div className="query-suggestions"><span>Try a search</span>{exampleQueries.map(query => <button key={query} onClick={() => go('compare', query)}>{query}</button>)}</div>
         <div className="comparison-grid">
-          <section className="ranking-column"><div className="ranking-heading"><div><span className="eyebrow">THE BASELINE</span><h2>Keyword search</h2></div><span className="method-tag">BM25</span></div><p className="ranking-description">Matches the words in your query to the words in each product.</p>{!route.query ? <div className="ranking-empty"><Icon name="search" size={29}/><p>Start with a query to see the keyword ranking.</p></div> : baseline.length ? <div className="ranking-list">{baseline.slice(0, 10).map(({ product, score }, index) => card(product, true, index + 1, score))}</div> : <div className="ranking-empty"><p>No keyword matches for this query.</p></div>}</section>
-          <section className="ranking-column ranking-column--neural"><div className="ranking-heading"><div><span className="eyebrow">YOUR MODEL</span><h2>Neural ranking</h2></div><Icon name="spark" size={23}/></div><p className="ranking-description">A space for the ranking learned by your trained NLP model.</p>{!endpoint ? <div className="ranking-empty"><div className="neural-placeholder-icon"><Icon name="spark" size={28}/></div><h3>Ready when your model is.</h3><p>Connect your ranking endpoint below. Actual model results will appear here.</p><span className="quiet-label">No simulated neural results</span></div> : !route.query ? <div className="ranking-empty"><Icon name="search" size={29}/><p>Enter a query to call your configured model.</p></div> : busy ? <div className="ranking-empty" role="status"><span className="spinner"/><p>Your model is ranking the catalogue…</p></div> : apiError ? <div className="ranking-empty" role="alert"><h3>The endpoint didn’t respond as expected.</h3><p>{apiError}</p><button className="button button--outline" onClick={() => setRetry(value => value + 1)}>Retry request</button></div> : neural.length ? <div className="ranking-list">{neural.slice(0, 10).map(({ product, score }, index) => card(product, true, index + 1, score))}</div> : <div className="ranking-empty"><p>Your model returned no products for this query.</p></div>}</section>
+          <section className="ranking-column"><div className="ranking-heading"><div><h2>Keyword search</h2></div><span className="method-tag">BM25</span></div><p className="ranking-description">Matches the words in your search.</p>{!route.query ? <div className="ranking-empty"><Icon name="search" size={29}/><p>Start with a query to see the keyword ranking.</p></div> : baseline.length ? <div className="ranking-list">{baseline.slice(0, 10).map(({ product, score }, index) => card(product, true, index + 1, score))}</div> : <div className="ranking-empty"><p>No keyword matches for this query.</p></div>}</section>
+          <section className="ranking-column ranking-column--neural"><div className="ranking-heading"><div><h2>AI search</h2></div><Icon name="spark" size={23}/></div><p className="ranking-description">Uses your trained model to rank product relevance.</p>{!endpoint ? <div className="ranking-empty"><div className="neural-placeholder-icon"><Icon name="spark" size={28}/></div><h3>Ready when your model is.</h3><p>Connect your ranking endpoint below. Actual model results will appear here.</p><span className="quiet-label">No simulated neural results</span></div> : !route.query ? <div className="ranking-empty"><Icon name="search" size={29}/><p>Enter a query to call your configured model.</p></div> : busy ? <div className="ranking-empty" role="status"><span className="spinner"/><p>Your model is ranking the catalogue…</p></div> : apiError ? <div className="ranking-empty" role="alert"><h3>The endpoint didn’t respond as expected.</h3><p>{apiError}</p><button className="button button--outline" onClick={() => setRetry(value => value + 1)}>Retry request</button></div> : neural.length ? <div className="ranking-list">{neural.slice(0, 10).map(({ product, score }, index) => card(product, true, index + 1, score))}</div> : <div className="ranking-empty"><p>Your model returned no products for this query.</p></div>}</section>
         </div>
         <p className="comparison-note">Showing up to ten products per ranking method. Scores belong to their own ranking methods and are not directly comparable. <a href="/evaluation.json" target="_blank" rel="noreferrer">View measured ESCI sample results</a>.</p>
         <ConnectionPanel endpoint={endpoint} onConnect={value => { setEndpoint(value); setRetry(current => current + 1); setToast('Endpoint configured'); }} onDisconnect={() => { setEndpoint(''); setMode('keyword'); setToast('Model endpoint disconnected'); }} busy={busy}/>
@@ -198,10 +185,10 @@ export default function App() {
       {route.page === 'about' && <section className="about-page page-gutter"><span className="eyebrow">A PROJECT IN PRODUCT DISCOVERY</span><h1>Everyday objects.<br/>A more considered search.</h1><p className="about-intro">Product Search is a small, independent demonstration of a bigger idea: finding the right product should begin with the words that come naturally to you.</p><div className="about-grid"><article><span className="about-marker">The experience</span><h2>Simple on the surface.</h2><p>Explore a curated sample catalogue, narrow your search, inspect the details and save the things you like. The pale-blue and coral design keeps the products in focus.</p></article><article><span className="about-marker">The experiment</span><h2>Learning what fits.</h2><p>The comparison workspace uses the same candidate catalogue for the keyword baseline and your own neural model. Neural results only appear after a real ranking service is connected.</p></article></div><div className="about-callout"><h2>A transparent starting point.</h2><p>This demo combines original sample products with a larger public prototype catalogue from DummyJSON. These are not Amazon ESCI records, and this catalogue is not a labelled ranking benchmark. The project notebook contains model training and evaluation on separate ESCI queries.</p><a className="text-link" href="https://github.com/amazon-science/esci-data" target="_blank" rel="noreferrer">Explore the ESCI research dataset</a></div><button className="button button--navy" onClick={() => go('compare')}>Visit the search workspace</button></section>}
     </main>
 
-    <footer className="site-footer page-gutter"><div><button className="footer-wordmark" onClick={() => go('home')}>PRODUCT SEARCH<span/></button><p>A little less searching. A little more finding.</p></div><nav aria-label="Footer navigation"><button onClick={() => go('about')}>About the project</button><button onClick={() => go('compare', route.query)}>Search workspace</button><a href="/model-api.json" download>Model API</a></nav><span className="footer-note">An independent ML portfolio project.</span></footer>
+    <footer className="site-footer page-gutter"><div><button className="footer-wordmark" onClick={() => go('home')}>PRODUCT SEARCH<span/></button><p>A little less searching. A little more finding.</p></div><nav aria-label="Footer navigation"><button onClick={() => go('about')}>About the project</button><button onClick={() => go('compare', route.query)}>Compare search</button><a href="/model-api.json" download>Model API</a></nav><span className="footer-note">An independent ML portfolio project.</span></footer>
 
     <ProductDialog product={selected} saved={selected ? saved.has(selected.id) : false} onSave={toggleSave} onClose={() => setSelected(null)}/>
-    <dialog className="search-dialog" ref={headerSearch} onClick={event => { if (event.target === event.currentTarget) headerSearch.current?.close(); }} aria-labelledby="quick-search-title"><button className="icon-button dialog-close" aria-label="Close search" onClick={() => headerSearch.current?.close()}><Icon name="close"/></button><span className="eyebrow">A GOOD FIND STARTS HERE</span><h2 id="quick-search-title">What are you looking for?</h2><SearchForm initial={route.query} onSearch={search} autoFocus/><div className="quick-search-examples">{exampleQueries.map(query => <button key={query} onClick={() => search(query)}><Icon name="search" size={16}/>{query}</button>)}</div><p className="fine-print">Search shortcut: Ctrl / ⌘ K</p></dialog>
+
     <div className={`toast ${toast ? 'is-visible' : ''}`} role="status" aria-live="polite">{toast && <><Icon name="check" size={17}/>{toast}</>}</div>
   </>;
 }

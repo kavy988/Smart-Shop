@@ -35,3 +35,22 @@ dialog{border:0;border-radius:5px;color:var(--ink);padding:0;box-shadow:0 22px 9
 
 /* Keep the decorative caption off the tightly cropped mobile photograph. */
 @media(max-width:600px){.hero-caption{display:none}}
+
+/* Keep catalogue browsing and search comparison in one clear navigation. */
+.masthead{grid-template-columns:minmax(0,1fr) auto;column-gap:16px}
+.masthead .wordmark{justify-self:start;padding-left:0}
+.masthead-right{gap:20px}
+.masthead .compare-link{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--coral);border-radius:3px;color:var(--coral);padding:10px 16px;font-weight:600}
+.masthead .compare-link:hover,.masthead .compare-link.is-current{background:var(--coral);color:#fff;box-shadow:none}
+.category-nav{justify-content:flex-start;gap:clamp(22px,2.8vw,40px);overflow-x:auto;padding-inline:var(--gutter);scrollbar-width:thin}
+.category-nav button{flex-shrink:0}
+.category-nav button:first-child{margin-left:auto}
+.category-nav button:last-child{margin-right:auto}
+.compare-cta{justify-self:end;align-self:center}
+@media(max-width:600px){
+ .masthead{column-gap:8px}
+ .masthead .wordmark{font-size:clamp(.78rem,3.5vw,.93rem);letter-spacing:.04em}
+ .masthead-right{gap:7px}
+ .masthead .compare-link{font-size:.75rem;padding:9px 10px;min-height:38px}
+ .compare-cta{justify-self:start}
+}

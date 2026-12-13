@@ -1,5 +1,145 @@
 [
   {
+    "id": "demo-1",
+    "name": "Essence Mascara Lash Princess",
+    "category": "Beauty",
+    "image": "/images/catalogue/demo-1.webp",
+    "description": "The Essence Mascara Lash Princess is a popular mascara known for its volumizing and lengthening effects. Achieve dramatic lashes with this long-lasting and cruelty-free formula.",
+    "subtitle": "Essence · Beauty",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Essence",
+      "Source category: Beauty"
+    ]
+  },
+  {
+    "id": "demo-2",
+    "name": "Eyeshadow Palette with Mirror",
+    "category": "Beauty",
+    "image": "/images/catalogue/demo-2.webp",
+    "description": "The Eyeshadow Palette with Mirror offers a versatile range of eyeshadow shades for creating stunning eye looks. With a built-in mirror, it's convenient for on-the-go makeup application.",
+    "subtitle": "Glamour Beauty · Beauty",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Glamour Beauty",
+      "Source category: Beauty"
+    ]
+  },
+  {
+    "id": "demo-3",
+    "name": "Powder Canister",
+    "category": "Beauty",
+    "image": "/images/catalogue/demo-3.webp",
+    "description": "The Powder Canister is a finely milled setting powder designed to set makeup and control shine. With a lightweight and translucent formula, it provides a smooth and matte finish.",
+    "subtitle": "Velvet Touch · Beauty",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Velvet Touch",
+      "Source category: Beauty"
+    ]
+  },
+  {
+    "id": "demo-4",
+    "name": "Red Lipstick",
+    "category": "Beauty",
+    "image": "/images/catalogue/demo-4.webp",
+    "description": "The Red Lipstick is a classic and bold choice for adding a pop of color to your lips. With a creamy and pigmented formula, it provides a vibrant and long-lasting finish.",
+    "subtitle": "Chic Cosmetics · Beauty",
+    "color": "Red",
+    "material": "Not specified",
+    "details": [
+      "Brand: Chic Cosmetics",
+      "Source category: Beauty"
+    ]
+  },
+  {
+    "id": "demo-5",
+    "name": "Red Nail Polish",
+    "category": "Beauty",
+    "image": "/images/catalogue/demo-5.webp",
+    "description": "The Red Nail Polish offers a rich and glossy red hue for vibrant and polished nails. With a quick-drying formula, it provides a salon-quality finish at home.",
+    "subtitle": "Nail Couture · Beauty",
+    "color": "Red",
+    "material": "Not specified",
+    "details": [
+      "Brand: Nail Couture",
+      "Source category: Beauty"
+    ]
+  },
+  {
+    "id": "demo-6",
+    "name": "Calvin Klein CK One",
+    "category": "Beauty",
+    "image": "/images/catalogue/demo-6.webp",
+    "description": "CK One by Calvin Klein is a classic unisex fragrance, known for its fresh and clean scent. It's a versatile fragrance suitable for everyday wear.",
+    "subtitle": "Calvin Klein · Fragrances",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Calvin Klein",
+      "Source category: Fragrances"
+    ]
+  },
+  {
+    "id": "demo-7",
+    "name": "Chanel Coco Noir Eau De",
+    "category": "Beauty",
+    "image": "/images/catalogue/demo-7.webp",
+    "description": "Coco Noir by Chanel is an elegant and mysterious fragrance, featuring notes of grapefruit, rose, and sandalwood. Perfect for evening occasions.",
+    "subtitle": "Chanel · Fragrances",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Chanel",
+      "Source category: Fragrances"
+    ]
+  },
+  {
+    "id": "demo-8",
+    "name": "Dior J'adore",
+    "category": "Beauty",
+    "image": "/images/catalogue/demo-8.webp",
+    "description": "J'adore by Dior is a luxurious and floral fragrance, known for its blend of ylang-ylang, rose, and jasmine. It embodies femininity and sophistication.",
+    "subtitle": "Dior · Fragrances",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Dior",
+      "Source category: Fragrances"
+    ]
+  },
+  {
+    "id": "demo-9",
+    "name": "Dolce Shine Eau de",
+    "category": "Beauty",
+    "image": "/images/catalogue/demo-9.webp",
+    "description": "Dolce Shine by Dolce & Gabbana is a vibrant and fruity fragrance, featuring notes of mango, jasmine, and blonde woods. It's a joyful and youthful scent.",
+    "subtitle": "Dolce & Gabbana · Fragrances",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Dolce & Gabbana",
+      "Source category: Fragrances"
+    ]
+  },
+  {
+    "id": "demo-10",
+    "name": "Gucci Bloom Eau de",
+    "category": "Beauty",
+    "image": "/images/catalogue/demo-10.webp",
+    "description": "Gucci Bloom by Gucci is a floral and captivating fragrance, with notes of tuberose, jasmine, and Rangoon creeper. It's a modern and romantic scent.",
+    "subtitle": "Gucci · Fragrances",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Gucci",
+      "Source category: Fragrances"
+    ]
+  },
+  {
     "id": "demo-11",
     "name": "Annibale Colombo Bed",
     "category": "Home",
@@ -67,6 +207,357 @@
     "details": [
       "Brand: Bath Trends",
       "Source category: Furniture"
+    ]
+  },
+  {
+    "id": "demo-16",
+    "name": "Apple",
+    "category": "Groceries",
+    "image": "/images/catalogue/demo-16.webp",
+    "description": "Fresh and crisp apples, perfect for snacking or incorporating into various recipes.",
+    "subtitle": "Groceries",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Groceries"
+    ]
+  },
+  {
+    "id": "demo-17",
+    "name": "Beef Steak",
+    "category": "Groceries",
+    "image": "/images/catalogue/demo-17.webp",
+    "description": "High-quality beef steak, great for grilling or cooking to your preferred level of doneness.",
+    "subtitle": "Groceries",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Groceries"
+    ]
+  },
+  {
+    "id": "demo-18",
+    "name": "Cat Food",
+    "category": "Groceries",
+    "image": "/images/catalogue/demo-18.webp",
+    "description": "Nutritious cat food formulated to meet the dietary needs of your feline friend.",
+    "subtitle": "Groceries",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Groceries"
+    ]
+  },
+  {
+    "id": "demo-19",
+    "name": "Chicken Meat",
+    "category": "Groceries",
+    "image": "/images/catalogue/demo-19.webp",
+    "description": "Fresh and tender chicken meat, suitable for various culinary preparations.",
+    "subtitle": "Groceries",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Groceries"
+    ]
+  },
+  {
+    "id": "demo-20",
+    "name": "Cooking Oil",
+    "category": "Groceries",
+    "image": "/images/catalogue/demo-20.webp",
+    "description": "Versatile cooking oil suitable for frying, sautéing, and various culinary applications.",
+    "subtitle": "Groceries",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Groceries"
+    ]
+  },
+  {
+    "id": "demo-21",
+    "name": "Cucumber",
+    "category": "Groceries",
+    "image": "/images/catalogue/demo-21.webp",
+    "description": "Crisp and hydrating cucumbers, ideal for salads, snacks, or as a refreshing side.",
+    "subtitle": "Groceries",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Groceries"
+    ]
+  },
+  {
+    "id": "demo-22",
+    "name": "Dog Food",
+    "category": "Groceries",
+    "image": "/images/catalogue/demo-22.webp",
+    "description": "Specially formulated dog food designed to provide essential nutrients for your canine companion.",
+    "subtitle": "Groceries",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Groceries"
+    ]
+  },
+  {
+    "id": "demo-23",
+    "name": "Eggs",
+    "category": "Groceries",
+    "image": "/images/catalogue/demo-23.webp",
+    "description": "Fresh eggs, a versatile ingredient for baking, cooking, or breakfast.",
+    "subtitle": "Groceries",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Groceries"
+    ]
+  },
+  {
+    "id": "demo-24",
+    "name": "Fish Steak",
+    "category": "Groceries",
+    "image": "/images/catalogue/demo-24.webp",
+    "description": "Quality fish steak, suitable for grilling, baking, or pan-searing.",
+    "subtitle": "Groceries",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Groceries"
+    ]
+  },
+  {
+    "id": "demo-25",
+    "name": "Green Bell Pepper",
+    "category": "Groceries",
+    "image": "/images/catalogue/demo-25.webp",
+    "description": "Fresh and vibrant green bell pepper, perfect for adding color and flavor to your dishes.",
+    "subtitle": "Groceries",
+    "color": "Green",
+    "material": "Not specified",
+    "details": [
+      "Source category: Groceries"
+    ]
+  },
+  {
+    "id": "demo-26",
+    "name": "Green Chili Pepper",
+    "category": "Groceries",
+    "image": "/images/catalogue/demo-26.webp",
+    "description": "Spicy green chili pepper, ideal for adding heat to your favorite recipes.",
+    "subtitle": "Groceries",
+    "color": "Green",
+    "material": "Not specified",
+    "details": [
+      "Source category: Groceries"
+    ]
+  },
+  {
+    "id": "demo-27",
+    "name": "Honey Jar",
+    "category": "Groceries",
+    "image": "/images/catalogue/demo-27.webp",
+    "description": "Pure and natural honey in a convenient jar, perfect for sweetening beverages or drizzling over food.",
+    "subtitle": "Groceries",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Groceries"
+    ]
+  },
+  {
+    "id": "demo-28",
+    "name": "Ice Cream",
+    "category": "Groceries",
+    "image": "/images/catalogue/demo-28.webp",
+    "description": "Creamy and delicious ice cream, available in various flavors for a delightful treat.",
+    "subtitle": "Groceries",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Groceries"
+    ]
+  },
+  {
+    "id": "demo-29",
+    "name": "Juice",
+    "category": "Groceries",
+    "image": "/images/catalogue/demo-29.webp",
+    "description": "Refreshing fruit juice, packed with vitamins and great for staying hydrated.",
+    "subtitle": "Groceries",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Groceries"
+    ]
+  },
+  {
+    "id": "demo-30",
+    "name": "Kiwi",
+    "category": "Groceries",
+    "image": "/images/catalogue/demo-30.webp",
+    "description": "Nutrient-rich kiwi, perfect for snacking or adding a tropical twist to your dishes.",
+    "subtitle": "Groceries",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Groceries"
+    ]
+  },
+  {
+    "id": "demo-31",
+    "name": "Lemon",
+    "category": "Groceries",
+    "image": "/images/catalogue/demo-31.webp",
+    "description": "Zesty and tangy lemons, versatile for cooking, baking, or making refreshing beverages.",
+    "subtitle": "Groceries",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Groceries"
+    ]
+  },
+  {
+    "id": "demo-32",
+    "name": "Milk",
+    "category": "Groceries",
+    "image": "/images/catalogue/demo-32.webp",
+    "description": "Fresh and nutritious milk, a staple for various recipes and daily consumption.",
+    "subtitle": "Groceries",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Groceries"
+    ]
+  },
+  {
+    "id": "demo-33",
+    "name": "Mulberry",
+    "category": "Groceries",
+    "image": "/images/catalogue/demo-33.webp",
+    "description": "Sweet and juicy mulberries, perfect for snacking or adding to desserts and cereals.",
+    "subtitle": "Groceries",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Groceries"
+    ]
+  },
+  {
+    "id": "demo-34",
+    "name": "Nescafe Coffee",
+    "category": "Groceries",
+    "image": "/images/catalogue/demo-34.webp",
+    "description": "Quality coffee from Nescafe, available in various blends for a rich and satisfying cup.",
+    "subtitle": "Groceries",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Groceries"
+    ]
+  },
+  {
+    "id": "demo-35",
+    "name": "Potatoes",
+    "category": "Groceries",
+    "image": "/images/catalogue/demo-35.webp",
+    "description": "Versatile and starchy potatoes, great for roasting, mashing, or as a side dish.",
+    "subtitle": "Groceries",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Groceries"
+    ]
+  },
+  {
+    "id": "demo-36",
+    "name": "Protein Powder",
+    "category": "Groceries",
+    "image": "/images/catalogue/demo-36.webp",
+    "description": "Nutrient-packed protein powder, ideal for supplementing your diet with essential proteins.",
+    "subtitle": "Groceries",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Groceries"
+    ]
+  },
+  {
+    "id": "demo-37",
+    "name": "Red Onions",
+    "category": "Groceries",
+    "image": "/images/catalogue/demo-37.webp",
+    "description": "Flavorful and aromatic red onions, perfect for adding depth to your savory dishes.",
+    "subtitle": "Groceries",
+    "color": "Red",
+    "material": "Not specified",
+    "details": [
+      "Source category: Groceries"
+    ]
+  },
+  {
+    "id": "demo-38",
+    "name": "Rice",
+    "category": "Groceries",
+    "image": "/images/catalogue/demo-38.webp",
+    "description": "High-quality rice, a staple for various cuisines and a versatile base for many dishes.",
+    "subtitle": "Groceries",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Groceries"
+    ]
+  },
+  {
+    "id": "demo-39",
+    "name": "Soft Drinks",
+    "category": "Groceries",
+    "image": "/images/catalogue/demo-39.webp",
+    "description": "Assorted soft drinks in various flavors, perfect for refreshing beverages.",
+    "subtitle": "Groceries",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Groceries"
+    ]
+  },
+  {
+    "id": "demo-40",
+    "name": "Strawberry",
+    "category": "Groceries",
+    "image": "/images/catalogue/demo-40.webp",
+    "description": "Sweet and succulent strawberries, great for snacking, desserts, or blending into smoothies.",
+    "subtitle": "Groceries",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Groceries"
+    ]
+  },
+  {
+    "id": "demo-41",
+    "name": "Tissue Paper Box",
+    "category": "Groceries",
+    "image": "/images/catalogue/demo-41.webp",
+    "description": "Convenient tissue paper box for everyday use, providing soft and absorbent tissues.",
+    "subtitle": "Groceries",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Groceries"
+    ]
+  },
+  {
+    "id": "demo-42",
+    "name": "Water",
+    "category": "Groceries",
+    "image": "/images/catalogue/demo-42.webp",
+    "description": "Pure and refreshing bottled water, essential for staying hydrated throughout the day.",
+    "subtitle": "Groceries",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Groceries"
     ]
   },
   {
@@ -595,6 +1086,146 @@
     ]
   },
   {
+    "id": "demo-83",
+    "name": "Blue & Black Check Shirt",
+    "category": "Fashion",
+    "image": "/images/catalogue/demo-83.webp",
+    "description": "The Blue & Black Check Shirt is a stylish and comfortable men's shirt featuring a classic check pattern. Made from high-quality fabric, it's suitable for both casual and semi-formal occasions.",
+    "subtitle": "Fashion Trends · Mens Shirts",
+    "color": "Black",
+    "material": "Not specified",
+    "details": [
+      "Brand: Fashion Trends",
+      "Source category: Mens Shirts"
+    ]
+  },
+  {
+    "id": "demo-84",
+    "name": "Gigabyte Aorus Men Tshirt",
+    "category": "Fashion",
+    "image": "/images/catalogue/demo-84.webp",
+    "description": "The Gigabyte Aorus Men Tshirt is a cool and casual shirt for gaming enthusiasts. With the Aorus logo and sleek design, it's perfect for expressing your gaming style.",
+    "subtitle": "Gigabyte · Mens Shirts",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Gigabyte",
+      "Source category: Mens Shirts"
+    ]
+  },
+  {
+    "id": "demo-85",
+    "name": "Man Plaid Shirt",
+    "category": "Fashion",
+    "image": "/images/catalogue/demo-85.webp",
+    "description": "The Man Plaid Shirt is a timeless and versatile men's shirt with a classic plaid pattern. Its comfortable fit and casual style make it a wardrobe essential for various occasions.",
+    "subtitle": "Classic Wear · Mens Shirts",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Classic Wear",
+      "Source category: Mens Shirts"
+    ]
+  },
+  {
+    "id": "demo-86",
+    "name": "Man Short Sleeve Shirt",
+    "category": "Fashion",
+    "image": "/images/catalogue/demo-86.webp",
+    "description": "The Man Short Sleeve Shirt is a breezy and stylish option for warm days. With a comfortable fit and short sleeves, it's perfect for a laid-back yet polished look.",
+    "subtitle": "Casual Comfort · Mens Shirts",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Casual Comfort",
+      "Source category: Mens Shirts"
+    ]
+  },
+  {
+    "id": "demo-87",
+    "name": "Men Check Shirt",
+    "category": "Fashion",
+    "image": "/images/catalogue/demo-87.webp",
+    "description": "The Men Check Shirt is a classic and versatile shirt featuring a stylish check pattern. Suitable for various occasions, it adds a smart and polished touch to your wardrobe.",
+    "subtitle": "Urban Chic · Mens Shirts",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Urban Chic",
+      "Source category: Mens Shirts"
+    ]
+  },
+  {
+    "id": "demo-88",
+    "name": "Nike Air Jordan 1 Red And Black",
+    "category": "Fashion",
+    "image": "/images/catalogue/demo-88.webp",
+    "description": "The Nike Air Jordan 1 in Red and Black is an iconic basketball sneaker known for its stylish design and high-performance features, making it a favorite among sneaker enthusiasts and athletes.",
+    "subtitle": "Nike · Mens Shoes",
+    "color": "Black",
+    "material": "Not specified",
+    "details": [
+      "Brand: Nike",
+      "Source category: Mens Shoes"
+    ]
+  },
+  {
+    "id": "demo-89",
+    "name": "Nike Baseball Cleats",
+    "category": "Fashion",
+    "image": "/images/catalogue/demo-89.webp",
+    "description": "Nike Baseball Cleats are designed for maximum traction and performance on the baseball field. They provide stability and support for players during games and practices.",
+    "subtitle": "Nike · Mens Shoes",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Nike",
+      "Source category: Mens Shoes"
+    ]
+  },
+  {
+    "id": "demo-90",
+    "name": "Puma Future Rider Trainers",
+    "category": "Fashion",
+    "image": "/images/catalogue/demo-90.webp",
+    "description": "The Puma Future Rider Trainers offer a blend of retro style and modern comfort. Perfect for casual wear, these trainers provide a fashionable and comfortable option for everyday use.",
+    "subtitle": "Puma · Mens Shoes",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Puma",
+      "Source category: Mens Shoes"
+    ]
+  },
+  {
+    "id": "demo-91",
+    "name": "Sports Sneakers Off White & Red",
+    "category": "Fashion",
+    "image": "/images/catalogue/demo-91.webp",
+    "description": "The Sports Sneakers in Off White and Red combine style and functionality, making them a fashionable choice for sports enthusiasts. The red and off-white color combination adds a bold and energetic touch.",
+    "subtitle": "Off White · Mens Shoes",
+    "color": "White",
+    "material": "Not specified",
+    "details": [
+      "Brand: Off White",
+      "Source category: Mens Shoes"
+    ]
+  },
+  {
+    "id": "demo-92",
+    "name": "Sports Sneakers Off White Red",
+    "category": "Fashion",
+    "image": "/images/catalogue/demo-92.webp",
+    "description": "Another variant of the Sports Sneakers in Off White Red, featuring a unique design. These sneakers offer style and comfort for casual occasions.",
+    "subtitle": "Off White · Mens Shoes",
+    "color": "White",
+    "material": "Not specified",
+    "details": [
+      "Brand: Off White",
+      "Source category: Mens Shoes"
+    ]
+  },
+  {
     "id": "demo-93",
     "name": "Brown Leather Belt Watch",
     "category": "Watches",
@@ -875,6 +1506,48 @@
     ]
   },
   {
+    "id": "demo-118",
+    "name": "Attitude Super Leaves Hand Soap",
+    "category": "Beauty",
+    "image": "/images/catalogue/demo-118.webp",
+    "description": "Attitude Super Leaves Hand Soap is a natural and nourishing hand soap enriched with the goodness of super leaves. It cleanses and moisturizes your hands, leaving them feeling fresh and soft.",
+    "subtitle": "Attitude · Skin Care",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Attitude",
+      "Source category: Skin Care"
+    ]
+  },
+  {
+    "id": "demo-119",
+    "name": "Olay Ultra Moisture Shea Butter Body Wash",
+    "category": "Beauty",
+    "image": "/images/catalogue/demo-119.webp",
+    "description": "Olay Ultra Moisture Shea Butter Body Wash is a luxurious body wash that hydrates and nourishes your skin with the moisturizing power of shea butter. Enjoy a rich lather and silky-smooth skin.",
+    "subtitle": "Olay · Skin Care",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Olay",
+      "Source category: Skin Care"
+    ]
+  },
+  {
+    "id": "demo-120",
+    "name": "Vaseline Men Body and Face Lotion",
+    "category": "Beauty",
+    "image": "/images/catalogue/demo-120.webp",
+    "description": "Vaseline Men Body and Face Lotion is a specially formulated lotion designed to provide long-lasting moisture to men's skin. It absorbs quickly and helps keep the skin hydrated and healthy.",
+    "subtitle": "Vaseline · Skin Care",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Vaseline",
+      "Source category: Skin Care"
+    ]
+  },
+  {
     "id": "demo-121",
     "name": "iPhone 5s",
     "category": "Tech",
@@ -1101,7 +1774,7 @@
   {
     "id": "demo-137",
     "name": "American Football",
-    "category": "Accessories",
+    "category": "Sports",
     "image": "/images/catalogue/demo-137.webp",
     "description": "The American Football is a classic ball used in American football games. It is designed for throwing and catching, making it an essential piece of equipment for the sport.",
     "subtitle": "Sports Accessories",
@@ -1114,7 +1787,7 @@
   {
     "id": "demo-138",
     "name": "Baseball Ball",
-    "category": "Accessories",
+    "category": "Sports",
     "image": "/images/catalogue/demo-138.webp",
     "description": "The Baseball Ball is a standard baseball used in baseball games. It features a durable leather cover and is designed for pitching, hitting, and fielding in the game of baseball.",
     "subtitle": "Sports Accessories",
@@ -1127,7 +1800,7 @@
   {
     "id": "demo-139",
     "name": "Baseball Glove",
-    "category": "Accessories",
+    "category": "Sports",
     "image": "/images/catalogue/demo-139.webp",
     "description": "The Baseball Glove is a protective glove worn by baseball players. It is designed to catch and field the baseball, providing players with comfort and control during the game.",
     "subtitle": "Sports Accessories",
@@ -1140,7 +1813,7 @@
   {
     "id": "demo-140",
     "name": "Basketball",
-    "category": "Accessories",
+    "category": "Sports",
     "image": "/images/catalogue/demo-140.webp",
     "description": "The Basketball is a standard ball used in basketball games. It is designed for dribbling, shooting, and passing in the game of basketball, suitable for both indoor and outdoor play.",
     "subtitle": "Sports Accessories",
@@ -1153,7 +1826,7 @@
   {
     "id": "demo-141",
     "name": "Basketball Rim",
-    "category": "Accessories",
+    "category": "Sports",
     "image": "/images/catalogue/demo-141.webp",
     "description": "The Basketball Rim is a sturdy hoop and net assembly mounted on a basketball backboard. It provides a target for shooting and scoring in the game of basketball.",
     "subtitle": "Sports Accessories",
@@ -1166,7 +1839,7 @@
   {
     "id": "demo-142",
     "name": "Cricket Ball",
-    "category": "Accessories",
+    "category": "Sports",
     "image": "/images/catalogue/demo-142.webp",
     "description": "The Cricket Ball is a hard leather ball used in the sport of cricket. It is bowled and batted in the game, and its hardness and seam contribute to the dynamics of cricket play.",
     "subtitle": "Sports Accessories",
@@ -1179,7 +1852,7 @@
   {
     "id": "demo-143",
     "name": "Cricket Bat",
-    "category": "Accessories",
+    "category": "Sports",
     "image": "/images/catalogue/demo-143.webp",
     "description": "The Cricket Bat is an essential piece of cricket equipment used by batsmen to hit the cricket ball. It is made of wood and comes in various sizes and designs.",
     "subtitle": "Sports Accessories",
@@ -1192,7 +1865,7 @@
   {
     "id": "demo-144",
     "name": "Cricket Helmet",
-    "category": "Accessories",
+    "category": "Sports",
     "image": "/images/catalogue/demo-144.webp",
     "description": "The Cricket Helmet is a protective headgear worn by cricket players, especially batsmen and wicketkeepers. It provides protection against fast bowling and bouncers.",
     "subtitle": "Sports Accessories",
@@ -1205,7 +1878,7 @@
   {
     "id": "demo-145",
     "name": "Cricket Wicket",
-    "category": "Accessories",
+    "category": "Sports",
     "image": "/images/catalogue/demo-145.webp",
     "description": "The Cricket Wicket is a set of three stumps and two bails, forming a wicket used in the sport of cricket. Batsmen aim to protect the wicket while scoring runs.",
     "subtitle": "Sports Accessories",
@@ -1218,7 +1891,7 @@
   {
     "id": "demo-146",
     "name": "Feather Shuttlecock",
-    "category": "Accessories",
+    "category": "Sports",
     "image": "/images/catalogue/demo-146.webp",
     "description": "The Feather Shuttlecock is used in the sport of badminton. It features natural feathers and is designed for high-speed play, providing stability and accuracy during matches.",
     "subtitle": "Sports Accessories",
@@ -1231,7 +1904,7 @@
   {
     "id": "demo-147",
     "name": "Football",
-    "category": "Accessories",
+    "category": "Sports",
     "image": "/images/catalogue/demo-147.webp",
     "description": "The Football, also known as a soccer ball, is the standard ball used in the sport of football (soccer). It is designed for kicking and passing in the game.",
     "subtitle": "Sports Accessories",
@@ -1244,7 +1917,7 @@
   {
     "id": "demo-148",
     "name": "Golf Ball",
-    "category": "Accessories",
+    "category": "Sports",
     "image": "/images/catalogue/demo-148.webp",
     "description": "The Golf Ball is a small ball used in the sport of golf. It features dimples on its surface, providing aerodynamic lift and distance when struck by a golf club.",
     "subtitle": "Sports Accessories",
@@ -1257,7 +1930,7 @@
   {
     "id": "demo-149",
     "name": "Iron Golf",
-    "category": "Accessories",
+    "category": "Sports",
     "image": "/images/catalogue/demo-149.webp",
     "description": "The Iron Golf is a type of golf club designed for various golf shots. It features a solid metal head and is used for approach shots, chipping, and other golfing techniques.",
     "subtitle": "Sports Accessories",
@@ -1270,7 +1943,7 @@
   {
     "id": "demo-150",
     "name": "Metal Baseball Bat",
-    "category": "Accessories",
+    "category": "Sports",
     "image": "/images/catalogue/demo-150.webp",
     "description": "The Metal Baseball Bat is a durable and lightweight baseball bat made from metal alloys. It is commonly used in baseball games for hitting and batting practice.",
     "subtitle": "Sports Accessories",
@@ -1283,7 +1956,7 @@
   {
     "id": "demo-151",
     "name": "Tennis Ball",
-    "category": "Accessories",
+    "category": "Sports",
     "image": "/images/catalogue/demo-151.webp",
     "description": "The Tennis Ball is a standard ball used in the sport of tennis. It is designed for bouncing and hitting with tennis rackets during matches or practice sessions.",
     "subtitle": "Sports Accessories",
@@ -1296,7 +1969,7 @@
   {
     "id": "demo-152",
     "name": "Tennis Racket",
-    "category": "Accessories",
+    "category": "Sports",
     "image": "/images/catalogue/demo-152.webp",
     "description": "The Tennis Racket is an essential piece of equipment used in the sport of tennis. It features a frame with strings and a grip, allowing players to hit the tennis ball.",
     "subtitle": "Sports Accessories",
@@ -1309,7 +1982,7 @@
   {
     "id": "demo-153",
     "name": "Volleyball",
-    "category": "Accessories",
+    "category": "Sports",
     "image": "/images/catalogue/demo-153.webp",
     "description": "The Volleyball is a standard ball used in the sport of volleyball. It is designed for passing, setting, and spiking over the net during volleyball matches.",
     "subtitle": "Sports Accessories",
@@ -1432,6 +2105,71 @@
     ]
   },
   {
+    "id": "demo-162",
+    "name": "Blue Frock",
+    "category": "Fashion",
+    "image": "/images/catalogue/demo-162.webp",
+    "description": "The Blue Frock is a charming and stylish dress for various occasions. With a vibrant blue color and a comfortable design, it adds a touch of elegance to your wardrobe.",
+    "subtitle": "Tops",
+    "color": "Blue",
+    "material": "Not specified",
+    "details": [
+      "Source category: Tops"
+    ]
+  },
+  {
+    "id": "demo-163",
+    "name": "Girl Summer Dress",
+    "category": "Fashion",
+    "image": "/images/catalogue/demo-163.webp",
+    "description": "The Girl Summer Dress is a cute and breezy dress designed for warm weather. With playful patterns and lightweight fabric, it's perfect for keeping cool and stylish during the summer.",
+    "subtitle": "Tops",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Tops"
+    ]
+  },
+  {
+    "id": "demo-164",
+    "name": "Gray Dress",
+    "category": "Fashion",
+    "image": "/images/catalogue/demo-164.webp",
+    "description": "The Gray Dress is a versatile and chic option for various occasions. With a neutral gray color, it can be dressed up or down, making it a wardrobe staple for any fashion-forward individual.",
+    "subtitle": "Tops",
+    "color": "Gray",
+    "material": "Not specified",
+    "details": [
+      "Source category: Tops"
+    ]
+  },
+  {
+    "id": "demo-165",
+    "name": "Short Frock",
+    "category": "Fashion",
+    "image": "/images/catalogue/demo-165.webp",
+    "description": "The Short Frock is a playful and trendy dress with a shorter length. Ideal for casual outings or special occasions, it combines style and comfort for a fashionable look.",
+    "subtitle": "Tops",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Tops"
+    ]
+  },
+  {
+    "id": "demo-166",
+    "name": "Tartan Dress",
+    "category": "Fashion",
+    "image": "/images/catalogue/demo-166.webp",
+    "description": "The Tartan Dress features a classic tartan pattern, bringing a timeless and sophisticated touch to your wardrobe. Perfect for fall and winter, it adds a hint of traditional charm.",
+    "subtitle": "Tops",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Tops"
+    ]
+  },
+  {
     "id": "demo-172",
     "name": "Blue Women's Handbag",
     "category": "Accessories",
@@ -1502,6 +2240,71 @@
     ]
   },
   {
+    "id": "demo-177",
+    "name": "Black Women's Gown",
+    "category": "Fashion",
+    "image": "/images/catalogue/demo-177.webp",
+    "description": "The Black Women's Gown is an elegant and timeless evening gown. With a sleek black design, it's perfect for formal events and special occasions, exuding sophistication and style.",
+    "subtitle": "Womens Dresses",
+    "color": "Black",
+    "material": "Not specified",
+    "details": [
+      "Source category: Womens Dresses"
+    ]
+  },
+  {
+    "id": "demo-178",
+    "name": "Corset Leather With Skirt",
+    "category": "Fashion",
+    "image": "/images/catalogue/demo-178.webp",
+    "description": "The Corset Leather With Skirt is a bold and edgy ensemble that combines a stylish corset with a matching skirt. Ideal for fashion-forward individuals, it makes a statement at any event.",
+    "subtitle": "Womens Dresses",
+    "color": "Not specified",
+    "material": "Leather",
+    "details": [
+      "Source category: Womens Dresses"
+    ]
+  },
+  {
+    "id": "demo-179",
+    "name": "Corset With Black Skirt",
+    "category": "Fashion",
+    "image": "/images/catalogue/demo-179.webp",
+    "description": "The Corset With Black Skirt is a chic and versatile outfit that pairs a fashionable corset with a classic black skirt. It offers a trendy and coordinated look for various occasions.",
+    "subtitle": "Womens Dresses",
+    "color": "Black",
+    "material": "Not specified",
+    "details": [
+      "Source category: Womens Dresses"
+    ]
+  },
+  {
+    "id": "demo-180",
+    "name": "Dress Pea",
+    "category": "Fashion",
+    "image": "/images/catalogue/demo-180.webp",
+    "description": "The Dress Pea is a stylish and comfortable dress with a pea pattern. Perfect for casual outings, it adds a playful and fun element to your wardrobe, making it a great choice for day-to-day wear.",
+    "subtitle": "Womens Dresses",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Source category: Womens Dresses"
+    ]
+  },
+  {
+    "id": "demo-181",
+    "name": "Marni Red & Black Suit",
+    "category": "Fashion",
+    "image": "/images/catalogue/demo-181.webp",
+    "description": "The Marni Red & Black Suit is a sophisticated and fashion-forward suit ensemble. With a combination of red and black tones, it showcases a modern design for a bold and confident look.",
+    "subtitle": "Womens Dresses",
+    "color": "Black",
+    "material": "Not specified",
+    "details": [
+      "Source category: Womens Dresses"
+    ]
+  },
+  {
     "id": "demo-182",
     "name": "Green Crystal Earring",
     "category": "Accessories",
@@ -1538,6 +2341,76 @@
     "material": "Not specified",
     "details": [
       "Source category: Womens Jewellery"
+    ]
+  },
+  {
+    "id": "demo-185",
+    "name": "Black & Brown Slipper",
+    "category": "Fashion",
+    "image": "/images/catalogue/demo-185.webp",
+    "description": "The Black & Brown Slipper is a comfortable and stylish choice for casual wear. Featuring a blend of black and brown colors, it adds a touch of sophistication to your relaxation.",
+    "subtitle": "Comfort Trends · Womens Shoes",
+    "color": "Black",
+    "material": "Not specified",
+    "details": [
+      "Brand: Comfort Trends",
+      "Source category: Womens Shoes"
+    ]
+  },
+  {
+    "id": "demo-186",
+    "name": "Calvin Klein Heel Shoes",
+    "category": "Fashion",
+    "image": "/images/catalogue/demo-186.webp",
+    "description": "Calvin Klein Heel Shoes are elegant and sophisticated, designed for formal occasions. With a classic design and high-quality materials, they complement your stylish ensemble.",
+    "subtitle": "Calvin Klein · Womens Shoes",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Calvin Klein",
+      "Source category: Womens Shoes"
+    ]
+  },
+  {
+    "id": "demo-187",
+    "name": "Golden Shoes Woman",
+    "category": "Fashion",
+    "image": "/images/catalogue/demo-187.webp",
+    "description": "The Golden Shoes for Women are a glamorous choice for special occasions. Featuring a golden hue and stylish design, they add a touch of luxury to your outfit.",
+    "subtitle": "Fashion Diva · Womens Shoes",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Fashion Diva",
+      "Source category: Womens Shoes"
+    ]
+  },
+  {
+    "id": "demo-188",
+    "name": "Pampi Shoes",
+    "category": "Fashion",
+    "image": "/images/catalogue/demo-188.webp",
+    "description": "Pampi Shoes offer a blend of comfort and style for everyday use. With a versatile design, they are suitable for various casual occasions, providing a trendy and relaxed look.",
+    "subtitle": "Pampi · Womens Shoes",
+    "color": "Not specified",
+    "material": "Not specified",
+    "details": [
+      "Brand: Pampi",
+      "Source category: Womens Shoes"
+    ]
+  },
+  {
+    "id": "demo-189",
+    "name": "Red Shoes",
+    "category": "Fashion",
+    "image": "/images/catalogue/demo-189.webp",
+    "description": "The Red Shoes make a bold statement with their vibrant red color. Whether for a party or a casual outing, these shoes add a pop of color and style to your wardrobe.",
+    "subtitle": "Fashion Express · Womens Shoes",
+    "color": "Red",
+    "material": "Not specified",
+    "details": [
+      "Brand: Fashion Express",
+      "Source category: Womens Shoes"
     ]
   },
   {

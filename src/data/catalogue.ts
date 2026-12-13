@@ -54,3 +54,12 @@ export const featuredProducts: Product[] = [
 
 export const products: Product[] = [...featuredProducts, ...expandedCatalogue as Product[]];
 export const exampleQueries = ['minimal black watch', 'wireless headphones', 'desk lamp', 'everyday backpack'];
+
+// Show a mix of categories on the home page as well as in the catalogue.
+export const catalogueHighlights: Product[] = [
+  featuredProducts[0],
+  featuredProducts[1],
+  ...['Fashion', 'Home', 'Beauty', 'Sports', 'Groceries', 'Accessories']
+    .map(category => products.find(product => product.category === category))
+    .filter((product): product is Product => product !== undefined),
+];

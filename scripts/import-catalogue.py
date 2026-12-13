@@ -33,7 +33,16 @@ CATEGORY_MAP = {
     'womens-bags': 'Accessories',
     'sunglasses': 'Accessories',
     'womens-jewellery': 'Accessories',
-    'sports-accessories': 'Accessories',
+    'sports-accessories': 'Sports',
+    'beauty': 'Beauty',
+    'fragrances': 'Beauty',
+    'skin-care': 'Beauty',
+    'groceries': 'Groceries',
+    'mens-shirts': 'Fashion',
+    'mens-shoes': 'Fashion',
+    'womens-dresses': 'Fashion',
+    'womens-shoes': 'Fashion',
+    'tops': 'Fashion',
 }
 COLORS = (
     'rose gold', 'space gray', 'space grey', 'midnight blue', 'navy blue',
@@ -148,7 +157,7 @@ def normalize_and_download(product):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--max-products', type=int, default=130)
+    parser.add_argument('--max-products', type=int, default=480)
     args = parser.parse_args()
     if args.max_products < 1:
         parser.error('--max-products must be positive')
